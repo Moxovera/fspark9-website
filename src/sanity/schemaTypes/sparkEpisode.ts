@@ -35,7 +35,9 @@ const hideUnlessDecisions: ConditionalPropertyCallback = ({ document }) => layou
 // dokuzuncu şablon, `katilim`. Gövde yine reportBody (şekli SparkKatilimReport).
 // Sektör raporları Nº 08 (Almanya bireysel bankacılık, 2026-12-03): onuncu
 // şablon, `retail`. Gövde yine reportBody (şekli SparkRetailReport).
-const hideUnlessReport: ConditionalPropertyCallback = ({ document }) => !["report", "dora", "psd3", "kyc", "sme", "katilim", "retail"].includes(String(layoutOf(document)));
+// Sektör raporları Nº 09 (İngiltere KOBİ bankacılığı, 2026-12-03): on birinci
+// şablon, `uksme`. Gövde yine reportBody (şekli SparkUkReport).
+const hideUnlessReport: ConditionalPropertyCallback = ({ document }) => !["report", "dora", "psd3", "kyc", "sme", "katilim", "retail", "uksme"].includes(String(layoutOf(document)));
 // Hazır görseller (2026-10-27): fotoğraf ve uygulama ekranları, hikâye ve
 // karar bloklarında. Bölüm alanlarının dışında ayrı dizi: seed chapters'ı
 // baştan yazıyor, görseller orada olsaydı her seed'de silinirdi.
@@ -75,8 +77,8 @@ export default defineType({
       title: "Page layout",
       type: "string",
       group: "meta",
-      description: "story: Bó gibi hikâye ve kart · decisions: Nuri gibi karar blokları · report: sektör raporu · dora: sektör raporu Nº 02 (Domino, Elif) · psd3: sektör raporu Nº 03 (PSD3, PSR ve FiDA) · kyc: sektör raporu Nº 04 (KYC ve KYB) · sme: sektör raporu Nº 05 (Almanya KOBİ bankacılığı) · katilim: sektör raporu Nº 07 (Türkiye katılım bankacılığı haritası) · retail: sektör raporu Nº 08 (Almanya bireysel bankacılık)",
-      options: { list: ["story", "decisions", "report", "dora", "psd3", "kyc", "sme", "katilim", "retail"], layout: "radio" },
+      description: "story: Bó gibi hikâye ve kart · decisions: Nuri gibi karar blokları · report: sektör raporu · dora: sektör raporu Nº 02 (Domino, Elif) · psd3: sektör raporu Nº 03 (PSD3, PSR ve FiDA) · kyc: sektör raporu Nº 04 (KYC ve KYB) · sme: sektör raporu Nº 05 (Almanya KOBİ bankacılığı) · katilim: sektör raporu Nº 07 (Türkiye katılım bankacılığı haritası) · retail: sektör raporu Nº 08 (Almanya bireysel bankacılık) · uksme: sektör raporu Nº 09 (İngiltere KOBİ bankacılığı)",
+      options: { list: ["story", "decisions", "report", "dora", "psd3", "kyc", "sme", "katilim", "retail", "uksme"], layout: "radio" },
       initialValue: "story",
     }),
     defineField({ name: "city", title: "City", type: "string", group: "meta" }),

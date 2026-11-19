@@ -18,6 +18,7 @@ import KycEpisode from "@/components/spark/report/kyc/KycEpisode";
 import SmeEpisode from "@/components/spark/report/sme/SmeEpisode";
 import KatilimEpisode from "@/components/spark/report/katilim/KatilimEpisode";
 import RetailEpisode from "@/components/spark/report/retail/RetailEpisode";
+import UkEpisode from "@/components/spark/report/uk/UkEpisode";
 import { getChrome, getHome, getSparkEpisodes, getSparkHub } from "@/sanity/lib/content";
 import { articleJsonLd, breadcrumbJsonLd, personInfo } from "@/lib/jsonLd";
 import { slugFromOtherLocale } from "@/lib/spark";
@@ -49,6 +50,8 @@ import type { Locale, SparkEpisodeEntry } from "@/types/content";
 // açılış, kabarcık haritası, dokuz bölüm, Ink kapanış, kaynaklar (KatilimEpisode).
 // retail (Sektör raporları Nº 08, metin Spark/sector reports/almanya-bireysel/):
 // açılış, cephe hattı, on bölüm, Ink kapanış, kaynaklar (RetailEpisode).
+// uksme (Sektör raporları Nº 09, referans Spark/sector reports/spark-uk-sme.html):
+// on altı bölüm, oyuncular, harita, bilanço, puan tablosu, Dan'in dört yılı (UkEpisode).
 // report (Sektör raporları Nº 01, prototip Spark/sector reports/
 // fspark9-sektor-raporu-bauspar.html): geri link, Ink açılış, yapışkan
 // bölüm şeridi, simülatör, grafik, tablo (ReportEpisode). Kendi kapanışı var.
@@ -200,6 +203,20 @@ export default async function SparkEpisodePage({ params }: { params: Params }) {
           <BackLink href={{ pathname: "/spark/[formatSlug]", params: { formatSlug } }} label={format.name} ground="ink" />
         </div>
         <SmeEpisode report={entry.story} locale={locale} gate={entry.gated ? { newsletter: hub.newsletter } : undefined} />
+      </main>
+    );
+  }
+
+  if (entry.layout === "uksme") {
+    return (
+      <main className="pt-16 min-[900px]:pt-[84px]">
+        <JsonLd data={jsonLd} />
+        <SparkAltSlugRegistrar formatSlug={entry.altFormatSlug} episodeSlug={entry.altSlug} />
+        <SparkSubnav sparkLabel={hub.sparkLabel} formats={hub.formats} currentSlug={formatSlug} />
+        <div className="on-ink bg-ink px-5 pt-4 min-[900px]:px-8 min-[1280px]:px-16">
+          <BackLink href={{ pathname: "/spark/[formatSlug]", params: { formatSlug } }} label={format.name} ground="ink" />
+        </div>
+        <UkEpisode report={entry.story} locale={locale} gate={entry.gated ? { newsletter: hub.newsletter } : undefined} />
       </main>
     );
   }

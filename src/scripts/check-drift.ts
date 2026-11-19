@@ -8,7 +8,7 @@
  * homePage, servicesPage, servicePage ×4, workPage, caseStudy ×2,
  * aboutPage, sparkSection, sparkFormat ×2, legalPage ×4 (metin ve SEO),
  * yayındaki Spark bölümlerinin hikâyesi (Bó, Fidor), karar blokları (Nuri),
- * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json).
+ * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json, İngiltere KOBİ: src/content/sector/uk-sme.json).
  * Ayrıca canlıdaki bölümlerin (LIVE_EPISODE_IDS) Sanity'de hâlâ `published` olduğu.
  *
  * Sadece Sanity'de olanlar karşılaştırılmaz: görseller (vaka ekranları,
@@ -36,6 +36,7 @@ import { kyc } from "../content/spark-kyc";
 import { sme } from "../content/spark-sme";
 import { katilim } from "../content/spark-katilim";
 import { retail } from "../content/spark-retail";
+import { uk } from "../content/spark-uk";
 import { legalSeo } from "../content/seo";
 import * as impressum from "../content/legal/impressum";
 import * as privacy from "../content/legal/privacy";
@@ -179,6 +180,9 @@ async function main() {
     // Sektör raporu Nº 08 Almanya bireysel bankacılık (layout "retail").
     const retailS = episodesS[l].find((e) => e.layout === "retail");
     compare(`episode.almanya-bireysel-bankacilik.${l}`, retailS?.story, retail[l]);
+    // Sektör raporu Nº 09 İngiltere KOBİ bankacılığı (layout "uksme").
+    const ukS = episodesS[l].find((e) => e.layout === "uksme");
+    compare(`episode.uk-sme.${l}`, ukS?.story, uk[l]);
   }
 
   // Yayın durumu: yerelde önizleme bayrağı açık olduğu için taslak bölüm de

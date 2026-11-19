@@ -157,7 +157,7 @@ export type SparkEpisode = {
   slug?: LocaleSlug;
   seo?: Seo;
   subject?: LocaleString;
-  layout?: "story" | "decisions" | "report" | "dora" | "psd3" | "kyc" | "sme" | "katilim" | "retail";
+  layout?: "story" | "decisions" | "report" | "dora" | "psd3" | "kyc" | "sme" | "katilim" | "retail" | "uksme";
   city?: string;
   country?: string;
   launchDate?: string;
@@ -1669,7 +1669,7 @@ export type SPARK_EPISODES_QUERYResult = Array<{
   publishedAt: string | null;
   lastCheckedAt: string | null;
   _updatedAt: string;
-  layout: "decisions" | "dora" | "katilim" | "kyc" | "psd3" | "report" | "retail" | "sme" | "story" | null;
+  layout: "decisions" | "dora" | "katilim" | "kyc" | "psd3" | "report" | "retail" | "sme" | "story" | "uksme" | null;
   launchDate: string | null;
   closureDate: string | null;
   durationLabel: LocaleString | null;
