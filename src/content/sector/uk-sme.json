@@ -1,6 +1,6 @@
 {
   "tr": {
-    "number": 6,
+    "number": 9,
     "subject": "İngiltere KOBİ bankacılığı",
     "hook": "Hesap artık bir uygulamada açılıyor. Kredi, kart ve defter hâlâ ayrı kapılarda.",
     "cardLinkLabel": "Raporu okuyun",
@@ -13,10 +13,10 @@
       "meta": [
         "Spark",
         "Sektör raporları",
-        "Nº 06",
-        "Kasım 2026"
+        "Nº 09",
+        "Aralık 2026"
       ],
-      "bigNo": "06",
+      "bigNo": "09",
       "titleLead": "İngiltere KOBİ",
       "titleCut": "bankacılığı",
       "sub": "Hesap artık bir uygulamada açılıyor. Kredi, kart ve defter hâlâ ayrı kapılarda.",
@@ -2776,7 +2776,7 @@
     }
   },
   "en": {
-    "number": 6,
+    "number": 9,
     "subject": "UK SME banking",
     "hook": "The account now opens in an app. Credit, cards and the books still sit behind other doors.",
     "cardLinkLabel": "Read the report",
@@ -2789,10 +2789,10 @@
       "meta": [
         "Spark",
         "Sector reports",
-        "Nº 06",
-        "November 2026"
+        "Nº 09",
+        "December 2026"
       ],
-      "bigNo": "06",
+      "bigNo": "09",
       "titleLead": "UK SME",
       "titleCut": "banking",
       "sub": "The account now opens in an app. Credit, cards and the books still sit behind other doors.",

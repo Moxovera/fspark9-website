@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 import { useInView } from '@/hooks/useReveal'
 
 /**
- * Çubuklar bir kez büyür (Sektör raporu Nº 06: bilanço, puan tablosu,
+ * Çubuklar bir kez büyür (Sektör raporu Nº 09: bilanço, puan tablosu,
  * kredi sütunları). Eleman ilk kez görünür olunca, sonra `key` her
  * değiştiğinde (yeni sekme) sıfırdan hedefe. Gözlemci useReveal ile ortak.
  * `on` false iken CSS (`.js .uk-grow[data-grow="off"]`) çubuğu sıfırda

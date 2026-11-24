@@ -25,7 +25,7 @@ const small = "font-mono text-[11.5px] font-medium tracking-[0.08em] uppercase";
 const SECTION_TONES: UkTone[] = ["white", "paper", "white", "paper", "white", "paper"];
 
 /**
- * Sektör raporu Nº 06 İngiltere KOBİ bankacılığı (layout "uksme"). Açılış
+ * Sektör raporu Nº 09 İngiltere KOBİ bankacılığı (layout "uksme"). Açılış
  * (üç rakam, kayan şerit) ve 01 Kısa versiyon herkese açık; 02 Oyuncular
  * ve sonrası bülten kapısının arkasında (Studio'da "Devamı bültenle
  * açılsın" açıksa), Nº 05 ile aynı kapı. Etkileşimli bölümler client

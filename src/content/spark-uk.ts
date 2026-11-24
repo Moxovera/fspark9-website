@@ -2,7 +2,7 @@ import ukJson from "./sector/uk-sme.json";
 import type { Locale, SparkUkReport } from "@/types/content";
 
 /**
- * Spark sektör raporları Nº 06 · İngiltere KOBİ bankacılığı (layout "uksme").
+ * Spark sektör raporları Nº 09 · İngiltere KOBİ bankacılığı (layout "uksme").
  * Metin Spark/sector reports/spark-uk-sme-icerik-tr-en.md (tek kaynak);
  * iki dil yan yana src/content/sector/uk-sme.json'da, referans
  * spark-uk-sme.html'in DATA'sından betikle çıkarıldı (sadece "[n]" ve "&"

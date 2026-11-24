@@ -3820,7 +3820,7 @@ export interface KycPathsProps {
   template: string
 }
 
-// Sektör raporu Nº 06 İngiltere KOBİ bankacılığı bileşenleri (components/spark/report/uk)
+// Sektör raporu Nº 09 İngiltere KOBİ bankacılığı bileşenleri (components/spark/report/uk)
 export interface UkEpisodeProps {
   report: SparkUkReport
   locale: Locale
