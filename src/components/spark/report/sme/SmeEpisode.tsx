@@ -5,6 +5,10 @@ import SparkTicker from "@/components/spark/hub/SparkTicker";
 import { bandPad, wrap } from "@/components/spark/report/ReportParts";
 import Psd3Text from "@/components/spark/report/psd3/Psd3Text";
 import SmeCost from "@/components/spark/report/sme/SmeCost";
+import SmeCounts from "@/components/spark/report/sme/SmeCounts";
+import SmeDeposits from "@/components/spark/report/sme/SmeDeposits";
+import SmeLadder from "@/components/spark/report/sme/SmeLadder";
+import SmeMoneyPath from "@/components/spark/report/sme/SmeMoneyPath";
 import SmeMap from "@/components/spark/report/sme/SmeMap";
 import SmeMirror from "@/components/spark/report/sme/SmeMirror";
 import SmeReading from "@/components/spark/report/sme/SmeReading";
@@ -21,7 +25,7 @@ const small = "font-mono text-[11.5px] font-medium tracking-[0.08em] uppercase";
 
 /**
  * Sektör raporu Nº 05 Almanya KOBİ bankacılığı (layout "sme"). Rapor
- * 14 bölüm, sayfa 7 durak; okur tek soruyu izler: hesap ile kredi
+ * 14 bölüm, sayfa 9 durak (05 mevduat ve 06 boşluk, Aralık 2026 eki); okur tek soruyu izler: hesap ile kredi
  * arasındaki köprüyü kim kuracak? Açılış (iki sayaç, kayan şerit), kısa
  * versiyon ve harita herkese açık; hesap ücretinden sonrası bülten kapısının
  * arkasında (Studio'da "Devamı bültenle açılsın" açıksa). Etkileşimli
@@ -29,7 +33,7 @@ const small = "font-mono text-[11.5px] font-medium tracking-[0.08em] uppercase";
  * şey kayan şerit.
  */
 export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
-  const { hero, short, map, cost, story, mirror, timeline, gaps, note, sources, readingLabel } = report;
+  const { hero, short, map, cost, story, deposits, gap, mirror, timeline, gaps, note, sources, readingLabel } = report;
   const t = sources.sourceTemplate;
   const text = (s: string) => <Psd3Text text={s} template={t} />;
 
@@ -129,7 +133,76 @@ export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
           </div>
         </section>
 
-        {/* 05 Ayna */}
+        {/* 05 Mevduat nerede duruyor. Deploy ile seed arasında Sanity'de alan yoksa 05 ve 06 çizilmez. */}
+        {deposits && (
+          <section id="deposits" aria-labelledby="deposits-title" className={band("paper")}>
+            <div className={wrap}>
+              {head(deposits.head, "deposits-title")}
+              <SmeDeposits deposits={deposits} template={t} />
+              <ul className="mt-[clamp(28px,4vw,40px)] mb-0 grid list-none gap-2 p-0 min-[861px]:grid-cols-2 min-[861px]:gap-x-10">
+                {deposits.lines.map((l) => (
+                  <li key={l} className="border-t border-rule pt-3 text-[15.5px]">
+                    {text(l)}
+                  </li>
+                ))}
+              </ul>
+              <SmeReading label={readingLabel} text={deposits.reading} template={t} className="mt-[clamp(28px,4vw,40px)] max-w-[72ch]" />
+            </div>
+          </section>
+        )}
+
+        {/* 06 Boşluğu kim dolduruyor */}
+        {gap && (
+          <section id="gap" aria-labelledby="gap-title" className={band("white")}>
+            <div className={wrap}>
+              {head(gap.head, "gap-title")}
+              <SmeCounts figures={gap.stats} locale={locale} template={t} />
+              <p className="mt-[clamp(32px,5vw,56px)] mb-6 max-w-[40ch] font-display text-[clamp(22px,2.6vw,30px)] leading-[1.2] font-bold tracking-[-0.02em]">{gap.intro}</p>
+              <SmeLadder gap={gap} locale={locale} template={t} />
+              <p className="mt-6 mb-0 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-rule pt-3 text-[15px]">
+                <span>{text(gap.scale.text)}</span>{" "}
+                <span className="bg-paper px-1.5 py-0.5 font-mono text-[10.5px] font-medium tracking-[0.08em] text-stone uppercase">{gap.scale.tag}</span>
+              </p>
+
+              <h3 className={`${small} mt-[clamp(40px,6vw,64px)] mb-4`}>{gap.dealsTitle}</h3>
+              <ol className="m-0 grid max-w-[760px] list-none p-0">
+                {gap.deals.map((d) => (
+                  <li key={d.date} className="group relative grid grid-cols-[18px_minmax(0,1fr)] gap-x-3 pb-5 last:pb-0">
+                    <span aria-hidden="true" className="relative">
+                      <span className="absolute top-[6px] left-[4px] size-[10px] border-2 border-ink bg-white" />
+                      <span className="absolute top-[18px] bottom-[-14px] left-[8px] w-[2px] bg-rule group-last:hidden" />
+                    </span>
+                    <div className="grid gap-0.5">
+                      <span className="font-mono text-[12px] tracking-[0.08em] text-stone uppercase">{d.date}</span>{" "}
+                      <p className="m-0 text-[15.5px]">{text(d.text)}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-5 mb-0 max-w-[60ch] font-display text-[19px] leading-[1.3] font-bold tracking-[-0.015em]">{gap.dealsLine}</p>
+
+              <div className="mt-[clamp(48px,7vw,80px)] grid gap-5 border-t-2 border-ink pt-[clamp(20px,3vw,28px)]">
+                <h3 className="m-0 max-w-[24ch] font-display text-[clamp(24px,3vw,36px)] leading-[1.1] font-extrabold tracking-[-0.025em] text-balance">{gap.uk.title}</h3>
+                <p className="m-0 max-w-[64ch] text-stone">{gap.uk.intro}</p>
+                <SmeMoneyPath uk={gap.uk} template={t} />
+                <p className="m-0 max-w-[72ch] text-[14.5px] text-stone">{text(gap.uk.footnote)}</p>
+                <div className="mt-2 grid grid-cols-2 gap-3 min-[981px]:grid-cols-4 min-[981px]:gap-4">
+                  {gap.uk.stats.map((s) => (
+                    <article key={s.value} className="grid min-w-0 content-start gap-2 border-t-2 border-ink bg-paper p-[clamp(14px,2vw,20px)]">
+                      <span className="font-display text-[clamp(26px,3vw,40px)] leading-none font-extrabold tracking-[-0.035em] tabular-nums">{s.value}</span>{" "}
+                      <p className="m-0 text-[14px] leading-[1.45]">{text(s.text)}</p>
+                    </article>
+                  ))}
+                </div>
+                <p className="m-0 max-w-[72ch] text-[13.5px] text-stone">{text(gap.uk.note)}</p>
+              </div>
+
+              <SmeReading label={readingLabel} text={gap.reading} template={t} className="mt-[clamp(32px,5vw,48px)] max-w-[72ch]" />
+            </div>
+          </section>
+        )}
+
+        {/* 07 Ayna */}
         <section id="mirror" aria-labelledby="mirror-title" className={band("paper")}>
           <div className={wrap}>
             {head(mirror.head, "mirror-title")}
@@ -137,7 +210,7 @@ export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
           </div>
         </section>
 
-        {/* 06 Takvim */}
+        {/* 08 Takvim */}
         <section id="calendar" aria-labelledby="calendar-title" className={band("white")}>
           <div className={wrap}>
             {head(timeline.head, "calendar-title")}
@@ -155,7 +228,7 @@ export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
           </div>
         </section>
 
-        {/* 07 Sekiz boşluk */}
+        {/* 09 Sekiz boşluk */}
         <section id="gaps" aria-labelledby="gaps-title" className={band("paper")}>
           <div className={wrap}>
             {head(gaps.head, "gaps-title")}
@@ -224,6 +297,14 @@ export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
                           <a href={s.href} target="_blank" rel="noopener" className="break-words">
                             {new URL(s.href).hostname}
                           </a>
+                          {s.also && (
+                            <>
+                              {" "}
+                              <a href={s.also} target="_blank" rel="noopener" className="break-words">
+                                {new URL(s.also).hostname}
+                              </a>
+                            </>
+                          )}
                         </span>
                       </li>
                     ))}

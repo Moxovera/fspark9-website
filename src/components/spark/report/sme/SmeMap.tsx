@@ -60,8 +60,9 @@ const labelPos = (p: SmePlayer, x: number, y: number) => {
  * 02 Harita: dikey eksen bilanço gücü, yatay eksen platform genişliği.
  * Sağ üst köşe boş, orada Flare dilim. Noktaya ya da alttaki düğmeye
  * dokununca kart açılır (kendini nasıl anlatıyor, kozu, zayıf karnı).
- * "Qonto banka lisansı alırsa" düğmesi Qonto'yu dilimin kenarına bir kez
- * kaydırır; reduced-motion'da hareketsiz yer değiştirir. Etiketler dar
+ * "Qonto banka lisansını aldı" düğmesi Qonto'yu dilimin kenarına bir kez
+ * kaydırır, nokta yerine oturunca lisans satırı gelir (`sme-qonto-line`);
+ * reduced-motion'da hareketsiz yer değiştirir. Etiketler dar
  * ekranda gizli, düğmeler her genişlikte.
  */
 export default function SmeMap({ map, readingLabel, template }: SmeMapProps) {
@@ -204,7 +205,7 @@ export default function SmeMap({ map, readingLabel, template }: SmeMapProps) {
           </button>
           {moved && (
             <div className="grid gap-4">
-              <p className="m-0 text-[15.5px]">
+              <p className="sme-qonto-line m-0 text-[15.5px]">
                 <Psd3Text text={map.qonto.text} template={template} />
               </p>
               <SmeReading label={readingLabel} text={map.qonto.reading} template={template} />

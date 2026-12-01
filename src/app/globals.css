@@ -1044,3 +1044,54 @@ html:not(.js) .video-only { display: none; }
     transition: none;
   }
 }
+
+/* Almanya KOBİ raporu (Nº 05). 05 Mevduat: jetonlar soldan sağa, satır satır
+   bir kez dolar; ızgara her seçimde yeniden kurulur. Görünene kadar boş
+   (sadece JS açıkken). 06 Merdiven: çubuklar bir kez uzar. */
+@keyframes sme-token {
+  from { transform: scale(0); }
+  to { transform: none; }
+}
+.sme-token { animation: sme-token 260ms var(--ease-brand) both; animation-delay: calc(var(--i) * 9ms); }
+.js .sme-tokens[data-wait] .sme-token { animation: none; transform: scale(0); }
+@keyframes sme-bar {
+  from { transform: scaleX(0); }
+  to { transform: none; }
+}
+.sme-bar { transform-origin: left center; animation: sme-bar 700ms var(--ease-brand) both; }
+.js .sme-bar[data-wait] { animation: none; transform: scaleX(0); }
+
+/* 06 Paranın yolu: dört kutu sırayla yanar, çizgi bir kez çizilir, sonra cümle. */
+@keyframes sme-path-step {
+  from { background-color: var(--white); color: var(--ink); }
+}
+@keyframes sme-path-line-x {
+  from { transform: scaleX(0); }
+  to { transform: none; }
+}
+@keyframes sme-path-line-y {
+  from { transform: scaleY(0); }
+  to { transform: none; }
+}
+.sme-path-step { animation: sme-path-step 380ms var(--ease-brand) both; animation-delay: calc(var(--i) * 450ms); }
+.sme-path-line { transform-origin: top center; animation: sme-path-line-y 1500ms var(--ease-brand) both; }
+@media (min-width: 861px) {
+  .sme-path-line { transform-origin: left center; animation-name: sme-path-line-x; }
+}
+@keyframes sme-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.sme-path-result { animation: sme-fade 400ms var(--ease-brand) both; animation-delay: 1900ms; }
+/* 02 Harita: Qonto noktası dilime oturunca (900ms) lisans satırı gelir. */
+.sme-qonto-line { animation: sme-fade 400ms var(--ease-brand) 900ms both; }
+@media (prefers-reduced-motion: reduce) {
+  .sme-token,
+  .sme-bar,
+  .sme-path-step,
+  .sme-path-line,
+  .sme-path-result,
+  .sme-qonto-line { animation: none; }
+  .js .sme-tokens[data-wait] .sme-token,
+  .js .sme-bar[data-wait] { transform: none; }
+}

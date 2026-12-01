@@ -87,6 +87,10 @@
         {
           "title": "En büyük boşluk.",
           "text": "15.000-250.000 euro arasında hızlı, veriyle karar veren ve teşvike bağlanabilen kredi."
+        },
+        {
+          "title": "Mevduatı krediye çeviren hâlâ şube.",
+          "text": "Volksbank'larda 100 euronun 89'u krediye dönüyor, N26'da müşterinin kendisine dönen 3 euro."
         }
       ],
       "questionLabel": "Bu raporun sorusu",
@@ -273,11 +277,11 @@
       ],
       "note": "Fyrst, N26 ve Revolut sağ üste en yakın olanlar, çünkü banka lisansları var. Ama hiçbiri Almanya'da KOBİ kredisinde ciddi bir pay almış değil.",
       "qonto": {
-        "button": "Qonto banka lisansı alırsa",
+        "button": "Qonto banka lisansını aldı",
         "reset": "Haritayı geri al",
         "x": 7.55,
         "y": 6.85,
-        "text": "Qonto Fransız denetçi ACPR'den lisans bekliyor. Lisansla kredi, mevduat ve yatırım ürünleri geliyor.[6]",
+        "text": "Kasım 2026'da ACPR ve ECB lisansı verdi. İlk kredi ürünleri 2027'nin ilk yarısında.[45]",
         "reading": "Sağ alttan sağ üste geçen ilk büyük oyuncu olur. Dijitaller ilk kez Hausbank'ın asıl kalesine, krediye yürür."
       }
     },
@@ -521,7 +525,7 @@
             }
           }
         ],
-        "finalLine": "15.000 ile 250.000 euro arasında hızlı kredi veren kimse yok.",
+        "finalLine": "15.000 ile 250.000 euro arasında hem hızlı hem ucuz kredi veren kimse yok.",
         "finalNote": "Raporun en büyük boşluğu bu."
       },
       "invoice": {
@@ -533,9 +537,339 @@
         "question": "Faturayı ilk gören, krediyi de ilk verebilir mi?"
       }
     },
-    "mirror": {
+    "deposits": {
       "head": {
         "index": "05",
+        "label": "Mevduat nerede duruyor",
+        "title": "Para dijitalde birikiyor, kredi şubeden çıkıyor.",
+        "lede": "Bir bankaya yatan her 100 euronun kaçı krediye dönüyor? Almanya'da bu sorunun en net cevabını hâlâ Sparkasse ve Volksbank veriyor. İngiltere'de ise cevap KOBİ'ye odaklanmış dijital bankalardan geliyor."
+      },
+      "countryLabel": "Ülke",
+      "banksLabel": "Bankalar",
+      "outOfTemplate": "{n} / 100",
+      "countries": [
+        {
+          "key": "de",
+          "label": "Almanya",
+          "banks": [
+            {
+              "key": "vr",
+              "name": "Volksbanken ve Raiffeisenbanken",
+              "tokens": 89,
+              "card": "925 milyar euro mevduat, 827 milyar euro kredi. 2025 sonu.[37]",
+              "aria": "100 eurodan 89'u krediye dönüyor."
+            },
+            {
+              "key": "sparkassen",
+              "name": "Sparkassen",
+              "tokens": 87,
+              "card": "Yaklaşık 1.247 milyar euro mevduat. Mevduat krediyi 166 milyar euro aşıyor. 2025 sonu.[38][39]",
+              "aria": "100 eurodan 87'si krediye dönüyor."
+            },
+            {
+              "key": "n26",
+              "name": "N26",
+              "tokens": 37,
+              "card": "10,6 milyar euro mevduatın karşısında 3,9 milyar euro kredi var. Ama yarısı Hollanda'dan satın alınmış konut kredisi, bir kısmı da belediyelere verilmiş. Müşterinin kendisine giden kredi 330 milyon euro. BaFin Aralık 2025'te Hollanda'daki yeni konut kredisini durdurdu.[42][44]",
+              "aria": "100 eurodan 37'si krediye dönüyor.",
+              "split": {
+                "label": "Sadece müşteriye giden kredi",
+                "tokens": 3,
+                "aria": "100 eurodan 3'ü müşterinin kendisine kredi olarak dönüyor.",
+                "parts": [
+                  {
+                    "label": "Hollanda konut kredileri",
+                    "value": "18,5",
+                    "tokens": 19,
+                    "tone": "ink"
+                  },
+                  {
+                    "label": "Belediyelere kredi",
+                    "value": "15,5",
+                    "tokens": 15,
+                    "tone": "stone"
+                  },
+                  {
+                    "label": "Kredili hesap ve taksitli kredi",
+                    "value": "3,1",
+                    "tokens": 3,
+                    "tone": "flare"
+                  }
+                ]
+              },
+              "note": "Kaynak N26 SE 2025 faaliyet raporu. Oranlar bizim hesabımız."
+            },
+            {
+              "key": "qonto-finom",
+              "name": "Qonto ve Finom",
+              "tokens": 0,
+              "card": "Qonto Kasım 2026'ya kadar ödeme kuruluşuydu ve mevduatı krediye çeviremezdi. Finom krediyi bağımsız bir yatırım fonu üzerinden veriyor. İkisinde de hesaptaki para kendi kredi defterine girmiyor.[45][24]",
+              "aria": "100 eurodan hiçbiri krediye dönmüyor."
+            }
+          ]
+        },
+        {
+          "key": "uk",
+          "label": "İngiltere",
+          "banks": [
+            {
+              "key": "oaknorth",
+              "name": "OakNorth",
+              "tokens": 72,
+              "card": "6,1 milyar sterlin mevduat, 4,4 milyar sterlin kredi. Büyümeyi neredeyse tamamen bireysel mevduatla fonluyor. 2024 sonu.[46]",
+              "aria": "100 sterlinden 72'si krediye dönüyor."
+            },
+            {
+              "key": "allica",
+              "name": "Allica",
+              "tokens": 65,
+              "card": "5,7 milyar sterlin mevduat, 3,7 milyar sterlin kredi. Sadece yerleşik KOBİ'lere odaklı. 2025.[47]",
+              "aria": "100 sterlinden 65'i krediye dönüyor."
+            },
+            {
+              "key": "starling",
+              "name": "Starling",
+              "tokens": 39,
+              "card": "12,1 milyar sterlin mevduat, 4,7 milyar sterlin kredi. Kredilerin yüzde 92'si konut kredisi. KOBİ'ye kullandırılan kredi Mart 2026'ya kadar bir yılda yarıya inip 222 milyon sterline düştü. Eylül 2026'dan beri uygulamadaki işletme kredisi Starling'in değil, iwoca'nın.[48][49][64]",
+              "aria": "100 sterlinden 39'u krediye dönüyor.",
+              "split": {
+                "label": "Sadece KOBİ kredisi",
+                "tokens": 2,
+                "aria": "100 sterlinden 2'si KOBİ kredisine dönüyor."
+              }
+            },
+            {
+              "key": "monzo",
+              "name": "Monzo",
+              "tokens": 10,
+              "card": "25,7 milyar sterlin mevduat, 2,6 milyar sterlin kredi. Mart 2026.[50]",
+              "aria": "100 sterlinden 10'u krediye dönüyor."
+            },
+            {
+              "key": "revolut",
+              "name": "Revolut",
+              "tokens": 4,
+              "card": "50,2 milyar sterlin müşteri bakiyesi, 2,2 milyar sterlin kredi. Bakiyeye ortak kurumlarda tutulan para da dahil. 2025 sonu.[51]",
+              "aria": "100 sterlinden 4'ü krediye dönüyor."
+            }
+          ]
+        }
+      ],
+      "lines": [
+        "KPMG'ye göre İngiltere'deki neobankaların büyük kısmında bu oran yüzde 30'un altında.[52]",
+        "Ama İngiltere'de KOBİ'ye verilen banka kredisinin yüzde 60'ı challenger ve uzman bankalardan geliyor. Banka dışı kredi verenlerle birlikte bu pay yüzde 68.[53]"
+      ],
+      "reading": "İki ülkede de uygulama bankaları parayı topluyor ama krediye çevirmiyor. Fark şurada: İngiltere'de mevduatı KOBİ kredisine çeviren dijital bankalar var, Allica ve OakNorth. Almanya'da bu sandalye boş. Mevduatı krediye çeviren yer hâlâ şube ve yalnızca Sparkasse'lerde Mittelstand'a ait 200 milyar euro hesapta duruyor.[41]"
+    },
+    "gap": {
+      "head": {
+        "index": "06",
+        "label": "Boşluğu kim dolduruyor",
+        "title": "Hızlı kredi geldi. Ucuz ve uzun vadeli olan hâlâ yok.",
+        "lede": "Bankalar kısınca boşluğa yeni kredi verenler girdi. Çoğu kendi mevduatıyla değil, fonlardan ve bankalardan aldığı parayla çalışıyor."
+      },
+      "stats": [
+        {
+          "value": "%18,8",
+          "to": 18.8,
+          "decimals": 1,
+          "template": "%{n}",
+          "label": "KOBİ'lerin sadece bu kadarı bankayla kredi görüşüyor. 2026'nın üçüncü çeyreği, dip seviye.[60]"
+        },
+        {
+          "value": "%35,9",
+          "to": 35.9,
+          "decimals": 1,
+          "template": "%{n}",
+          "label": "Görüşenlerin bu kadarı bankayı kısıtlayıcı buluyor.[60]"
+        },
+        {
+          "value": "%63",
+          "to": 63,
+          "decimals": 0,
+          "template": "%{n}",
+          "label": "Kredi kullanmayacağını söyleyen KOBİ'lerin asıl sebebi borçlanmak istememek. Ocak 2026.[61]"
+        }
+      ],
+      "intro": "Kaan'ın makine için 80.000 euroya ihtiyacı vardı. Kapıları bir de böyle dene.",
+      "amountLabel": "Tutar",
+      "termLabel": "Vade",
+      "terms": {
+        "12": "12 ay",
+        "60": "60 ay"
+      },
+      "ticks": [
+        {
+          "at": 1000,
+          "label": "1.000"
+        },
+        {
+          "at": 10000,
+          "label": "10.000"
+        },
+        {
+          "at": 100000,
+          "label": "100.000"
+        },
+        {
+          "at": 1000000,
+          "label": "1 milyon"
+        },
+        {
+          "at": 5000000,
+          "label": "5 milyon"
+        }
+      ],
+      "rowLabels": {
+        "amount": "Tutar",
+        "term": "Vade",
+        "price": "Fiyat",
+        "money": "Para kimin"
+      },
+      "undisclosed": "vade açıklanmamış",
+      "players": [
+        {
+          "key": "iwoca",
+          "name": "iwoca",
+          "min": 1000,
+          "max": 500000,
+          "fits": [
+            "12",
+            "60"
+          ],
+          "amount": "1.000-500.000 €",
+          "term": "1-60 ay",
+          "price": "aylık %1'den",
+          "money": "Fonlar ve bankalar. ABN AMRO ve Neuberger'in hatları. Almanya kredi defteri yaklaşık 400 milyon euro, 12 ayda ikiye katlandı. 2028 hedefi 1 milyar.[54][55]"
+        },
+        {
+          "key": "banxware",
+          "name": "Banxware",
+          "min": 1000,
+          "max": 250000,
+          "fits": [
+            "12"
+          ],
+          "amount": "1.000-250.000 €",
+          "term": "3, 6 veya 12 ay",
+          "price": "sabit ücret, aylık %1'den",
+          "money": "Banka. Kredilerin tamamını UniCredit grubundaki ortak banka üstleniyor. HypoVereinsbank ile birlikte Amazon satıcı panelinin içinde.[55][56]"
+        },
+        {
+          "key": "teylor",
+          "name": "Teylor",
+          "min": 50000,
+          "max": 1500000,
+          "fits": null,
+          "amount": "50.000-1.500.000 €",
+          "term": "açıklanmamış",
+          "price": "açıklanmamış",
+          "money": "Kredi fonları. creditshelf, Grenke'nin factoring işi ve Capetec'i satın aldı. Ödeme iki iş gününde.[58]"
+        },
+        {
+          "key": "holvi",
+          "name": "Holvi",
+          "min": 1000,
+          "max": 50000,
+          "fits": [
+            "12"
+          ],
+          "amount": "50.000 €'ya kadar",
+          "term": "kredi kartı",
+          "price": "açıklanmamış",
+          "money": "Kredi kartı limiti. Tüm hesap modellerine açıldı.[62]"
+        }
+      ],
+      "baseline": "Sparkasse ve KfW: uzun vade, teminat, haftalar.",
+      "youlend": {
+        "name": "YouLend",
+        "tag": "ciroya bağlı",
+        "amount": "ciroya bağlı",
+        "term": "ciroya bağlı",
+        "price": "açıklanmamış",
+        "money": "Ödemeyi satıştan keser. Tide'ın, comrce'un ve REA Card POS cihazlarının içinde. Ocak 2026'da Almanya ofisi açtı.[57]"
+      },
+      "lines": {
+        "12": "Hızlı kapı artık var. Ama vadeler kısa ve fiyat aylık yüzde 1'den başlıyor.",
+        "60": "Beş yıllık bir makine kredisinde fintech kapısı tek oyuncuya iniyor. Ucuz ve uzun vadeli kredi hâlâ şubede."
+      },
+      "scale": {
+        "text": "Sparkasse'lerin her 2.750 euroluk kredisine karşılık iwoca'nın Almanya'da 1 eurosu var.[40][54]",
+        "tag": "Bizim hesabımız"
+      },
+      "dealsTitle": "Kim kimi aldı",
+      "deals": [
+        {
+          "date": "2021 sonu",
+          "text": "Fincompare dört Volksbank, Atruvia ve DZ Bank'a geçti.[59]"
+        },
+        {
+          "date": "Nisan 2024",
+          "text": "Teylor zorlanan creditshelf'i satın aldı.[58]"
+        },
+        {
+          "date": "Ocak 2025",
+          "text": "Compeon da Fincompare'in çatısına girdi. Şubat 2026'dan beri Fynbiz altında.[59]"
+        },
+        {
+          "date": "Eylül 2025",
+          "text": "Teylor Capetec'i aldı.[58]"
+        },
+        {
+          "date": "Kasım 2026",
+          "text": "Qonto banka lisansını aldı. Finom Almanya'da yeni kredi ürünleri açtı.[45][63]"
+        }
+      ],
+      "dealsLine": "Kendi bilançosuyla kredi vermeye çalışan platformların çoğu bir bankanın ya da bir fonun çatısına girdi.",
+      "uk": {
+        "title": "İngiltere'de aynı film iki adım önde.",
+        "intro": "İngiltere'de büyük bankaların KOBİ'ye açık kredisi üç yılda yüzde 30 eridi. Boşluğu iwoca ve Funding Circle gibi banka olmayan kredi verenler doldurdu. Mevduatı bol bir neobanka olan Starling bile artık kendi işletme kredisini vermiyor.",
+        "button": "Kaan Londra'da olsaydı",
+        "steps": [
+          {
+            "title": "Mevduat",
+            "sub": "Bir İngiliz bankası ve Waterfall gibi fonlar[66]"
+          },
+          {
+            "title": "Kredi hattı",
+            "sub": "iwoca'ya 250 milyon sterlinlik yeni hat, Temmuz 2026[66]"
+          },
+          {
+            "title": "Kredi veren",
+            "sub": "iwoca, kararı veren ve riski taşıyan[64]"
+          },
+          {
+            "title": "Vitrin",
+            "sub": "Starling uygulaması, 1 milyon sterline kadar[64][65]"
+          }
+        ],
+        "result": "Kaan krediyi Starling'in uygulamasında görür, para iwoca'dan gelir, iwoca'nın parası da bir bankadan ve fonlardan.",
+        "footnote": "Starling krediden tamamen çıkmadı: Kasım 2026'da ilk işletme kredi kartını çıkardı. Ama vadeli KOBİ kredisini iwoca'ya bıraktı.[65][69]",
+        "stats": [
+          {
+            "value": "%30",
+            "text": "Büyük bankaların KOBİ'ye açık kredisi 2022'den 2025 sonuna 89,5 milyar sterlinden 62,6 milyara indi.[67]"
+          },
+          {
+            "value": "1,3 milyar £",
+            "text": "iwoca'nın 2025'te İngiltere'de verdiği kredi. Bir yılda yüzde 60 arttı, 58.000 kredi.[66]"
+          },
+          {
+            "value": "1,64 milyar £",
+            "text": "Funding Circle'ın 2025 kredi hacmi. Kredilerin yüzde 93'ü kendi bilançosunda değil, fonlarda, bankalarda ve sigortacılarda.[68]"
+          },
+          {
+            "value": "%60",
+            "text": "İngiltere'de KOBİ'ye verilen banka kredisinde challenger ve uzman bankaların payı. Büyük beşi beşinci yıl üst üste geçtiler.[53]"
+          }
+        ],
+        "note": "Akış ile stok farklı şeyler: 2025'te yeni banka kredisi yüzde 9 arttı, ama Covid döneminde verilen garantili krediler geri ödendikçe toplam stok küçülüyor.[53][67]"
+      },
+      "reading": "Almanya'daki alternatif kredi verenlerin çoğu aslında başkasının parasını dağıtıyor: fon hattı, bankaya devredilen kredi defteri ya da ortak banka. Bu model hızlı ama pahalı ve kısa vadeye sıkışıyor. İngiltere bu yolun nereye vardığını gösteriyor: bankalar ve fonlar KOBİ'ye doğrudan vermek yerine iwoca ve Funding Circle gibi kredi verenleri fonluyor, neobankalar da kendi uygulamalarını bu kredi verenlere vitrin olarak açıyor. Köprüyü kendi mevduatıyla kuran ise Allica ve OakNorth gibi KOBİ bankaları. Almanya'da iki yol da açık. Qonto'nun lisansı ilk testi olacak: ilk kredi ürünleri 2027'nin ilk yarısında.[45]"
+    },
+    "mirror": {
+      "head": {
+        "index": "07",
         "label": "Ayna",
         "title": "Müşteri şikayetleri",
         "lede": "Dijital müşteri \"hızlıydı ama kriz anında kimseyi bulamadım\" diyor. Geleneksel müşteri \"birisi var ama hiçbir şey ilerlemiyor\" diyor. Anahtarı çevir, son sütuna bak."
@@ -602,7 +936,7 @@
     },
     "timeline": {
       "head": {
-        "index": "06",
+        "index": "08",
         "label": "Takvim",
         "title": "Regülasyon takvimi 2025-2029",
         "lede": "Önümüzdeki iki yılda bu pazarı en çok bir banka değil, e-fatura değiştirecek. Bir olaya dokun."
@@ -700,7 +1034,7 @@
     },
     "gaps": {
       "head": {
-        "index": "07",
+        "index": "09",
         "label": "Fırsatlar",
         "title": "Pazardaki sekiz boşluk",
         "lede": "Hesabı iyi yapanın bilançosu yok, bilançosu olanın hesap deneyimi zayıf. Sekiz boşluk, en büyüğü önde."
@@ -764,11 +1098,12 @@
         "label": "fspark9 notu",
         "title": "Açık sorular"
       },
-      "intro": "Cevabı bu rapor vermiyor. Biz olsak şu üç soruyla başlardık:",
+      "intro": "Cevabı bu rapor vermiyor. Biz olsak şu dört soruyla başlardık:",
       "questions": [
         "Bilançosu olan banka ile platformu olan fintek krediyi nasıl paylaşır?",
         "Hesap dondurma bir ürün deneyimi olarak tasarlansa nasıl görünürdü?",
-        "2028'de faturayı ilk gören, krediyi de ilk verir mi?"
+        "2028'de faturayı ilk gören, krediyi de ilk verir mi?",
+        "Almanya'nın Allica'sı kim olacak: mevduatı olan bir KOBİ uzmanı mı, lisansı yeni gelen bir hesap uygulaması mı, yoksa mevduatını dijital bir kredi kanalına açan bir Sparkasse mi?"
       ],
       "linksLabel": "Bu sorular üzerinde çalışıyorsanız",
       "links": [
@@ -968,6 +1303,153 @@
               "href": "https://www.it-finanzmagazin.de/finom-started-mifid-reguliertes-zinskonto-mit-5-fuer-kmu-241289/"
             }
           ]
+        },
+        {
+          "title": "Mevduat nerede duruyor",
+          "items": [
+            {
+              "label": "BVR, yıllık basın toplantısı sunumu, 10 Mart 2026",
+              "href": "https://www.bvr.de/p.nsf/0/9604F8252F9B75BAC1258DB500373195/$file/BVR_PK_März_2026_Mar09_final_presse.pdf"
+            },
+            {
+              "label": "IT Finanzmagazin, Sparkassen dijitalleşme, 18 Mart 2026",
+              "href": "https://www.it-finanzmagazin.de/sparkassen-treiben-digitalisierung-und-wertpapieroffensive-voran-milliarden-fuer-zukunftsinvestitionen-241512/"
+            },
+            {
+              "label": "konto.org, Sparkasse bilançoları: aktif ve pasif fazlası",
+              "href": "https://www.konto.org/expertisen/sparkassen-bilanzen/aktiv-und-passivueberhang/"
+            },
+            {
+              "label": "Börsen-Zeitung, Sparkasse kredi taahhütleri",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/sparkassen-sagen-mehr-kredite-zu"
+            },
+            {
+              "label": "Börsen-Zeitung, Ulrich Reuter röportajı",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/wir-muessen-in-europa-den-kapitalmarkt-staerken"
+            },
+            {
+              "label": "N26 SE, 2025 faaliyet raporu ve konsolide finansal tablolar",
+              "href": "https://www.lobbyregister.bundestag.de/media/a2/fe/811259/N26_Financial-Report_.pdf"
+            },
+            {
+              "label": "Dr. Web, N26 2025 analizi",
+              "href": "https://www.drweb.de/n26/"
+            },
+            {
+              "label": "IT Finanzmagazin, BaFin ve N26, 15 Aralık 2025",
+              "href": "https://www.it-finanzmagazin.de/schon-wieder-bafin-ruegt-gravierende-maengel-bei-n26-und-untersagt-kreditneugeschaeft-in-den-niederlanden-237741/"
+            },
+            {
+              "label": "FinTech Futures, Qonto banka lisansı, Kasım 2026",
+              "href": "https://www.fintechfutures.com/digital-banking/french-fintech-qonto-secures-full-banking-licence"
+            },
+            {
+              "label": "OakNorth, 2024 faaliyet raporu",
+              "href": "https://oaknorth.co.uk/wp-content/uploads/2025/03/Annual_Report_2024.pdf"
+            },
+            {
+              "label": "Mortgage Solutions, Allica kredisi 3,7 milyar sterlin, 16 Nisan 2026",
+              "href": "https://www.mortgagesolutions.co.uk/specialist-lending/2026/04/16/allica-bank-reports-23-rise-in-lending-to-3-7bn/"
+            },
+            {
+              "label": "Starling Bank, 2025 faaliyet raporu ve eMarketer, Starling kredi defteri",
+              "href": "https://www.starlingbank.com/docs/annual-reports/Starling-Bank-Annual-Report-2025.pdf",
+              "also": "https://www.emarketer.com/content/uk-starling-acquisitions-lending-corporate-loans"
+            },
+            {
+              "label": "City AM, Starling kârı",
+              "href": "https://www.cityam.com/?p=2426689"
+            },
+            {
+              "label": "Payment Expert, Monzo 2026 mali yıl sonuçları, 19 Mayıs 2026",
+              "href": "https://paymentexpert.com/2026/05/19/monzo-fy2026-results-revenue-profit/"
+            },
+            {
+              "label": "Revolut, 2025 sonuçları, 24 Mart 2026",
+              "href": "https://www.revolut.com/en-AT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/"
+            },
+            {
+              "label": "KPMG UK, İngiliz bankalarının durumu",
+              "href": "https://kpmg.com/uk/en/insights/advisory/uk-state-of-the-banks-protecting-profitability-in-a-post-boom-era.html"
+            },
+            {
+              "label": "British Business Bank, Small Business Finance Markets 2025/26",
+              "href": "https://www.british-business-bank.co.uk/news-and-events/news/smaller-business-lending-markets-showing-signs-improvement-finds-latest-british-business-bank"
+            }
+          ]
+        },
+        {
+          "title": "Boşluğu kim dolduruyor",
+          "items": [
+            {
+              "label": "Unternehmeredition, iwoca 185 milyon euro kredi hattı, Ekim 2026",
+              "href": "https://www.unternehmeredition.de/neue-185-mio-eur-kreditlinie-fuer-den-mittelstand/"
+            },
+            {
+              "label": "Qonto, finansman ortakları (iwoca ve Banxware koşulları)",
+              "href": "https://qonto.com/de/financing"
+            },
+            {
+              "label": "Finextra, UniCredit ve Banxware",
+              "href": "https://www.finextra.com/newsarticle/46105/unicredit-invests-10-million-in-embedded-lending-platform-banxware"
+            },
+            {
+              "label": "The Paypers, YouLend ve REA Card",
+              "href": "https://thepaypers.com/payments/news/youlend-and-rea-card-launch-sme-financing-partnership"
+            },
+            {
+              "label": "Börsen-Zeitung, Teylor satın almaları ve financer.de, Teylor",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/naechster-ma-deal-fuer-digitalen-kmu-finanzierer",
+              "also": "https://financer.de/review/teylor/"
+            },
+            {
+              "label": "Börsen-Zeitung, Fincompare ve Compeon ve financer.de, Compeon",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/fincompare-kauft-compeon-konsolidierung-bei-kmu-plattformen",
+              "also": "https://financer.de/bewertung/compeon/"
+            },
+            {
+              "label": "KfW ve ifo Kredithürde, 2026 üçüncü çeyrek",
+              "href": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-ifo-Kredithuerde/KfW-ifo-Kredith%C3%BCrde-Q3-2026.pdf"
+            },
+            {
+              "label": "KfW Research, Fokus Nr. 543, Nisan 2026",
+              "href": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-543-April-2026-Kreditnutzung.pdf"
+            },
+            {
+              "label": "Börsen-Zeitung, Holvi kredi kartı",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/holvi-weitet-kreditkarte-fuer-kmu-deutlich-aus"
+            },
+            {
+              "label": "Alternative Credit Investor, Finom kredi ürünleri, 19 Kasım 2026",
+              "href": "https://alternativecreditinvestor.com/2026/11/19/finom-launches-new-credit-products-for-smes-in-germany-and-netherlands/"
+            },
+            {
+              "label": "Starling Bank, işletme kredisi ve iwoca, Starling işletme kredisi",
+              "href": "https://www.starlingbank.com/business/business-loans/",
+              "also": "https://www.iwoca.co.uk/lenders/starling-bank-business-loans"
+            },
+            {
+              "label": "FinTech Magazine, iwoca ve Starling, Eylül 2026",
+              "href": "https://fintechmagazine.com/news/iwoca-brings-1m-sme-loans-to-starling-bank-users"
+            },
+            {
+              "label": "iwoca, 250 milyon sterlinlik fonlama yapısı, 27 Temmuz 2026",
+              "href": "https://www.iwoca.co.uk/news/iwoca-closes-250m-funding-structure-with-a-leading-uk-bank"
+            },
+            {
+              "label": "London Loves Business, bankaların KOBİ kredisi (money.co.uk, UK Finance verisi)",
+              "href": "https://londonlovesbusiness.com/banks-have-pulled-27bn-from-britains-small-businesses/"
+            },
+            {
+              "label": "Funding Circle, 2025 sonuçları ve sunum transkripti",
+              "href": "https://corporate.fundingcircle.com/media/newsroom/full-year-2025-results",
+              "also": "https://corporate.fundingcircle.com/media/f23bjkc1/funding-circle_fy25_transcript.pdf"
+            },
+            {
+              "label": "Starling Bank, işletme kredi kartı, 6 Kasım 2026",
+              "href": "https://www.starlingbank.com/news/starling-to-launch-fee-free-business-credit-card-with-uncapped-1-cashback/"
+            }
+          ]
         }
       ],
       "foot": "Bilgiler 1 Ekim 2026 itibarıyla açık kaynaklardan derlendi. Oyuncuların müşteri sayıları şirketlerin kendi açıklamaları ve çoğu Avrupa toplamı. Fiyatlar kampanyasız liste fiyatları. Harita konumları, Kaan'ın hikâyesi ve \"Bizim okumamız\" işaretli cümleler fspark9 analizidir, yatırım ya da hukuki tavsiye değildir."
@@ -1061,6 +1543,10 @@
         {
           "title": "The biggest gap.",
           "text": "Fast, data driven lending between €15,000 and €250,000 that can plug into public subsidies."
+        },
+        {
+          "title": "Deposits still become loans at the branch.",
+          "text": "Volksbanken lend out 89 of every 100 euros, N26 lends 3 of them to its own customers."
         }
       ],
       "questionLabel": "The question behind this report",
@@ -1247,11 +1733,11 @@
       ],
       "note": "Fyrst, N26 and Revolut sit closest to the top right because they hold banking licences. None of them has a real share of SME lending in Germany.",
       "qonto": {
-        "button": "If Qonto gets its banking licence",
+        "button": "Qonto got its banking licence",
         "reset": "Put the map back",
         "x": 7.55,
         "y": 6.85,
-        "text": "Qonto is waiting for a licence from the French supervisor ACPR. Lending, deposits and investment products come with it.[6]",
+        "text": "ACPR and the ECB granted it in November 2026. First loan products are due in the first half of 2027.[45]",
         "reading": "It would be the first big player to cross from bottom right to top right. For the first time a digital player would march on the Hausbank's real stronghold: credit."
       }
     },
@@ -1495,7 +1981,7 @@
             }
           }
         ],
-        "finalLine": "Nobody lends fast between €15,000 and €250,000.",
+        "finalLine": "Nobody lends between 15,000 and 250,000 euros both fast and cheap.",
         "finalNote": "That is the biggest gap in this report."
       },
       "invoice": {
@@ -1507,9 +1993,339 @@
         "question": "Whoever sees the invoice first, can they lend first too?"
       }
     },
-    "mirror": {
+    "deposits": {
       "head": {
         "index": "05",
+        "label": "Where the deposits sit",
+        "title": "The money piles up in apps. The loans still come from the branch.",
+        "lede": "Out of every 100 euros a bank takes in, how many go back out as loans? In Germany the clearest answer still comes from Sparkassen and Volksbanken. In the UK it comes from digital banks built for small businesses."
+      },
+      "countryLabel": "Country",
+      "banksLabel": "Banks",
+      "outOfTemplate": "{n} / 100",
+      "countries": [
+        {
+          "key": "de",
+          "label": "Germany",
+          "banks": [
+            {
+              "key": "vr",
+              "name": "Volksbanken and Raiffeisenbanken",
+              "tokens": 89,
+              "card": "925 billion euros in deposits, 827 billion in loans. End of 2025.[37]",
+              "aria": "89 of every 100 euros go back out as loans."
+            },
+            {
+              "key": "sparkassen",
+              "name": "Sparkassen",
+              "tokens": 87,
+              "card": "About 1,247 billion euros in deposits. Deposits exceed loans by 166 billion. End of 2025.[38][39]",
+              "aria": "87 of every 100 euros go back out as loans."
+            },
+            {
+              "key": "n26",
+              "name": "N26",
+              "tokens": 37,
+              "card": "3.9 billion euros of loans sit against 10.6 billion in deposits. Half of it is Dutch mortgages bought in, and a big slice is lending to municipalities. Credit that actually reaches N26 customers is 330 million. BaFin stopped new Dutch mortgage lending in December 2025.[42][44]",
+              "aria": "37 of every 100 euros go back out as loans.",
+              "split": {
+                "label": "Only credit to customers",
+                "tokens": 3,
+                "aria": "3 of every 100 euros go back out as credit to N26's own customers.",
+                "parts": [
+                  {
+                    "label": "Dutch mortgages",
+                    "value": "18.5",
+                    "tokens": 19,
+                    "tone": "ink"
+                  },
+                  {
+                    "label": "Loans to municipalities",
+                    "value": "15.5",
+                    "tokens": 15,
+                    "tone": "stone"
+                  },
+                  {
+                    "label": "Overdrafts and instalment loans",
+                    "value": "3.1",
+                    "tokens": 3,
+                    "tone": "flare"
+                  }
+                ]
+              },
+              "note": "Source N26 SE 2025 management report. Ratios are our calculation."
+            },
+            {
+              "key": "qonto-finom",
+              "name": "Qonto and Finom",
+              "tokens": 0,
+              "card": "Until November 2026 Qonto was a payment institution and could not lend out deposits. Finom lends through an independent investment fund. In both cases the money in the account never reaches their own loan book.[45][24]",
+              "aria": "None of every 100 euros goes back out as loans."
+            }
+          ]
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "banks": [
+            {
+              "key": "oaknorth",
+              "name": "OakNorth",
+              "tokens": 72,
+              "card": "6.1 billion pounds in deposits, 4.4 billion in loans, funded almost entirely by retail savings. End of 2024.[46]",
+              "aria": "72 of every 100 pounds go back out as loans."
+            },
+            {
+              "key": "allica",
+              "name": "Allica",
+              "tokens": 65,
+              "card": "5.7 billion pounds in deposits, 3.7 billion in loans. Built only for established small businesses. 2025.[47]",
+              "aria": "65 of every 100 pounds go back out as loans."
+            },
+            {
+              "key": "starling",
+              "name": "Starling",
+              "tokens": 39,
+              "card": "12.1 billion pounds in deposits, 4.7 billion in loans, 92 percent of them mortgages. Drawn small business lending halved in a year to 222 million pounds by March 2026. Since September 2026 the business loan in the Starling app is iwoca's, not Starling's.[48][49][64]",
+              "aria": "39 of every 100 pounds go back out as loans.",
+              "split": {
+                "label": "Small business loans only",
+                "tokens": 2,
+                "aria": "2 of every 100 pounds go back out as small business loans."
+              }
+            },
+            {
+              "key": "monzo",
+              "name": "Monzo",
+              "tokens": 10,
+              "card": "25.7 billion pounds in deposits, 2.6 billion in loans. March 2026.[50]",
+              "aria": "10 of every 100 pounds go back out as loans."
+            },
+            {
+              "key": "revolut",
+              "name": "Revolut",
+              "tokens": 4,
+              "card": "50.2 billion pounds in customer balances, 2.2 billion in loans. Balances include money held with partner institutions. End of 2025.[51]",
+              "aria": "4 of every 100 pounds go back out as loans."
+            }
+          ]
+        }
+      ],
+      "lines": [
+        "KPMG finds most UK neobanks lend out less than 30 percent of their deposits.[52]",
+        "Yet challenger and specialist banks made 60 percent of UK small business bank lending in 2025. Add non-bank lenders and it is 68 percent.[53]"
+      ],
+      "reading": "In both countries the app banks gather the money and barely lend it. The difference is that the UK has digital banks that turn deposits into small business loans, Allica and OakNorth. In Germany that seat is empty. The branch is still where deposits become credit, and Sparkassen alone hold 200 billion euros of Mittelstand cash.[41]"
+    },
+    "gap": {
+      "head": {
+        "index": "06",
+        "label": "Who fills the gap",
+        "title": "Fast credit has arrived. Cheap, long credit has not.",
+        "lede": "As banks pulled back, new lenders stepped in. Most of them do not lend their own deposits. They lend money borrowed from funds and banks."
+      },
+      "stats": [
+        {
+          "value": "18.8%",
+          "to": 18.8,
+          "decimals": 1,
+          "template": "{n}%",
+          "label": "Only this share of SMEs talked to a bank about a loan in Q3 2026, near the bottom of the series.[60]"
+        },
+        {
+          "value": "35.9%",
+          "to": 35.9,
+          "decimals": 1,
+          "template": "{n}%",
+          "label": "Of those who did, this many found the bank restrictive.[60]"
+        },
+        {
+          "value": "63%",
+          "to": 63,
+          "decimals": 0,
+          "template": "{n}%",
+          "label": "Of SMEs who would skip a loan, this many say the reason is not wanting debt. January 2026.[61]"
+        }
+      ],
+      "intro": "Kaan needed 80,000 euros for a new machine. Try the doors again, this way.",
+      "amountLabel": "Amount",
+      "termLabel": "Term",
+      "terms": {
+        "12": "12 months",
+        "60": "60 months"
+      },
+      "ticks": [
+        {
+          "at": 1000,
+          "label": "1,000"
+        },
+        {
+          "at": 10000,
+          "label": "10,000"
+        },
+        {
+          "at": 100000,
+          "label": "100,000"
+        },
+        {
+          "at": 1000000,
+          "label": "1 million"
+        },
+        {
+          "at": 5000000,
+          "label": "5 million"
+        }
+      ],
+      "rowLabels": {
+        "amount": "Amount",
+        "term": "Term",
+        "price": "Price",
+        "money": "Whose money"
+      },
+      "undisclosed": "term not disclosed",
+      "players": [
+        {
+          "key": "iwoca",
+          "name": "iwoca",
+          "min": 1000,
+          "max": 500000,
+          "fits": [
+            "12",
+            "60"
+          ],
+          "amount": "€1,000-500,000",
+          "term": "1-60 months",
+          "price": "from 1% a month",
+          "money": "Funds and banks, through lines from ABN AMRO and Neuberger. German book close to 400 million euros, doubled in 12 months. Target 1 billion by 2028.[54][55]"
+        },
+        {
+          "key": "banxware",
+          "name": "Banxware",
+          "min": 1000,
+          "max": 250000,
+          "fits": [
+            "12"
+          ],
+          "amount": "€1,000-250,000",
+          "term": "3, 6 or 12 months",
+          "price": "fixed fee, from 1% a month",
+          "money": "A bank. A partner bank in the UniCredit group takes the whole loan book. Sits inside Amazon's seller portal together with HypoVereinsbank.[55][56]"
+        },
+        {
+          "key": "teylor",
+          "name": "Teylor",
+          "min": 50000,
+          "max": 1500000,
+          "fits": null,
+          "amount": "€50,000-1,500,000",
+          "term": "not disclosed",
+          "price": "not disclosed",
+          "money": "Credit funds. Bought creditshelf, Grenke's factoring arm and Capetec. Pays out in two working days.[58]"
+        },
+        {
+          "key": "holvi",
+          "name": "Holvi",
+          "min": 1000,
+          "max": 50000,
+          "fits": [
+            "12"
+          ],
+          "amount": "up to €50,000",
+          "term": "credit card",
+          "price": "not disclosed",
+          "money": "A credit card limit, now open on every account plan.[62]"
+        }
+      ],
+      "baseline": "Sparkasse and KfW: long terms, collateral, weeks.",
+      "youlend": {
+        "name": "YouLend",
+        "tag": "tied to sales",
+        "amount": "tied to sales",
+        "term": "tied to sales",
+        "price": "not disclosed",
+        "money": "Takes repayment as a share of sales. Sits inside Tide, comrce and REA Card's POS terminals. Opened a German office in January 2026.[57]"
+      },
+      "lines": {
+        "12": "There is a fast door now. But terms are short and pricing starts at 1 percent a month.",
+        "60": "For a five year machine loan the fintech doors narrow to one. Cheap, long credit is still at the branch."
+      },
+      "scale": {
+        "text": "For every 2,750 euros Sparkassen have lent, iwoca has lent 1 euro in Germany.[40][54]",
+        "tag": "Our calculation"
+      },
+      "dealsTitle": "Who bought whom",
+      "deals": [
+        {
+          "date": "Late 2021",
+          "text": "Fincompare went to four Volksbanken, Atruvia and DZ Bank.[59]"
+        },
+        {
+          "date": "April 2024",
+          "text": "Teylor bought struggling creditshelf.[58]"
+        },
+        {
+          "date": "January 2025",
+          "text": "Compeon moved under Fincompare. Since February 2026 it sits under Fynbiz.[59]"
+        },
+        {
+          "date": "September 2025",
+          "text": "Teylor bought Capetec.[58]"
+        },
+        {
+          "date": "November 2026",
+          "text": "Qonto got its banking licence. Finom launched new credit products in Germany.[45][63]"
+        }
+      ],
+      "dealsLine": "Most platforms that tried to lend off their own balance sheet ended up under a bank or a fund.",
+      "uk": {
+        "title": "In the UK the same film is two scenes ahead.",
+        "intro": "In the UK, high street banks' outstanding small business lending shrank by 30 percent in three years. Non-bank lenders like iwoca and Funding Circle filled the gap. Even Starling, a neobank full of deposits, no longer makes its own business loans.",
+        "button": "If Kaan were in London",
+        "steps": [
+          {
+            "title": "Deposits",
+            "sub": "A UK bank and funds like Waterfall[66]"
+          },
+          {
+            "title": "Credit line",
+            "sub": "A new 250 million pound line for iwoca, July 2026[66]"
+          },
+          {
+            "title": "Lender",
+            "sub": "iwoca makes the decision and carries the risk[64]"
+          },
+          {
+            "title": "Storefront",
+            "sub": "The Starling app, up to 1 million pounds[64][65]"
+          }
+        ],
+        "result": "Kaan sees the loan in Starling's app. The money comes from iwoca, and iwoca's money comes from a bank and funds.",
+        "footnote": "Starling has not left credit entirely. It launched its first business credit card in November 2026. Term loans for small businesses, though, it handed to iwoca.[65][69]",
+        "stats": [
+          {
+            "value": "30%",
+            "text": "High street banks' outstanding small business credit fell from 89.5 billion pounds in 2022 to 62.6 billion at the end of 2025.[67]"
+          },
+          {
+            "value": "£1.3bn",
+            "text": "What iwoca lent in the UK in 2025, up 60 percent in a year, across 58,000 loans.[66]"
+          },
+          {
+            "value": "£1.64bn",
+            "text": "Funding Circle's 2025 originations. 93 percent of the loans sit not on its balance sheet but with asset managers, banks and insurers.[68]"
+          },
+          {
+            "value": "60%",
+            "text": "Challenger and specialist banks' share of UK small business bank lending. They have beaten the big five for a fifth year in a row.[53]"
+          }
+        ],
+        "note": "Flow and stock are different things. New bank lending rose 9 percent in 2025, but the total keeps shrinking as Covid era guaranteed loans are repaid.[53][67]"
+      },
+      "reading": "Most alternative lenders in Germany are really distributing someone else's money: a fund line, a loan book handed to a bank, a partner bank. It is fast, but it is expensive and stuck at short terms. The UK shows where this road leads. Banks and funds finance lenders like iwoca and Funding Circle instead of lending to small businesses directly, and neobanks open their apps to those lenders as a storefront. The ones building the bridge with their own deposits are small business banks like Allica and OakNorth. In Germany both roads are still open. Qonto's licence is the first test, with its first loans due in the first half of 2027.[45]"
+    },
+    "mirror": {
+      "head": {
+        "index": "07",
         "label": "The mirror",
         "title": "Customer complaints",
         "lede": "Digital customers say: \"it was fast, but when it went wrong there was nobody\". Traditional customers say: \"there's somebody, but nothing moves\". Flip the switch and watch the last column."
@@ -1576,7 +2392,7 @@
     },
     "timeline": {
       "head": {
-        "index": "06",
+        "index": "08",
         "label": "The calendar",
         "title": "Regulation calendar 2025-2029",
         "lede": "Over the next two years, the biggest change in this market won't come from a bank. It comes from e-invoicing. Tap an event."
@@ -1674,7 +2490,7 @@
     },
     "gaps": {
       "head": {
-        "index": "07",
+        "index": "09",
         "label": "Opportunities",
         "title": "Eight gaps in the market",
         "lede": "The ones who do accounts well have no balance sheet. The ones with a balance sheet do accounts badly. Eight gaps, the biggest first."
@@ -1738,11 +2554,12 @@
         "label": "fspark9 note",
         "title": "Open questions"
       },
-      "intro": "This report doesn't answer that. If it were us, we'd start with three questions:",
+      "intro": "This report doesn't answer that. If it were us, we'd start with four questions:",
       "questions": [
         "How do a bank with a balance sheet and a fintech with a platform share the loan?",
         "What would a frozen account look like if someone designed it as a product?",
-        "In 2028, does whoever sees the invoice first also lend first?"
+        "In 2028, does whoever sees the invoice first also lend first?",
+        "Who becomes Germany's Allica: a small business specialist with its own deposits, an account app with a fresh licence, or a Sparkasse that opens its deposits to a digital lending channel?"
       ],
       "linksLabel": "If you're working on these questions",
       "links": [
@@ -1940,6 +2757,153 @@
             {
               "label": "IT Finanzmagazin, Finom 5% interest account, March 2026",
               "href": "https://www.it-finanzmagazin.de/finom-started-mifid-reguliertes-zinskonto-mit-5-fuer-kmu-241289/"
+            }
+          ]
+        },
+        {
+          "title": "Where the deposits sit",
+          "items": [
+            {
+              "label": "BVR, annual press conference slides, 10 March 2026",
+              "href": "https://www.bvr.de/p.nsf/0/9604F8252F9B75BAC1258DB500373195/$file/BVR_PK_März_2026_Mar09_final_presse.pdf"
+            },
+            {
+              "label": "IT Finanzmagazin, Sparkassen digitalisation, 18 March 2026",
+              "href": "https://www.it-finanzmagazin.de/sparkassen-treiben-digitalisierung-und-wertpapieroffensive-voran-milliarden-fuer-zukunftsinvestitionen-241512/"
+            },
+            {
+              "label": "konto.org, Sparkasse balance sheets: asset and liability surplus",
+              "href": "https://www.konto.org/expertisen/sparkassen-bilanzen/aktiv-und-passivueberhang/"
+            },
+            {
+              "label": "Börsen-Zeitung, Sparkassen loan commitments",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/sparkassen-sagen-mehr-kredite-zu"
+            },
+            {
+              "label": "Börsen-Zeitung, Ulrich Reuter interview",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/wir-muessen-in-europa-den-kapitalmarkt-staerken"
+            },
+            {
+              "label": "N26 SE, 2025 management report and consolidated financial statements",
+              "href": "https://www.lobbyregister.bundestag.de/media/a2/fe/811259/N26_Financial-Report_.pdf"
+            },
+            {
+              "label": "Dr. Web, N26 2025 analysis",
+              "href": "https://www.drweb.de/n26/"
+            },
+            {
+              "label": "IT Finanzmagazin, BaFin and N26, 15 December 2025",
+              "href": "https://www.it-finanzmagazin.de/schon-wieder-bafin-ruegt-gravierende-maengel-bei-n26-und-untersagt-kreditneugeschaeft-in-den-niederlanden-237741/"
+            },
+            {
+              "label": "FinTech Futures, Qonto banking licence, November 2026",
+              "href": "https://www.fintechfutures.com/digital-banking/french-fintech-qonto-secures-full-banking-licence"
+            },
+            {
+              "label": "OakNorth, Annual Report 2024",
+              "href": "https://oaknorth.co.uk/wp-content/uploads/2025/03/Annual_Report_2024.pdf"
+            },
+            {
+              "label": "Mortgage Solutions, Allica lending £3.7bn, 16 April 2026",
+              "href": "https://www.mortgagesolutions.co.uk/specialist-lending/2026/04/16/allica-bank-reports-23-rise-in-lending-to-3-7bn/"
+            },
+            {
+              "label": "Starling Bank, Annual Report 2025 and eMarketer, Starling loan book",
+              "href": "https://www.starlingbank.com/docs/annual-reports/Starling-Bank-Annual-Report-2025.pdf",
+              "also": "https://www.emarketer.com/content/uk-starling-acquisitions-lending-corporate-loans"
+            },
+            {
+              "label": "City AM, Starling profit",
+              "href": "https://www.cityam.com/?p=2426689"
+            },
+            {
+              "label": "Payment Expert, Monzo FY2026 results, 19 May 2026",
+              "href": "https://paymentexpert.com/2026/05/19/monzo-fy2026-results-revenue-profit/"
+            },
+            {
+              "label": "Revolut, 2025 results, 24 March 2026",
+              "href": "https://www.revolut.com/en-AT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/"
+            },
+            {
+              "label": "KPMG UK, UK state of the banks",
+              "href": "https://kpmg.com/uk/en/insights/advisory/uk-state-of-the-banks-protecting-profitability-in-a-post-boom-era.html"
+            },
+            {
+              "label": "British Business Bank, Small Business Finance Markets 2025/26",
+              "href": "https://www.british-business-bank.co.uk/news-and-events/news/smaller-business-lending-markets-showing-signs-improvement-finds-latest-british-business-bank"
+            }
+          ]
+        },
+        {
+          "title": "Who fills the gap",
+          "items": [
+            {
+              "label": "Unternehmeredition, iwoca 185 million euro credit line, October 2026",
+              "href": "https://www.unternehmeredition.de/neue-185-mio-eur-kreditlinie-fuer-den-mittelstand/"
+            },
+            {
+              "label": "Qonto, financing partners (iwoca and Banxware terms)",
+              "href": "https://qonto.com/de/financing"
+            },
+            {
+              "label": "Finextra, UniCredit and Banxware",
+              "href": "https://www.finextra.com/newsarticle/46105/unicredit-invests-10-million-in-embedded-lending-platform-banxware"
+            },
+            {
+              "label": "The Paypers, YouLend and REA Card",
+              "href": "https://thepaypers.com/payments/news/youlend-and-rea-card-launch-sme-financing-partnership"
+            },
+            {
+              "label": "Börsen-Zeitung, Teylor deals and financer.de, Teylor",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/naechster-ma-deal-fuer-digitalen-kmu-finanzierer",
+              "also": "https://financer.de/review/teylor/"
+            },
+            {
+              "label": "Börsen-Zeitung, Fincompare and Compeon and financer.de, Compeon",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/fincompare-kauft-compeon-konsolidierung-bei-kmu-plattformen",
+              "also": "https://financer.de/bewertung/compeon/"
+            },
+            {
+              "label": "KfW and ifo Kredithürde, Q3 2026",
+              "href": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-KfW-ifo-Kredithuerde/KfW-ifo-Kredith%C3%BCrde-Q3-2026.pdf"
+            },
+            {
+              "label": "KfW Research, Fokus No. 543, April 2026",
+              "href": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-543-April-2026-Kreditnutzung.pdf"
+            },
+            {
+              "label": "Börsen-Zeitung, Holvi credit card",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/holvi-weitet-kreditkarte-fuer-kmu-deutlich-aus"
+            },
+            {
+              "label": "Alternative Credit Investor, Finom credit products, 19 November 2026",
+              "href": "https://alternativecreditinvestor.com/2026/11/19/finom-launches-new-credit-products-for-smes-in-germany-and-netherlands/"
+            },
+            {
+              "label": "Starling Bank, business loans and iwoca, Starling Bank business loans",
+              "href": "https://www.starlingbank.com/business/business-loans/",
+              "also": "https://www.iwoca.co.uk/lenders/starling-bank-business-loans"
+            },
+            {
+              "label": "FinTech Magazine, iwoca and Starling, September 2026",
+              "href": "https://fintechmagazine.com/news/iwoca-brings-1m-sme-loans-to-starling-bank-users"
+            },
+            {
+              "label": "iwoca, £250m funding structure, 27 July 2026",
+              "href": "https://www.iwoca.co.uk/news/iwoca-closes-250m-funding-structure-with-a-leading-uk-bank"
+            },
+            {
+              "label": "London Loves Business, banks and small business credit (money.co.uk, UK Finance data)",
+              "href": "https://londonlovesbusiness.com/banks-have-pulled-27bn-from-britains-small-businesses/"
+            },
+            {
+              "label": "Funding Circle, full year 2025 results and transcript",
+              "href": "https://corporate.fundingcircle.com/media/newsroom/full-year-2025-results",
+              "also": "https://corporate.fundingcircle.com/media/f23bjkc1/funding-circle_fy25_transcript.pdf"
+            },
+            {
+              "label": "Starling Bank, Business Credit Card, 6 November 2026",
+              "href": "https://www.starlingbank.com/news/starling-to-launch-fee-free-business-credit-card-with-uncapped-1-cashback/"
             }
           ]
         }

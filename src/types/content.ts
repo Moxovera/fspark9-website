@@ -1103,6 +1103,42 @@ export interface SmeDoor {
   textBy?: Partial<Record<SmePath, string>>
 }
 
+/** 05 Mevduat: 100 jetonun bir parçası (N26 alt anahtarı). */
+export type SmeTokenTone = 'ink' | 'stone' | 'flare'
+
+export interface SmeDepositBank {
+  key: string
+  name: string
+  /** Krediye dönen jeton, 100 üzerinden tam sayı. */
+  tokens: number
+  card: string
+  /** Izgaranın ekran okuyucu cümlesi. */
+  aria: string
+  /** Alt anahtar: açılınca Flare kalan jeton sayısı ve isteğe bağlı parçalar (lejant). */
+  split?: {
+    label: string
+    tokens: number
+    aria: string
+    parts?: { label: string; value: string; tokens: number; tone: SmeTokenTone }[]
+  }
+  note?: string
+}
+
+/** 06 Merdiven: kredi verenin tutar aralığı (euro) ve karşıladığı vade modları; `fits` null ise vade açıklanmamış. */
+export interface SmeLender {
+  key: string
+  name: string
+  min: number
+  max: number
+  fits: SmeTerm[] | null
+  amount: string
+  term: string
+  price: string
+  money: string
+}
+
+export type SmeTerm = '12' | '60'
+
 export interface SmeTimelineEvent {
   /** "2025-10": konum ve geçmiş/gelecek ayrımı. */
   at: string
@@ -1195,6 +1231,46 @@ export interface SparkSmeReport {
     }
     invoice: { month: number; title: string; text: string; deadline: string; countdownTemplate: string; question: string }
   }
+  deposits: {
+    head: ReportHead
+    countryLabel: string
+    banksLabel: string
+    /** "{n} / 100" */
+    outOfTemplate: string
+    countries: { key: string; label: string; banks: SmeDepositBank[] }[]
+    lines: string[]
+    reading: string
+  }
+  gap: {
+    head: ReportHead
+    stats: ReportCountFigure[]
+    intro: string
+    amountLabel: string
+    termLabel: string
+    terms: Record<SmeTerm, string>
+    ticks: { at: number; label: string }[]
+    rowLabels: { amount: string; term: string; price: string; money: string }
+    undisclosed: string
+    players: SmeLender[]
+    baseline: string
+    youlend: { name: string; tag: string; amount: string; term: string; price: string; money: string }
+    lines: Record<SmeTerm, string>
+    scale: { text: string; tag: string }
+    dealsTitle: string
+    deals: { date: string; text: string }[]
+    dealsLine: string
+    uk: {
+      title: string
+      intro: string
+      button: string
+      steps: { title: string; sub: string }[]
+      result: string
+      footnote: string
+      stats: { value: string; text: string }[]
+      note: string
+    }
+    reading: string
+  }
   mirror: {
     head: ReportHead
     toggleLabel: string
@@ -1234,7 +1310,8 @@ export interface SparkSmeReport {
   sources: {
     head: ReportHead
     sourceTemplate: string
-    groups: { title: string; items: { label: string; href: string }[] }[]
+    /** `also`: aynı kaynağın ikinci adresi (aynı numara). */
+    groups: { title: string; items: { label: string; href: string; also?: string }[] }[]
     foot: string
   }
 }
@@ -3255,6 +3332,28 @@ export interface SmeMirrorProps {
   readingLabel: string
   template: string
   locale: Locale
+}
+
+export interface SmeCountsProps {
+  figures: ReportCountFigure[]
+  locale: Locale
+  template: string
+}
+
+export interface SmeDepositsProps {
+  deposits: SparkSmeReport['deposits']
+  template: string
+}
+
+export interface SmeLadderProps {
+  gap: SparkSmeReport['gap']
+  locale: Locale
+  template: string
+}
+
+export interface SmeMoneyPathProps {
+  uk: SparkSmeReport['gap']['uk']
+  template: string
 }
 
 export interface SmeTimelineProps {
