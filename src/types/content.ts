@@ -1318,6 +1318,180 @@ export interface SparkSmeReport {
 
 export type SparkSmeReportBody = Omit<SparkSmeReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
 
+// Sektör raporu Nº 07 Türkiye katılım bankacılığı haritası (layout "katilim").
+// Metin `[n]` kaynak işaretleri ve `**kalın**` taşır (Psd3Text). `refs`
+// alanları metnin yanındaki kaynak işaretleri ("[62] [63]"), boş olabilir.
+export type KatilimCluster = 'trust' | 'state' | 'group' | 'app'
+export type KatilimOwner = 'state' | 'foreign' | 'local' | 'independent'
+
+export interface KatilimBank {
+  key: string
+  name: string
+  /** Aktif, milyar TL (yatay eksen, logaritmik; daire alanı). */
+  assets: number
+  /** Altı aylık net kâr / aktif, yüzde (dikey eksen). */
+  ratio: number
+  assetsText: string
+  ratioText: string
+  profitText: string
+  cluster: KatilimCluster
+  owner: KatilimOwner
+  line: string
+  /** Kartta görünen dipnot (Emlak Katılım). */
+  note?: string
+}
+
+export interface KatilimMessage {
+  /** system: kurum bildirimi · me: Elif (sağ) · them: Kerem, ev sahibi (sol). */
+  kind: 'system' | 'me' | 'them'
+  from: string
+  text: string
+}
+
+export interface KatilimCountFigure extends ReportCountFigure {
+  /** Yanında "Bizim hesabımız" etiketi. */
+  calc?: boolean
+}
+
+export interface SparkKatilimReport {
+  number: number
+  subject: string
+  hook: string
+  cardLinkLabel: string
+  seo: PageSeo
+  readingLabel: string
+  calcLabel: string
+  questionLabel: string
+  hero: {
+    meta: string[]
+    bigNo: string
+    kicker: string
+    titleLead: string
+    titleCut: string
+    sub: string
+    figures: ReportCountFigure[]
+  }
+  short: {
+    head: ReportHead
+    items: { text: string; calc?: boolean }[]
+    reading: string
+  }
+  map: {
+    intro: string
+    axisX: string
+    axisY: string
+    columns: { bank: string; assets: string; ratio: string; profit: string; cluster: string; owner: string }
+    clusters: Record<KatilimCluster, string>
+    banks: KatilimBank[]
+    strips: string[]
+    owner: {
+      button: string
+      groups: { key: KatilimOwner; label: string; banks: string[] }[]
+      cardLabels: Record<KatilimOwner, string>
+      note: string
+    }
+    merge: { button: string; name: string; assets: number; ratio: number; assetsText: string; ratioText: string; text: string }
+  }
+  photo: {
+    head: ReportHead
+    series: { assets: string; collected: string; lent: string; banks: string }
+    points: {
+      period: string
+      assets: number
+      collected?: number
+      lent?: number
+      assetsText: string
+      collectedText?: string
+      lentText?: string
+      banksText?: string
+      refs: string
+    }[]
+    chartNote: string
+    figures: ReportFigure[]
+    reading: string
+    september: { title: string; sub: string; cards: { bank: string; text: string; refs: string }[]; note: string }
+  }
+  table: {
+    head: ReportHead
+    filters: { all: string; new: string; state: string; takeover: string }
+    events: { date: string; tag: 'new' | 'state' | 'takeover'; text: string; refs: string }[]
+    cards: { title: string; text: string; refs: string }[]
+    reading: string
+  }
+  clusters: {
+    head: ReportHead
+    setupLabel: string
+    tabs: {
+      key: KatilimCluster
+      label: string
+      definition: string
+      banks: { name: string; text: string; refs: string; setup?: boolean; calc?: boolean }[]
+      reading: string
+    }[]
+  }
+  build: {
+    head: ReportHead
+    bars: string[]
+    barsNote: string
+    exampleLabel: string
+    stuckLabel: string
+    empty: string
+    options: { title: string; bars: number[]; example: string; stuck: string; question: string }[]
+    always: string
+    sameTitle: string
+    same: { area: string; state: string; why: string; refs: string }[]
+    hardTitle: string
+    hard: { text: string; refs: string }[]
+    reading: string
+  }
+  home: {
+    head: ReportHead
+    figures: KatilimCountFigure[]
+    savings: { title: string; rows: { label: string; value: string }[]; foot: string; text: string }
+    bridge: {
+      title: string
+      bank: string
+      saving: string
+      countries: { key: string; name: string; reverse: boolean; product: string; line: string; refs: string }[]
+      link: { label: string; formatSlug: string; episodeSlug: string }
+    }
+    race: { text: string; refs: string }[]
+    reading: string
+  }
+  story: {
+    head: ReportHead
+    walletLabel: string
+    walletItems: string[]
+    years: {
+      year: string
+      title: string
+      text: string
+      messages: KatilimMessage[]
+      /** Bu yıl cüzdandaki kurum sayısı (walletItems'ın ilk n'i). */
+      wallet: number
+      question: string
+      source?: string
+    }[]
+    fiction: string
+  }
+  open: {
+    head: ReportHead
+    labels: { today: string; gap: string; edge: string }
+    items: { title: string; today: string; refs: string; gap: string; edge: string }[]
+    reading: string
+  }
+  note: { head: ReportHead & { lede: string }; questions: string[]; signature: string }
+  close: { title: string; text: string; bookLabel: string; serviceLabel: string; serviceSlug: string; storyLabel: string }
+  sources: {
+    head: ReportHead
+    intro: string
+    sourceTemplate: string
+    items: { parts: { label: string; href: string }[] }[]
+  }
+}
+
+export type SparkKatilimReportBody = Omit<SparkKatilimReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
+
 export interface PageSeo {
   title: string
   description: string
@@ -2159,6 +2333,7 @@ export type SparkEpisodeEntry = SparkEpisodeEntryBase &
     | { layout: 'psd3'; story: SparkPsd3Report }
     | { layout: 'kyc'; story: SparkKycReport }
     | { layout: 'sme'; story: SparkSmeReport }
+    | { layout: 'katilim'; story: SparkKatilimReport }
     | { layout: 'radar'; story: SparkRadarEpisode }
   )
 
@@ -3957,4 +4132,85 @@ export interface LeadPageViewProps {
   locale: Locale;
   brandName: string;
   homeLabel: string;
+}
+
+// Sektör raporu Nº 07 Türkiye katılım bankacılığı haritası bileşenleri (components/spark/report/katilim)
+export interface KatilimEpisodeProps {
+  report: SparkKatilimReport
+  locale: Locale
+  gate?: ReportGateInfo
+  portraitSrc?: string
+  portraitAlt: string
+}
+
+export interface KatilimReadingProps {
+  label: string
+  text: string
+  template: string
+}
+
+export interface KatilimCalcTagProps {
+  label: string
+}
+
+export interface KatilimFiguresProps {
+  figures: KatilimCountFigure[]
+  locale: Locale
+  template: string
+  calcLabel?: string
+  /** hero: Ink açılıştaki dört sayı · band: Paper bant üstünde üç sayı. */
+  variant: 'hero' | 'band'
+}
+
+export interface KatilimMapProps {
+  map: SparkKatilimReport['map']
+  locale: Locale
+  calcLabel: string
+  template: string
+}
+
+export interface KatilimGrowthProps {
+  photo: SparkKatilimReport['photo']
+  locale: Locale
+  template: string
+}
+
+export interface KatilimTimelineProps {
+  table: SparkKatilimReport['table']
+  template: string
+}
+
+export interface KatilimClustersProps {
+  clusters: SparkKatilimReport['clusters']
+  readingLabel: string
+  calcLabel: string
+  template: string
+}
+
+export interface KatilimBuildProps {
+  build: SparkKatilimReport['build']
+  questionLabel: string
+  template: string
+}
+
+export interface KatilimBridgeProps {
+  bridge: SparkKatilimReport['home']['bridge']
+  template: string
+}
+
+export interface KatilimStoryProps {
+  story: SparkKatilimReport['story']
+  questionLabel: string
+  template: string
+}
+
+export interface KatilimPhoneProps {
+  messages: KatilimMessage[]
+  visible: number
+  keyPrefix: string
+}
+
+export interface KatilimOpenProps {
+  open: SparkKatilimReport['open']
+  template: string
 }

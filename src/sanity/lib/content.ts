@@ -46,6 +46,8 @@ import type {
   SparkKycReportBody,
   SparkSmeReport,
   SparkSmeReportBody,
+  SparkKatilimReport,
+  SparkKatilimReportBody,
   SparkEpisodeStory,
   SparkHubContent,
   WorkPageContent,
@@ -613,6 +615,10 @@ export async function getSparkEpisodes(): Promise<Record<Locale, SparkEpisodeEnt
         const sme = toSme(rest, locale);
         return sme ? [{ ...base, layout: "sme", story: sme }] : [];
       }
+      if (rest.layout === "katilim") {
+        const katilim = toKatilim(rest, locale);
+        return katilim ? [{ ...base, layout: "katilim", story: katilim }] : [];
+      }
       if (rest.layout === "radar") {
         const radar = toRadar(rest, locale, publishedAt ?? _createdAt.slice(0, 10));
         return radar ? [{ ...base, layout: "radar", story: radar }] : [];
@@ -740,6 +746,14 @@ function toSme(doc: EpisodeDoc, locale: Locale): SparkSmeReport | null {
   if (!raw) return null;
   const { number, subject, hook, seo, cardLinkLabel } = localize(doc, locale);
   return { number, subject, hook, seo, cardLinkLabel: cardLinkLabel ?? "", ...(JSON.parse(raw) as SparkSmeReportBody) };
+}
+
+/** Sektör raporu Nº 07 Türkiye katılım bankacılığı haritası: PSD3 gibi dil başına JSON (`reportBody`), şekli SparkKatilimReport. */
+function toKatilim(doc: EpisodeDoc, locale: Locale): SparkKatilimReport | null {
+  const raw = doc.reportBody?.[locale];
+  if (!raw) return null;
+  const { number, subject, hook, seo, cardLinkLabel } = localize(doc, locale);
+  return { number, subject, hook, seo, cardLinkLabel: cardLinkLabel ?? "", ...(JSON.parse(raw) as SparkKatilimReportBody) };
 }
 
 /** Sektör raporu Nº 02 DORA: Bauspar gibi dil başına JSON (`reportBody`), şekli SparkDoraReport. */

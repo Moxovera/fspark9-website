@@ -78,6 +78,13 @@
  *   --only=de-sme     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
  *   --publish-de-sme  status published, previewLive kalkar (--only=de-sme ile birlikte).
  *
+ * Sektör raporları Nº 07 (Türkiye katılım bankacılığı haritası, layout "katilim")
+ * PSD3 ile aynı. Nº 06 İngiltere KOBİ raporunun taslağına ayrıldığı için 07.
+ * Gövde src/content/sector/katilim-haritasi.json. Belge ilk oluşturulurken
+ * `gated: true` (01 Tek ekranda harita'dan sonrası bülten kapısının arkasında).
+ *   --only=katilim-haritasi     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
+ *   --publish-katilim-haritasi  status published, previewLive kalkar (--only=katilim-haritasi ile birlikte).
+ *
  * Koruma: canlıda `published` olan bir bölümü geri çekecek (durumunu
  * değiştirecek, previewLive koyacak ya da createOrReplace ile ezecek) her
  * çalıştırma, hiçbir şey yazmadan hata verir. Bilerek geri çekmek için
@@ -98,6 +105,7 @@ import { dora } from "../content/spark-dora";
 import { psd3 } from "../content/spark-psd3";
 import { kyc } from "../content/spark-kyc";
 import { sme } from "../content/spark-sme";
+import { katilim } from "../content/spark-katilim";
 import { fidor } from "../content/spark-fidor";
 import { yolt } from "../content/spark-yolt";
 import { xinja } from "../content/spark-xinja";
@@ -118,6 +126,7 @@ import type {
   SparkPsd3Report,
   SparkKycReport,
   SparkSmeReport,
+  SparkKatilimReport,
   SparkSourceLink,
   SparkStoryCard,
   SparkEpisodeStory,
@@ -151,6 +160,9 @@ if (publishKyc && !onlyKyc) throw new Error("--publish-kyc-kyb needs --only=kyc-
 const onlySme = process.argv.includes("--only=de-sme");
 const publishSme = process.argv.includes("--publish-de-sme");
 if (publishSme && !onlySme) throw new Error("--publish-de-sme needs --only=de-sme.");
+const onlyKatilim = process.argv.includes("--only=katilim-haritasi");
+const publishKatilim = process.argv.includes("--publish-katilim-haritasi");
+if (publishKatilim && !onlyKatilim) throw new Error("--publish-katilim-haritasi needs --only=katilim-haritasi.");
 const onlyOnTheRadar = process.argv.includes("--only=on-the-radar");
 const onlyRadarFinmid = process.argv.includes("--only=radar-finmid");
 const publishRadarFinmid = process.argv.includes("--publish-radar-finmid");
@@ -209,6 +221,8 @@ const PSD3_PUBLISHED = "2026-10-27";
 const KYC_PUBLISHED = "2026-11-02";
 /** Almanya KOBİ bankacılığı raporunun yayın tarihi (canlıya çıktığı gün; taslak 1 Ekim 2026 verisi). */
 const SME_PUBLISHED = "2026-11-06";
+/** Türkiye katılım bankacılığı haritasının yayın tarihi (canlıya çıktığı gün; banka verisi 30 Haziran 2026). */
+const KATILIM_PUBLISHED = "2026-12-02";
 
 // ─── Yardımcılar ──────────────────────────────────────────────────
 
@@ -1094,7 +1108,7 @@ const BAUSPAR_ID = "sparkEpisode-sector-reports-bauspar";
 const BAUSPAR_COMING_ID = "sparkEpisode-sector-reports-01";
 
 /** Raporun gövdesi: sayı, konu, kanca ve SEO belgenin kendi alanlarında, gerisi dil başına JSON. */
-function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport) {
+function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport | SparkKatilimReport) {
   const own = ["number", "subject", "hook", "seo", "cardLinkLabel"];
   return JSON.stringify(Object.fromEntries(Object.entries(report).filter(([key]) => !own.includes(key))));
 }
@@ -1290,6 +1304,51 @@ function smePatch() {
 }
 
 /**
+ * Sektör raporları Nº 07 Türkiye katılım bankacılığı haritası (layout
+ * "katilim"): PSD3 gibi ayrı belge, gövde reportBody'de dil başına JSON.
+ * Oluşturulurken draft + previewLive + gated; durum sadece
+ * --publish-katilim-haritasi ile yazılır.
+ */
+const KATILIM_ID = "sparkEpisode-sector-reports-katilim-haritasi";
+
+function katilimStub(): SanityDocumentStub & { _id: string } {
+  return {
+    _id: KATILIM_ID,
+    _type: "sparkEpisode",
+    format: { _type: "reference", _ref: FORMAT_IDS[1] },
+    number: 7,
+    layout: "katilim",
+    status: "draft",
+    previewLive: true,
+    gated: true,
+  };
+}
+
+function katilimPatch() {
+  const e = katilim.en;
+  const t = katilim.tr;
+  return {
+    id: KATILIM_ID,
+    set: {
+      layout: "katilim",
+      number: e.number,
+      subject: ls(e.subject, t.subject),
+      hook: lt(e.hook, t.hook),
+      seo: seo(e.seo, t.seo),
+      cardLinkLabel: ls(e.cardLinkLabel, t.cardLinkLabel),
+      reportBody: { en: reportBodyJson(e), tr: reportBodyJson(t) },
+      ...(publishKatilim ? { status: "published" } : {}),
+      // Tek slug iki dilde (diğer raporlar gibi).
+      slug: { _type: "localeSlug", en: { _type: "slug", current: "katilim-haritasi" }, tr: { _type: "slug", current: "katilim-haritasi" } },
+      publishedAt: KATILIM_PUBLISHED,
+      lastCheckedAt: KATILIM_PUBLISHED,
+      ...cardLineSet("Nº 07", "Sector report", "Sektör raporu"),
+    },
+    unset: publishKatilim ? ["previewLive"] : [],
+  };
+}
+
+/**
  * On the Radar Nº 01 finmid. Gövde src/content/radar/finmid.json'un kendisi
  * (tek kaynak); sayı, şirket adı, kanca, SEO ve ülke de ondan. Durum sadece
  * --publish-radar-finmid ile yazılır: sonraki bir --only=spark yayındaki
@@ -1446,8 +1505,8 @@ async function guardPublished(
 }
 
 async function main() {
-  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), radarFinmidPatch()];
-  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || radarOnly || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
+  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), radarFinmidPatch()];
+  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || radarOnly || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
   const creates = only
     ? []
     : onlySpark
@@ -1468,6 +1527,7 @@ async function main() {
         ...(onlyPsd3 ? [psd3Patch()] : []),
         ...(onlyKyc ? [kycPatch()] : []),
         ...(onlySme ? [smePatch()] : []),
+        ...(onlyKatilim ? [katilimPatch()] : []),
         ...(onlyOnTheRadar ? [formatSets()[2]] : []),
         ...(onlyRadarFinmid ? [radarFinmidPatch()] : []),
       ]
@@ -1483,7 +1543,7 @@ async function main() {
   // Formatlar yoksa önce boş olarak oluşturuluyor, sonra patch'le dolduruluyor.
   // On the Radar bayrakları sadece kendi belgesini oluşturabilir.
   const existingFormats = await client.fetch<string[]>(`*[_type == "sparkFormat"]._id`);
-  const formatIdsToCreate = (onlyOnTheRadar ? [FORMAT_IDS[2]] : radarOnly || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
+  const formatIdsToCreate = (onlyOnTheRadar ? [FORMAT_IDS[2]] : radarOnly || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
 
   await guardPublished(creates, patches);
 
@@ -1522,6 +1582,8 @@ async function main() {
     tx.createIfNotExists(smeStub());
   } else if (onlySme) {
     tx.createIfNotExists(smeStub());
+  } else if (onlyKatilim) {
+    tx.createIfNotExists(katilimStub());
   } else {
     tx.createIfNotExists(fidorStub());
     tx.createIfNotExists(yoltStub());
@@ -1531,6 +1593,7 @@ async function main() {
     tx.createIfNotExists(doraStub());
     tx.createIfNotExists(psd3Stub());
     tx.createIfNotExists(kycStub());
+    tx.createIfNotExists(katilimStub());
   }
   for (const id of formatIdsToCreate) {
     tx.createIfNotExists({ _id: id, _type: "sparkFormat" });

@@ -1,0 +1,3272 @@
+{
+  "en": {
+    "number": 7,
+    "subject": "Same shelf, different backbone",
+    "hook": "Türkiye has 14 participation banking licences and almost identical product shelves. This map sorts the banks by what stands behind them, not by what they sell.",
+    "cardLinkLabel": "Read the report",
+    "seo": {
+      "title": "Same shelf, different backbone",
+      "description": "Türkiye has 14 participation banking licences and almost identical product shelves. This map sorts the banks by what stands behind them, not by what they sell."
+    },
+    "readingLabel": "Our view",
+    "calcLabel": "Our calculation",
+    "questionLabel": "The real question",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sector reports",
+        "December 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Sector report · Türkiye's participation banking map",
+      "titleLead": "Same shelf, different",
+      "titleCut": "backbone.",
+      "sub": "Profit share accounts, gold accounts, home finance, a mobile app. Every bank has them. This map sorts the banks by what stands behind them, not by what they sell.",
+      "figures": [
+        {
+          "value": "TRY 4.92tn",
+          "to": 4.92,
+          "decimals": 2,
+          "template": "TRY {n}tn",
+          "label": "Total assets of participation banks, 30 June 2026. [1]"
+        },
+        {
+          "value": "9.3%",
+          "to": 9.3,
+          "decimals": 1,
+          "template": "{n}%",
+          "label": "Share of Turkish banking. Below the 15 percent target set for 2025. [1] [5]"
+        },
+        {
+          "value": "14",
+          "to": 14,
+          "decimals": 0,
+          "template": "{n}",
+          "label": "Licences: 11 banks operating, 3 still being set up. [3] [14] [26] [35] [67]"
+        },
+        {
+          "value": "5 / 14",
+          "to": 5,
+          "decimals": 0,
+          "template": "{n} / 14",
+          "label": "Licences held by the state. Our calculation. [9] [15]"
+        }
+      ]
+    },
+    "short": {
+      "head": {
+        "index": "01",
+        "label": "The whole map on one screen",
+        "title": "The short version."
+      },
+      "items": [
+        {
+          "text": "**The sector is growing, but behind target.** Participation banks reached TRY 4.92 trillion in assets in the first half of 2026, a 9.3 percent share of banking. The 15 percent target set for 2025 was missed. [1] [5]"
+        },
+        {
+          "text": "**The table is getting crowded.** There were 9 operating participation banks at the end of 2024. Today 11 are operating, and Fuzul, Dost and Halk Katılım are still being set up. [3] [4] [14]"
+        },
+        {
+          "text": "**The state is rebuilding the table.** Ziraat and Halk Katılım moved under the Türkiye Wealth Fund in November 2026, and Vakıf Katılım is part of the merger plan. Emlak Katılım got the approvals to take over Katılımevim, Birevim and İktisat Katılım. [8] [9] [15]"
+        },
+        {
+          "text": "**Everyone has the same shelf.** 95 percent of transactions already happen on digital channels. The app is no longer an edge, it is the entry ticket. [2]"
+        },
+        {
+          "text": "**The edge is in the backbone.** Behind Dünya Katılım there is a gold refinery, behind TOM and Dost there are supermarket shelves, behind Kuveyt Türk there is cheap funding built on years of trust, and behind the state banks there is the state's network."
+        },
+        {
+          "text": "**Housing is still the biggest gap.** About 19 percent of the 1.22 million homes sold in the first ten months of 2026 were sold with a mortgage. The bridge between savings finance and banking is the sector's new race. [49] [50]",
+          "calc": true
+        }
+      ],
+      "reading": "In participation banking, products no longer set anyone apart. What does is what stands behind the bank, and how it ties that strength to a real customer need. Read the map with that in mind."
+    },
+    "map": {
+      "intro": "Each circle is a bank. The bigger the circle, the bigger its balance sheet. Further right means bigger, higher up means more profit for its size. Tap a circle.",
+      "axisX": "Total assets, TRY billion (log scale)",
+      "axisY": "Six month net profit / assets",
+      "columns": {
+        "bank": "Bank",
+        "assets": "Assets (TRY billion)",
+        "ratio": "Profit/assets",
+        "profit": "First half net profit (TRY million)",
+        "cluster": "Cluster",
+        "owner": "Owner type"
+      },
+      "clusters": {
+        "trust": "Trust and scale",
+        "state": "The state block",
+        "group": "Backed by a group",
+        "app": "App first"
+      },
+      "banks": [
+        {
+          "key": "kuveyt",
+          "name": "Kuveyt Türk",
+          "assets": 1472,
+          "ratio": 1.62,
+          "assetsText": "1,472",
+          "ratioText": "1.62%",
+          "profitText": "23,775",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "61 percent of its deposits sit in current accounts, so it pays no profit share on most of its funding. [18]"
+        },
+        {
+          "key": "vakif",
+          "name": "Vakıf Katılım",
+          "assets": 922.4,
+          "ratio": 0.56,
+          "assetsText": "922.4",
+          "ratioText": "0.56%",
+          "profitText": "5,189",
+          "cluster": "state",
+          "owner": "state",
+          "line": "One of the three banks in the state merger. [7]"
+        },
+        {
+          "key": "ziraat",
+          "name": "Ziraat Katılım",
+          "assets": 885,
+          "ratio": 0.35,
+          "assetsText": "885",
+          "ratioText": "0.35%",
+          "profitText": "3,120",
+          "cluster": "state",
+          "owner": "state",
+          "line": "Its shares moved to the Türkiye Wealth Fund in November 2026. [9]"
+        },
+        {
+          "key": "albaraka",
+          "name": "Albaraka Türk",
+          "assets": 534,
+          "ratio": 0.58,
+          "assetsText": "534",
+          "ratioText": "0.58%",
+          "profitText": "3,087",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "Growing, but profit is under pressure. About 20 percent of its reported first half profit came from reversing old provisions. [20]"
+        },
+        {
+          "key": "emlak",
+          "name": "Emlak Katılım",
+          "assets": 436,
+          "ratio": 1.92,
+          "assetsText": "436",
+          "ratioText": "1.92%",
+          "profitText": "8,900",
+          "cluster": "state",
+          "owner": "state",
+          "line": "The bank that stands out for its housing and real estate identity. It got the approvals to take over Katılımevim, Birevim and İktisat Katılım. [15]",
+          "note": "Emlak Katılım's profit is from the bank's own release. The ratio uses the TRY 464 billion of assets the bank reported. [12]"
+        },
+        {
+          "key": "tfkb",
+          "name": "Türkiye Finans",
+          "assets": 436,
+          "ratio": 1.05,
+          "assetsText": "436",
+          "ratioText": "1.05%",
+          "profitText": "4,578",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "Closed 68 branches in 2025 and grew first half 2026 profit by 230 percent. [21] [1]"
+        },
+        {
+          "key": "dunya",
+          "name": "Dünya Katılım",
+          "assets": 119,
+          "ratio": 2.58,
+          "assetsText": "119",
+          "ratioText": "2.58%",
+          "profitText": "3,074",
+          "cluster": "group",
+          "owner": "local",
+          "line": "A twelfth the size of Kuveyt Türk, yet the most profitable bank for its size. A gold refinery stands behind it. [1] [39]"
+        },
+        {
+          "key": "hayat",
+          "name": "Hayat Finans",
+          "assets": 40,
+          "ratio": 0.22,
+          "assetsText": "40",
+          "ratioText": "0.22%",
+          "profitText": "90",
+          "cluster": "app",
+          "owner": "local",
+          "line": "Born digital, no branches. Grew its assets by 58 percent in the first half. [43]"
+        },
+        {
+          "key": "tom",
+          "name": "TOM Katılım",
+          "assets": 30,
+          "ratio": -2.98,
+          "assetsText": "30",
+          "ratioText": "-2.98%",
+          "profitText": "-895",
+          "cluster": "group",
+          "owner": "local",
+          "line": "Its branch is the supermarket till. It lost TRY 895 million in the first half. [1] [31]"
+        }
+      ],
+      "strips": [
+        "Not in this comparison: Adil Katılım and Halk Katılım (about TRY 46 billion of assets combined [1]), İktisat Katılım.",
+        "About to take a seat: Fuzul Katılım (TRY 13.2 billion of founding capital [26]), Dost Katılım (TRY 10 billion [34]), Halk Katılım (TRY 11.5 billion [46])."
+      ],
+      "owner": {
+        "button": "Colour by owner",
+        "groups": [
+          {
+            "key": "state",
+            "label": "State",
+            "banks": [
+              "Ziraat Katılım",
+              "Vakıf Katılım",
+              "Halk Katılım",
+              "Emlak Katılım",
+              "İktisat Katılım"
+            ]
+          },
+          {
+            "key": "foreign",
+            "label": "Foreign parent",
+            "banks": [
+              "Kuveyt Türk",
+              "Türkiye Finans",
+              "Albaraka Türk"
+            ]
+          },
+          {
+            "key": "local",
+            "label": "Local group",
+            "banks": [
+              "Dünya Katılım",
+              "Hayat Finans",
+              "TOM Katılım",
+              "Fuzul Katılım",
+              "Dost Katılım"
+            ]
+          },
+          {
+            "key": "independent",
+            "label": "Independent founders",
+            "banks": [
+              "Adil Katılım"
+            ]
+          }
+        ],
+        "cardLabels": {
+          "state": "State",
+          "foreign": "Foreign",
+          "local": "Local group",
+          "independent": "Independent founders"
+        },
+        "note": "İktisat Katılım is in the state column because Emlak Katılım's takeover has been approved. [15]"
+      },
+      "merge": {
+        "button": "After the merger",
+        "name": "Merged state bank",
+        "assets": 1807.4,
+        "ratio": 0.46,
+        "assetsText": "1,807.4",
+        "ratioText": "0.46%",
+        "text": "On June figures the merged bank would be larger than Kuveyt Türk, with 36.7 percent of the sector. Add Emlak Katılım and the state's share passes 45 percent. Halk Katılım is not included. [1] [10]"
+      }
+    },
+    "photo": {
+      "head": {
+        "index": "02",
+        "label": "The sector in one picture",
+        "title": "Nearly double in two years.",
+        "lede": "Participation banks have almost doubled their assets since the end of 2024. But they still lend out less than they take in."
+      },
+      "series": {
+        "assets": "Assets",
+        "collected": "Funds collected",
+        "lent": "Funds lent",
+        "banks": "Operating banks"
+      },
+      "points": [
+        {
+          "period": "End 2024",
+          "assets": 2.6,
+          "collected": 1.78,
+          "lent": 1.2,
+          "assetsText": "TRY 2.6tn",
+          "collectedText": "TRY 1.78tn",
+          "lentText": "TRY 1.2tn",
+          "banksText": "9",
+          "refs": "[4]"
+        },
+        {
+          "period": "End 2025",
+          "assets": 4.3,
+          "collected": 2.8,
+          "lent": 2.2,
+          "assetsText": "TRY 4.3tn",
+          "collectedText": "TRY 2.8tn",
+          "lentText": "TRY 2.2tn",
+          "banksText": "10",
+          "refs": "[2]"
+        },
+        {
+          "period": "March 2026",
+          "assets": 4.7,
+          "collected": 3.1,
+          "lent": 2.3,
+          "assetsText": "TRY 4.7tn",
+          "collectedText": "TRY 3.1tn",
+          "lentText": "TRY 2.3tn",
+          "banksText": "11",
+          "refs": "[3]"
+        },
+        {
+          "period": "June 2026",
+          "assets": 4.92,
+          "assetsText": "TRY 4.92tn",
+          "refs": "[1]"
+        }
+      ],
+      "chartNote": "The June figure is the sum of bank balance sheets, the others come from the participation banks' association. They should not be compared one to one.",
+      "figures": [
+        {
+          "value": "19.9m",
+          "label": "Customers at the end of 2025, 8.4 million of them active. [2]"
+        },
+        {
+          "value": "95%",
+          "label": "Share of transactions on digital channels. [2]"
+        },
+        {
+          "value": "11% · 9%",
+          "label": "Market share in funds collected and funds lent, March 2026. [3]"
+        }
+      ],
+      "reading": "Lending out less than you collect looks like spare liquidity at first. But participation banking is meant to finance production, not consumption. Building a credit machine that pushes spending runs against that principle. The winner will not be whoever lends fastest, but whoever turns funds into good quality financing for real production.",
+      "september": {
+        "title": "What September showed",
+        "sub": "From the banks' own releases, first nine months of 2026.",
+        "cards": [
+          {
+            "bank": "Kuveyt Türk",
+            "text": "Consolidated assets TRY 1.76tn, consolidated net profit TRY 43bn.",
+            "refs": "[60]"
+          },
+          {
+            "bank": "Vakıf Katılım",
+            "text": "Assets TRY 1.1tn, net profit TRY 7.4bn.",
+            "refs": "[61]"
+          },
+          {
+            "bank": "Albaraka Türk",
+            "text": "Consolidated assets TRY 589bn, consolidated net profit TRY 5.8bn, down from TRY 11.2bn a year earlier.",
+            "refs": "[62] [63]"
+          },
+          {
+            "bank": "Emlak Katılım",
+            "text": "Assets TRY 502bn, net profit TRY 13bn.",
+            "refs": "[64]"
+          },
+          {
+            "bank": "Türkiye Finans",
+            "text": "Assets TRY 457bn, net profit TRY 6.3bn.",
+            "refs": "[65]"
+          },
+          {
+            "bank": "Hayat Finans",
+            "text": "Assets TRY 40bn, net profit TRY 142m.",
+            "refs": "[66]"
+          }
+        ],
+        "note": "Some figures are consolidated, some are bank only. They show direction, not a ranking."
+      }
+    },
+    "table": {
+      "head": {
+        "index": "03",
+        "label": "The table is being rebuilt",
+        "title": "Three new licences and two big takeovers in a year.",
+        "lede": "2026 was the year participation banking gained players but lost owners. Tap an event on the timeline."
+      },
+      "filters": {
+        "all": "All",
+        "new": "New player",
+        "state": "State",
+        "takeover": "Takeover"
+      },
+      "events": [
+        {
+          "date": "June 2025",
+          "tag": "new",
+          "text": "Halk Katılım got its founding licence with TRY 11.5 billion of capital.",
+          "refs": "[46]"
+        },
+        {
+          "date": "July 2025",
+          "tag": "state",
+          "text": "Emlak Katılım's savings finance company got its operating licence. A bank and a savings finance company under one roof for the first time.",
+          "refs": "[13]"
+        },
+        {
+          "date": "September 2025",
+          "tag": "new",
+          "text": "Fully digital Adil Katılım started operating.",
+          "refs": "[45]"
+        },
+        {
+          "date": "March 2026",
+          "tag": "new",
+          "text": "İktisat Katılım got its operating licence. It belonged to Pusula Holding, owner of savings finance brands Katılımevim and Birevim.",
+          "refs": "[14]"
+        },
+        {
+          "date": "March 2026",
+          "tag": "new",
+          "text": "Fuzul Katılım got its founding licence with TRY 13.2 billion of capital.",
+          "refs": "[26]"
+        },
+        {
+          "date": "April 2026",
+          "tag": "state",
+          "text": "Emlak Katılım applied to the Capital Markets Board for an IPO.",
+          "refs": "[11]"
+        },
+        {
+          "date": "5 June 2026",
+          "tag": "state",
+          "text": "The merger of Ziraat, Vakıf and Halk Katılım was announced.",
+          "refs": "[7]"
+        },
+        {
+          "date": "17 June 2026",
+          "tag": "new",
+          "text": "Dost Katılım, part owned by BİM, got its founding licence with TRY 10 billion of capital. It was registered on 16 September.",
+          "refs": "[34] [35]"
+        },
+        {
+          "date": "September 2026",
+          "tag": "takeover",
+          "text": "Problems surfaced in funds managed by the Pusula group. Its planned sale to Tera was never completed.",
+          "refs": "[17]"
+        },
+        {
+          "date": "7 October 2026",
+          "tag": "state",
+          "text": "Contracts were signed to move Ziraat and Halk Katılım under the Türkiye Wealth Fund.",
+          "refs": "[8]"
+        },
+        {
+          "date": "November 2026",
+          "tag": "state",
+          "text": "The transfer was completed. There is no announcement yet on Vakıf Katılım.",
+          "refs": "[9]"
+        },
+        {
+          "date": "November 2026",
+          "tag": "takeover",
+          "text": "Emlak Katılım announced it had the approvals to take over Katılımevim, Birevim and İktisat Katılım.",
+          "refs": "[15]"
+        }
+      ],
+      "cards": [
+        {
+          "title": "The state block grows",
+          "text": "Fitch expects the merged bank to hold about 36 percent of the segment. With Emlak Katılım, the state's share is above 45 percent.",
+          "refs": "[10] [1]"
+        },
+        {
+          "title": "The bridge went public",
+          "text": "455,708 savers in Katılımevim and Birevim move under a state bank's roof with the takeover.",
+          "refs": "[16]"
+        },
+        {
+          "title": "Is the merger good for everyone",
+          "text": "There are critical voices too: that mergers in Türkiye have rarely delivered what was promised, and that the sector needs many reasonably sized banks.",
+          "refs": "[6]"
+        }
+      ],
+      "reading": "The merger will turn the state side inward for a while: systems integration, overlapping branches, teams learning to work together. That is a window for private banks to win customers. At the same time, the changes of ownership in savings finance tested the trust layer of the whole system. In the months ahead, every step that builds trust may be worth more than any growth campaign."
+    },
+    "clusters": {
+      "head": {
+        "index": "04",
+        "label": "Four clusters",
+        "title": "Everyone has a branch. The question is what you walk in for.",
+        "lede": "We grouped the banks into four clusters by what stands behind them, not by what they sell. Tap a cluster."
+      },
+      "setupLabel": "Being set up",
+      "tabs": [
+        {
+          "key": "trust",
+          "label": "Trust and scale",
+          "definition": "Banks that have built trust over years and have cheap funding and wide networks.",
+          "banks": [
+            {
+              "name": "Kuveyt Türk",
+              "text": "452 branches, 6,432 staff. 61 percent of deposits in current accounts, 40 percent average return on equity. Owned by Kuwait Finance House (57.81 percent) and the Directorate General of Foundations (24.49 percent).",
+              "refs": "[22] [18] [19]"
+            },
+            {
+              "name": "Türkiye Finans",
+              "text": "224 branches. Closed 68 branches in 2025. In the first half of 2026 it grew profit share accounts by 37 percent and profit by 230 percent.",
+              "refs": "[23] [21]"
+            },
+            {
+              "name": "Albaraka Türk",
+              "text": "Growing, but profit is melting. In the first half of 2026 consolidated profit fell 59 percent and staff costs rose 48.7 percent.",
+              "refs": "[20]"
+            }
+          ],
+          "reading": "Kuveyt Türk's customers genuinely believe in participation banking. They are wary of profit share and keep their money in current accounts. A new bank needs years to reach a funding cost anywhere near that. Türkiye Finans shows that branch count is no longer the only measure of growth."
+        },
+        {
+          "key": "state",
+          "label": "The state block",
+          "definition": "Banks that lean on the state's network and scale.",
+          "banks": [
+            {
+              "name": "Ziraat Katılım",
+              "text": "233 branches. 190 of its 215 domestic branches are retail. Opened the most branches in 2025.",
+              "refs": "[6] [24] [21]"
+            },
+            {
+              "name": "Vakıf Katılım",
+              "text": "220 branches. TRY 661.6 billion of cash and non cash financing for production, investment and jobs.",
+              "refs": "[6] [25]"
+            },
+            {
+              "name": "Emlak Katılım",
+              "text": "Housing and real estate identity. 48.7 percent return on equity in the first half. Owns a savings finance company, and its takeover of Katılımevim, Birevim and İktisat Katılım is approved.",
+              "refs": "[12] [13] [15]"
+            },
+            {
+              "name": "Halk Katılım",
+              "text": "Licensed but not yet operating. Halkbank transferred its shares to the Türkiye Wealth Fund.",
+              "refs": "[46] [67] [9]",
+              "setup": true
+            }
+          ],
+          "reading": "The state now owns both the largest branch network and one of the widest housing and savings finance bridges in participation banking. The real question is how that scale gets used: will the merged bank become one strong brand, or lose pace during the integration years?"
+        },
+        {
+          "key": "group",
+          "label": "Backed by a group",
+          "definition": "Banks that carry a group's existing value chain into banking.",
+          "banks": [
+            {
+              "name": "Dünya Katılım",
+              "text": "Ahlatcı Group's bank. The group runs Anatolia's only gold refinery and says it controls about half of the domestic gold bangle market. Gold accounts, the ATOM system that turns scrap gold into account balance, physical gold delivered to the door. 28 branches in 15 cities. A positive outlook from Fitch in its first rating.",
+              "refs": "[36] [39] [40] [38] [41]"
+            },
+            {
+              "name": "TOM Katılım",
+              "text": "The bank of Aydın Holding, which also owns A101. Main channel is the HADİ app. Free cash withdrawals and deposits at A101 tills, up to two months of \"buy now, pay later\" in its stores. A101 has more than 13,500 stores.",
+              "refs": "[30] [31] [32] [33]"
+            },
+            {
+              "name": "Dost Katılım",
+              "text": "The bank part owned by BİM. TRY 10 billion of capital, about seven times TOM's founding capital. BİM had 12,751 stores in Türkiye at the end of 2025. Its business model has not been announced.",
+              "refs": "[34] [33] [30]",
+              "setup": true,
+              "calc": true
+            },
+            {
+              "name": "Fuzul Katılım",
+              "text": "The bank of Fuzul Holding, Fuzul Yapı and the Akbal family. The highest capital among recently licensed banks: TRY 13.2 billion. The announced model combines branches and digital, woven together with real estate, insurance and payments. The group's savings finance company had 256 branches in July 2026 and passed a 30 percent market share in 2024.",
+              "refs": "[26] [27] [28] [29]",
+              "setup": true
+            }
+          ],
+          "reading": "Dünya Katılım did not copy a product. It carried the group's existing chain into the bank: the refinery, the jeweller network, physical gold logistics. What rivals cannot copy is not the app, it is the asset behind it. The supermarket banks brought banking down to the till. Will a customer who passes the till leave money at the bank? TOM's losses and its low funding compared with its customer count keep that question open. It would not be surprising if Dost leaned less on consumers and more on business customers through BİM's huge supplier network."
+        },
+        {
+          "key": "app",
+          "label": "App first",
+          "definition": "Banks built without branches that win customers on screen.",
+          "banks": [
+            {
+              "name": "Hayat Finans",
+              "text": "Hayat Holding's bank, opened in March 2023 as the first branchless digital participation bank. Issued TRY 10.75 billion of sukuk in the first nine months. In September it was near the top of the monthly TRY profit share list.",
+              "refs": "[42] [66] [47]"
+            },
+            {
+              "name": "Adil Katılım",
+              "text": "Five individual founders, TRY 3 billion of capital. Fully digital, positioned as banking infrastructure delivered through APIs. Its long term targets include the Turkish diaspora in Europe.",
+              "refs": "[44] [45]"
+            }
+          ],
+          "reading": "Branchless banks mostly win customers on price. A new bank without cheap funding pays up for deposits. That is not a lasting edge, it is margin pressure. Customers who come for the rate leave for the rate."
+        }
+      ]
+    },
+    "build": {
+      "head": {
+        "index": "05",
+        "label": "Build your bank",
+        "title": "Anyone can build the app. What will you put behind it?",
+        "lede": "Imagine you are launching a participation bank. You can put one strength behind it. Pick one."
+      },
+      "bars": [
+        "Ready customers",
+        "Touchpoints",
+        "Big ticket relationships",
+        "Cheap funding"
+      ],
+      "barsNote": "The bars are fspark9's assessment.",
+      "exampleLabel": "Real example",
+      "stuckLabel": "Where you get stuck",
+      "empty": "Pick a strength.",
+      "options": [
+        {
+          "title": "Supermarket shelves",
+          "bars": [
+            4,
+            4,
+            1,
+            1
+          ],
+          "example": "TOM, Dost",
+          "stuck": "Customers who come for price and promotions, low balances, high acquisition cost.",
+          "question": "Will a customer who passes the till leave money at the bank?"
+        },
+        {
+          "title": "A gold chain",
+          "bars": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "example": "Dünya Katılım",
+          "stuck": "The risk of becoming an ordinary bank in everything except gold.",
+          "question": "What do you sell a gold customer after the gold?"
+        },
+        {
+          "title": "Homes and savings",
+          "bars": [
+            4,
+            3,
+            4,
+            2
+          ],
+          "example": "Emlak Katılım, Fuzul Katılım",
+          "stuck": "Turning instalment payers into account holders, related party limits, the trust layer.",
+          "question": "Will a customer who pays an instalment every month also see you as the bank for their home?"
+        },
+        {
+          "title": "The state's network",
+          "bars": [
+            4,
+            4,
+            3,
+            3
+          ],
+          "example": "Merged state bank",
+          "stuck": "Inward focus in the merger years, slow decisions, scattered brands.",
+          "question": "Will customers wait while you integrate?"
+        },
+        {
+          "title": "Years of trust",
+          "bars": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "example": "Kuveyt Türk",
+          "stuck": "Carrying the same trust to a younger generation, rising costs as you grow.",
+          "question": "How do you hand trust to the next generation?"
+        },
+        {
+          "title": "Just the app",
+          "bars": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "example": "Hayat Finans, Adil Katılım",
+          "stuck": "Expensive deposits, margin pressure, a long road to profit.",
+          "question": "Won't customers who came for the rate leave for the rate?"
+        }
+      ],
+      "always": "No choice fills all four bars. Every bank is built by giving something up.",
+      "sameTitle": "Where the shelf became the same",
+      "same": [
+        {
+          "area": "Product shelf",
+          "state": "Profit share and gold accounts, home and car finance, SME finance and sukuk are everywhere.",
+          "why": "Being interest free is the entry rule, not a differentiator.",
+          "refs": ""
+        },
+        {
+          "area": "Mobile app",
+          "state": "95 percent of transactions are digital.",
+          "why": "The flows look alike and customers feel no difference.",
+          "refs": "[2]"
+        },
+        {
+          "area": "Remote onboarding",
+          "state": "Over 1.3 million in 2025.",
+          "why": "It is now standard.",
+          "refs": "[2]"
+        },
+        {
+          "area": "Profit share rate",
+          "state": "On 12 September 2026, monthly TRY rates ranged from 27.90 to 37.74 percent.",
+          "why": "Customers who come for the rate leave for the rate.",
+          "refs": "[47]"
+        },
+        {
+          "area": "Branches",
+          "state": "1,506 branches at the end of 2025.",
+          "why": "What a branch is for matters more than how many there are.",
+          "refs": "[2]"
+        }
+      ],
+      "hardTitle": "Where competition gets hard",
+      "hard": [
+        {
+          "text": "**Funding cost.** Established banks have trust based current account deposits, new ones do not. New banks pay high profit share to raise funds.",
+          "refs": "[18] [47]"
+        },
+        {
+          "text": "**Cost inflation.** Staff costs at Albaraka rose 48.7 percent. A branch heavy model is expensive.",
+          "refs": "[20]"
+        },
+        {
+          "text": "**Scale pressure.** After the state merger one bank will hold more than a third of the segment.",
+          "refs": "[10]"
+        },
+        {
+          "text": "**Supermarket giants in mass retail.** A101 and BİM have more than 26,000 outlets between them.",
+          "refs": "[33]"
+        },
+        {
+          "text": "**Time to profit.** New digital banks run losses or very thin profits in their first years.",
+          "refs": "[1] [66]"
+        },
+        {
+          "text": "**Collecting more than you lend.** 11 percent share of funds, 9 percent share of lending.",
+          "refs": "[3]"
+        }
+      ],
+      "reading": "Apps looking alike does not make digital matter less. The opposite: with 95 percent of transactions on digital channels, the channels and identity verification partners have to be built for scale from day one. A mistake there is the most expensive one to fix later. The difference is not on the screen, it is in which customer and which job the screen is designed for."
+    },
+    "home": {
+      "head": {
+        "index": "06",
+        "label": "Housing: the biggest gap",
+        "title": "Eight in ten homes change hands without a bank.",
+        "lede": "Most home purchases in Türkiye run on cash, savings, family help and savings finance. It is the big decision banks touch least."
+      },
+      "figures": [
+        {
+          "value": "14%",
+          "to": 14,
+          "decimals": 0,
+          "template": "{n}%",
+          "label": "Share of the 1,688,910 homes sold in 2025 that were bought with a mortgage. It was 10.8 percent in 2024. [48]"
+        },
+        {
+          "value": "19%",
+          "to": 19,
+          "decimals": 0,
+          "template": "{n}%",
+          "calc": true,
+          "label": "235,496 of the 1,223,991 homes sold in the first ten months of 2026 were mortgaged. [49]"
+        },
+        {
+          "value": "1.549m",
+          "to": 1.549,
+          "decimals": 3,
+          "template": "{n}m",
+          "label": "Savings finance customers in June 2026. Active customers numbered 140,000 at the end of 2020. [50] [29]"
+        }
+      ],
+      "savings": {
+        "title": "The market banks can't see",
+        "rows": [
+          {
+            "label": "Assets",
+            "value": "TRY 501bn, up 188 percent in a year"
+          },
+          {
+            "label": "Receivables",
+            "value": "TRY 257bn"
+          },
+          {
+            "label": "Branches",
+            "value": "891"
+          },
+          {
+            "label": "Staff",
+            "value": "12,801"
+          },
+          {
+            "label": "First half volume",
+            "value": "TRY 832bn, up 107 percent in a year"
+          }
+        ],
+        "foot": "June 2026. [50]",
+        "text": "Under the regulator's August 2026 rules, the cap on home contracts rose from TRY 6.27 million to TRY 12.5 million from 1 October 2026. The pooled money is held in participation bank accounts, Treasury sukuk or certain funds. In other words, savings finance money flows naturally into participation banks. [51]"
+      },
+      "bridge": {
+        "title": "Which way the bridge runs",
+        "bank": "Bank",
+        "saving": "Savings product",
+        "countries": [
+          {
+            "key": "de",
+            "name": "Germany",
+            "reverse": false,
+            "product": "Bausparkasse",
+            "line": "Volksbank and Raiffeisenbank branches sell the savings product. Market leader Schwäbisch Hall has about 6 million customers and has helped finance about 9 million home purchases and renovations since 1948.",
+            "refs": "[53]"
+          },
+          {
+            "key": "br",
+            "name": "Brazil",
+            "reverse": false,
+            "product": "Consórcio",
+            "line": "Caixa, Itaú, Banco do Brasil, Bradesco and Santander run consórcios in house. Over 12 million active participants in 2025, and 24 percent of housing finance in the first eleven months of 2025.",
+            "refs": "[56] [54] [55]"
+          },
+          {
+            "key": "tr",
+            "name": "Türkiye",
+            "reverse": true,
+            "product": "Savings finance",
+            "line": "In Türkiye the bridge runs the other way: savings finance networks bring customers to the bank. Emlak Katılım has approval to take over two large savings finance companies, and Fuzul Katılım is being built on one of the country's largest savings finance networks.",
+            "refs": "[15] [26] [28]"
+          }
+        ],
+        "link": {
+          "label": "Read our report that puts Germany and Türkiye side by side: Two countries, one pool.",
+          "formatSlug": "sector-reports",
+          "episodeSlug": "bauspar"
+        }
+      },
+      "race": [
+        {
+          "text": "**The state side.** With its bank, its own savings finance company and the Katılımevim and Birevim takeover, Emlak Katılım has built one of the widest housing and savings bridges.",
+          "refs": "[13] [15]"
+        },
+        {
+          "text": "**The private side.** Fuzul Katılım is getting ready to build the same bridge with private capital, on top of the group's savings finance network and real estate identity.",
+          "refs": "[26] [27]"
+        },
+        {
+          "text": "**Other banks.** Kuveyt Türk, Vakıf Katılım, Türkiye Finans and Albaraka offer home finance, but it is not at the heart of who they are.",
+          "refs": ""
+        }
+      ],
+      "reading": "The gap is still in the same place: no bank yet gathers the whole journey to owning a home under one roof, from saving and financing to handover, title deed, insurance, moving, renovation and investment. And the biggest enemy of that journey is lost trust. The recent changes of ownership are a reminder that the winner of this race will not be the fastest grower, but the one customers trust most."
+    },
+    "story": {
+      "head": {
+        "index": "07",
+        "label": "User story",
+        "title": "Four years with Elif and Kerem.",
+        "lede": "A couple renting in Kayseri who want to own a home. We follow participation banking through their wallet. Tap a year."
+      },
+      "walletLabel": "Wallet",
+      "years": [
+        {
+          "year": "2023",
+          "title": "The door is shut",
+          "text": "Kerem's salary is paid into a big bank. They pay rent and want a home, but they do not want an interest bearing loan. They sign with a savings finance company and start paying a monthly instalment.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Salary bank",
+              "text": "Your salary has been paid in."
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "We signed today, here's to us"
+            },
+            {
+              "kind": "system",
+              "from": "Savings company",
+              "text": "Your savings contract is approved. First instalment due on the 5th."
+            }
+          ],
+          "wallet": 2,
+          "question": "Which bank actually knows this couple, who pay on time every month?"
+        },
+        {
+          "year": "2024",
+          "title": "The wedding gold",
+          "text": "So the wedding gold does not sit at home, they open a gold account at a participation bank. Elif runs the app.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Gold account",
+              "text": "Your gold account is open."
+            },
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "What happened to the bangles"
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "In the account, don't worry"
+            },
+            {
+              "kind": "system",
+              "from": "Gold account",
+              "text": "42.5 grams of gold added to your account."
+            }
+          ],
+          "wallet": 3,
+          "question": "The gold and the home savings serve the same goal. Does any institution know that?"
+        },
+        {
+          "year": "2025",
+          "title": "An account at the till",
+          "text": "They open an account at the supermarket till and use pay later on small purchases. Rent still goes to the landlord separately. Three years of on time rent are recorded nowhere.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Supermarket bank",
+              "text": "Welcome, your account is ready."
+            },
+            {
+              "kind": "system",
+              "from": "Supermarket bank",
+              "text": "Pay later: TRY 1,240, 60 days."
+            },
+            {
+              "kind": "them",
+              "from": "Landlord",
+              "text": "Has the rent gone in"
+            },
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "It has"
+            }
+          ],
+          "wallet": 4,
+          "question": "Why does three years of on time rent count for nothing in any financing decision?"
+        },
+        {
+          "year": "2026",
+          "title": "The news",
+          "text": "In September they read that two large savings finance companies are about to change hands. Not theirs, but that evening Elif opens their contract and reads it line by line. Their turn is coming. Title deed, insurance, moving, white goods: each will come from somewhere else.",
+          "messages": [
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "Did you see the news"
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "I did, I'm checking our contract"
+            },
+            {
+              "kind": "system",
+              "from": "Savings company",
+              "text": "Your turn for handover is getting close."
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "Who do we get the insurance from"
+            }
+          ],
+          "wallet": 5,
+          "question": "Is there a bank that sees this family, four years of steady payments, as a whole?",
+          "source": "The changes of ownership in the sector are real. [15]"
+        }
+      ],
+      "walletItems": [
+        "Salary bank",
+        "Savings company",
+        "Gold account",
+        "Supermarket bank",
+        "Insurer"
+      ],
+      "fiction": "Elif and Kerem are fictional. Their scattered wallet belongs to a lot of families trying to own a home today."
+    },
+    "open": {
+      "head": {
+        "index": "08",
+        "label": "Open spaces",
+        "title": "Five gaps nobody has fully filled.",
+        "lede": "Five areas no bank owns end to end in the sources we scanned. Tap a gap."
+      },
+      "labels": {
+        "today": "Today",
+        "gap": "The gap",
+        "edge": "Who has the edge"
+      },
+      "items": [
+        {
+          "title": "Rent history",
+          "today": "Banks offer standing rent payment orders and packages with fee perks for tenants and landlords.",
+          "refs": "[57] [58]",
+          "gap": "In the sources we scanned we found no product that ties rent history to a financing decision.",
+          "edge": "Homes and savings"
+        },
+        {
+          "title": "The waiting period",
+          "today": "A savings finance customer can pay instalments for years before their turn comes.",
+          "refs": "[50]",
+          "gap": "The wait does not turn into a banking relationship: returns, rent support and small item finance all sit elsewhere.",
+          "edge": "Homes and savings"
+        },
+        {
+          "title": "After the handover",
+          "today": "Home finance ends on the day of the title deed.",
+          "refs": "",
+          "gap": "Title deed, earthquake and home insurance, moving, white goods, renovation and solar panels are not offered in one flow.",
+          "edge": "Homes and savings"
+        },
+        {
+          "title": "Financing production",
+          "today": "Participation banks lend out less than they collect: 11 percent share of funds, 9 percent of lending.",
+          "refs": "[3]",
+          "gap": "A specialist, principle aligned model for mid sized builders and producers, especially in Anatolia, is still thin.",
+          "edge": "Backed by a group"
+        },
+        {
+          "title": "What branches are for",
+          "today": "There are 1,506 branches, some closing and some opening.",
+          "refs": "[2] [21]",
+          "gap": "A model that runs branches as sales and advice points rather than classic bank cost centres is not widespread.",
+          "edge": "Trust and scale"
+        }
+      ],
+      "reading": "All of these gaps lead to the same sentence: customers make their home decisions in pieces, and banks see them in pieces. Whoever fills these gaps will stand out through the relationship, not the product."
+    },
+    "note": {
+      "head": {
+        "index": "09",
+        "label": "fspark9 note",
+        "title": "Four questions from the outside.",
+        "lede": "This map was built entirely from public sources, by someone reading the market from the outside. We do not know the banks' own plans, so we leave questions rather than verdicts."
+      },
+      "questions": [
+        "Will the merged state bank keep its customers through the integration years, or open a window for private banks?",
+        "Can the supermarket banks turn customers who pass the till into customers who leave their money?",
+        "Who will be the first bank to build the savings finance to banking bridge at scale with private capital?",
+        "With shelves this alike, what will the next participation bank put behind it?"
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "close": {
+      "title": "Launching a new bank?",
+      "text": "Let's build the channels and flows that tie what stands behind you, not just your product, to real customer needs. fspark9 is an independent digital banking and fintech advisory working across Germany, the UK and Türkiye.",
+      "bookLabel": "Book a call",
+      "serviceLabel": "See Zero to Live",
+      "serviceSlug": "zero-to-live",
+      "storyLabel": "Back to Elif and Kerem's story"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Sources",
+        "title": "Sources"
+      },
+      "intro": "This report uses public sources only. Figures tagged \"Our calculation\" are derived from source data. \"Our view\" boxes are fspark9's own.",
+      "sourceTemplate": "Source {n}",
+      "items": [
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kar rakamlarının karşılaştırılması, 30 Haziran 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-aktif-buyukluk-ve-kar-rakamlarinin-karsilastirilmasi-30-haziran-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Borsa Gündem, TKBB: katılım bankalarının net dönem kârı 86 milyar TL.",
+              "href": "https://www.borsagundem.com.tr/tkbb-akben-katilim-bankalarinin-net-donem-kari-86-milyar-tl-oldu"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Rakamlarla katılım bankacılığı, Mayıs 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/rakamlarla-katilim-bankaciligi-sektor-buyumeye-devam-ediyor-1789197"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Ekonomisi, Katılım bankacılığı 2024'te rekor kırdı.",
+              "href": "https://www.katilimekonomisi.com/katilim-bankaciligi-2024te-rekor-kirdi-aktifler-26-trilyon-tlyi-asti/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomim, Katılım bankacılığı strateji belgesi güncellendi.",
+              "href": "https://www.ekonomim.com/finans/haberler/turkiye-katilim-bankaciligi-strateji-belgesi-guncellendi-haberi-615828"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Kamu katılım bankalarının birleştirilmesi: yeniden düşünmek.",
+              "href": "https://www.ekonomigazetesi.com/kose-yazisi/kamu-katilim-bankalarinin-birlestirilmesi-yeniden-dusunmek-84842"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Kamu katılım bankacılığında büyük birleşme.",
+              "href": "https://bankadunyasi.com/kamu-katilim-bankaciliginda-buyuk-birlesme-tarih-netlesti/"
+            },
+            {
+              "label": "TRT Haber",
+              "href": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kamu-katilim-bankalari-birlesecek-947288.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Ziraat Katılım ve Halk Katılım TVF çatısı altında birleşiyor, 9 Ekim 2026.",
+              "href": "https://bloomberght.com/ziraat-katilim-ve-halk-katilim-tvf-catisi-altinda-birlesiyor-3791007"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Gazetesi, Ziraat Katılım ve Halk Katılım TVF çatısı altında birleşti, Kasım 2026.",
+              "href": "https://www.dunya.com/sirketler/ziraat-katilim-ve-halk-katilim-tvf-catisi-altinda-birlesti-haberi-847162"
+            },
+            {
+              "label": "Hisse.net, TVF'den resmi açıklama, 10 Kasım 2026.",
+              "href": "https://www.hisse.net/haber/3-kamu-bankasi-birlesiyor-tvf-den-resmi-aciklama-geldi-106555"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Timeturk, Katılım bankacılığında yeni dönem: birleşme ve halka arz (Fitch değerlendirmesi).",
+              "href": "https://www.timeturk.com/katilim-bankaciliginda-yeni-donem-birlesme-ve-halka-arz"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Emlak Katılım halka arz sürecini resmen başlattı, Nisan 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/sirket-haberleri/emlak-katilim-halka-arz-surecini-resmen-baslatti-1783084"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Emlak Katılım'dan ilk yarıda 8,9 milyar TL net kâr.",
+              "href": "https://www.bloomberght.com/emlak-katilimdan-yilin-ilk-yarisinda-8-9-milyar-tl-net-kr-3785098"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Emlak Katılım Tasarruf Finansman'a faaliyet izni.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/emlak-katilim-tasarruf-finansmana-faaliyet-izni-55341"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Forbes Türkiye, İktisat Katılım Bankası'na faaliyet izni verildi, 4 Mart 2026.",
+              "href": "https://www.forbes.com.tr/ekonomi/iktisat-katilim-bankasi-na-faaliyet-izni-verildi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Sabah, Emlak Katılım 3 şirket için izin ve onayı aldı.",
+              "href": "https://www.sabah.com.tr/ekonomi/emlak-katilim-3-sirket-icin-izin-ve-onayi-aldi-7699085"
+            },
+            {
+              "label": "Gazete Oksijen, Katılımevim ve Birevim devirleri onaylandı.",
+              "href": "https://gazeteoksijen.com/ekonomi/emlak-katilimdan-kap-duyurusu-katilimevim-ve-birevim-devirleri-onaylandi-295551"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ensonhaber, Emlak Katılım'dan KAP'a Katılımevim ve Birevim için resmi başvuru.",
+              "href": "https://www.ensonhaber.com/emlak-katilimdan-kapa-basvuru-aciklamasi-h1568419"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halk TV, Tera'dan açıklama: Pusula'da işlem tamamlanmamış, Eylül 2026.",
+              "href": "https://halktv.com.tr/ekonomi/son-dakika-teradan-sorumlu-degiliz-aciklamasi-katilimevim-de-bunyesinde-pusulada-islem-tamamlanmamis-1055219h"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Patron Rehberi, Kuveyt Türk katılım finansında liderliği pekiştirdi, Ağustos 2026.",
+              "href": "https://www.patronrehberi.com/finans/44451/kuveyt-turk-katilim-finansinda-liderligi-pekistirdi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Kuveyt Türk, 2025 Kurumsal Yönetim Derecelendirme Raporu.",
+              "href": "https://www.kuveytturk.com.tr/medium/2025-kurumsal-yonetim-derecelendirme-raporu-2857.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "TC Lira, Albaraka Türk'te verimlilik alarmı.",
+              "href": "https://tclira.com/albaraka-turkte-verimlilik-alarmi-karin-yuzde-20si-karsilik-iptalinden-geldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Çalışan ve şube sayısı karşılaştırması 2024/2025.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2024-31-aralik-2025-calisan-ve-sube-sayisi-karsilastirmasi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Çalışan ve şube sayısı 2025/Haziran 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2025-30-haziran-2026-calisan-ve-sube-sayisi-karsilastirmasi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Patron Rehberi, Türkiye Finans 2026 ilk yarı sonuçları.",
+              "href": "https://www.patronrehberi.com/finans/44577/uretim-icin-fon-kaynagi-muslugu-acildi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ziraat Katılım, 2025 II. Ara Dönem Faaliyet Raporu.",
+              "href": "https://www.ziraatkatilim.com.tr/sites/default/files/media-file/Ziraat%20Kat%C4%B1l%C4%B1m%20Bankas%C4%B1_2025_%20II.%20Ara%20D%C3%B6nem%20Konsolide%20Faaliyet%20Raporu.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Para Dergi, Vakıf Katılım ekonomiye 661,6 milyar TL destek sağladı.",
+              "href": "https://www.paradergi.com.tr/finans/2026/08/12/vakif-katilim-ekonomiye-6616-milyar-tl-destek-sagladi/amp"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Gazetesi, Fuzul Katılım Bankası'na kuruluş izni.",
+              "href": "https://www.dunya.com/dunya/bddkdan-fuzul-katilim-bankasi-asye-13-milyar-tl-sermayeyle-kurulus-izni-haberi-818643"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Investing.com, Fuzul Holding katılım bankacılığı sektörüne adım atıyor.",
+              "href": "https://tr.investing.com/news/stock-market-news/fuzul-holding-katlm-bankaclg-sektorune-adm-atyor-3815514"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FintekWins, Fuzul şube sayısını 256'ya çıkardı, Temmuz 2026.",
+              "href": "https://www.fintekwins.com/fuzul-sube-sayisini-256ya-cikardi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AA, Tasarruf finansman sektöründe aktif katılımcı sayısı 500 bine yaklaştı.",
+              "href": "https://www.aa.com.tr/tr/ekonomi/tasarruf-finansman-sektorundeki-aktif-katilimci-sayisi-500-bine-yaklasti/3446509"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bilişim Profesyonelleri, TOM faaliyet izni aldı.",
+              "href": "https://bilisimprofesyonelleri.com/a101in-dijital-perakende-bankasi-tom-faaliyet-izni-aldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BankaVitrini, TOM Bank HADİ veresiye kampanyası.",
+              "href": "https://bankavitrini.com/tom-bank-hadi-uygulamasiyla-veresiye-kampanyasi-baslatti/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "TOM Bank web sitesi.",
+              "href": "https://tombank.com.tr/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomim, En fazla mağazası olan marketler, Eylül 2026.",
+              "href": "https://www.ekonomim.com/foto-galeri/aktuel/ve-bim-buyuk-atak-yapti-sube-sayisinda-a101e-yaklasti-iste-en-fazla-magazasi-bulunan-marketler-galeri-917564"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Dost Katılım Bankası'na kuruluş izni.",
+              "href": "https://www.bloomberght.com/bddk-dan-dost-katilim-bankasi-nin-kurulmasina-izin-3780238"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halk TV, Dost Katılım Bankası'nın kuruluşu tescil edildi, Eylül 2026.",
+              "href": "https://halktv.com.tr/ekonomi/bim-resmen-kurdu-turkiyenin-yeni-bankasi-oldu-1055550h"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Ekonomisi, Dünya Katılım Bankası kimin.",
+              "href": "https://www.katilimekonomisi.com/dunya-katilim-bankasi-kimin-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Katılım, Sermaye artırımı duyurusu.",
+              "href": "https://dunyakatilim.com.tr/haberler/dunya-katilim-bankasi-sermayesini-artirmaya-devam-ediyor"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Yayla Haber, Dünya Katılım 15 şehirde 28 şubeye ulaştı, Ağustos 2026.",
+              "href": "https://www.yaylahaber.com.tr/ahlatci-holding-bunyesindeki-dunya-katilim-sube-agini-buyutuyor-15-sehirde-28-subeye-ulasti"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ahlatcı Holding, altın sektörü.",
+              "href": "https://www.ahlatci.com.tr/SektorAltin.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Katılım, altın bankacılığı.",
+              "href": "https://dunyakatilim.com.tr/kendim-icin/altin-bankaciligi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Dünya Katılım'a Fitch'ten ilk not.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/2-yillik-bankaya-uluslararasi-guven-dunya-katilima-fitchten-ilk-not-1798840"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FinTech İstanbul, Hayat Katılım kuruluş iznini aldı, Nisan 2022.",
+              "href": "https://fintechistanbul.org/2022/04/22/turkiyenin-ilk-subesiz-dijital-bankasi-hayat-katilim-kurulus-iznini-aldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Fintechtime, Hayat Finans'ın aktifleri ilk yarıyılda %58 büyüdü.",
+              "href": "https://fintechtime.com/2026/08/hayat-finansin-aktifleri-ilk-yariyilda-x-buyudu/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkinform, Adil Katılım Bankası kimin.",
+              "href": "https://turkinform.com.tr/adil-katilim-bankasi-kimin-sahibi-kim-ortaklik-yapisi-nasil-kuruculari-kim-ne-zaman-kuruldu-dijital-banka-mi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FinTech İstanbul, Adil Katılım'a faaliyet izni.",
+              "href": "https://fintechistanbul.org/2025/09/21/bddkdan-adil-katilim-bankasina-faaliyet-izni/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Halk Katılım kuruluş izni.",
+              "href": "https://bankadunyasi.com/bddkdan-bir-bankaya-faaliyet-izni-bir-bankaya-kurulus-izni/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Kâr payı oranlarında son durum, 12 Eylül 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/kar-payi-oranlarinda-son-durum-500-bin-tlnin-aylik-getirisi-kac-tl-1815463"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Şehir Medya, Konut piyasasında nakit dönemi (TÜİK verisi).",
+              "href": "https://www.sehirmedya.com/ozel-haber/konut-piyasasinda-nakit-donemi-546329"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Politikam, TÜİK Ekim 2026 konut satış istatistikleri.",
+              "href": "https://www.politikam.com/ev-alacaklarin-gundemindeki-konut-satis-rakamlari-aciklandi-ekim-ayinda-turkiye-genelinde-131-bin-72-konut-satildi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Tasarruf finansmanında müşteri sayısı 1,5 milyonu aştı, Ağustos 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/tasarruf-finansmaninda-musteri-sayisi-15-milyonu-asti-aktif-buyukluk-501-milyar-liray-1811702"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AA, BDDK'den tasarruf finansman şirketlerine yeni düzenleme, Ağustos 2026.",
+              "href": "https://www.aa.com.tr/tr/ekonomi/bddkden-tasarruf-finansman-sirketlerine-yeni-duzenleme/4021250"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Uzmanı, BDDK lisanslı tasarruf finansman şirketleri 2026.",
+              "href": "https://katilimuzmani.com/blog/bddk-lisansli-tasarruf-finansman-sirketleri-2026-tam-liste-ve-rehber/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Genossenschaftliche FinanzGruppe, Bausparkasse Schwäbisch Hall.",
+              "href": "https://www.finanzgruppe.de/bausparkasse-schwaebisch-hall.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ABAC, Sistema de Consórcios em dezembro/2025.",
+              "href": "https://blog.abac.org.br/drops-de-mercado/sistema-de-consorcios-em-dezembro-2025-dados-economicos"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Registro de Imóveis do Brasil, Consórcio cresce 31,9% e bate recordes em 2025.",
+              "href": "https://www.registrodeimoveis.org.br/consorcio-cresce-31-9-e-bate-recordes-em-2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AEM Corretora, Qual melhor banco para fazer consórcio.",
+              "href": "https://aemcorretoradeseguros.com.br/blog/qual-melhor-banco-para-fazer-consorcio/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ziraat Bankası, Ayrıcalıklı Kira Hizmet Paketi.",
+              "href": "https://www.ziraatbank.com.tr/tr/bireysel/hizmetler/ayricalikli-kira-hizmet-paketi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halkbank, Düzenli Kira Ödeme Talimatı.",
+              "href": "https://www.halkbank.com.tr/tr/bireysel/odemeler/odemeler/duzenli-kira-odeme-talimati"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Katılım bankalarının 2025 yılı aktif, kâr, katılım fonu ve özkaynak analizi.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-2025-yili-aktif-buyukluk-kar-katilim-fonu-ve-ozkaynaklar-analizi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Kuveyt Türk'ün konsolide aktif büyüklüğü 2026'nın üçüncü çeyreğinde 1,76 trilyon TL'ye ulaştı.",
+              "href": "https://www.foreks.com/haber/detay/6afab9c94b18523914462f83/FRKS/tr/kuveyt-turk-un-konsolide-aktif-buyuklugu-2026-nin-ucuncu-ceyreginde-1-76-trilyon-tl-ye-ulasti-16-11-26/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Vakıf Katılım'dan 9 ayda 7,4 milyar lira net kâr.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/vakif-katilimdan-9-ayda-74-milyar-lira-net-kar-91944"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "YatırımX, Albaraka Türk 9 aylık bilançosunu açıkladı: aktif büyüklük 589 milyar TL.",
+              "href": "https://www.yatirimx.com.tr/sirket-haberleri/albaraka-turk-9-aylik-bilancosunu-acikladi-aktif-buyukluk-589-milyar-tl/27952"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capital, Albaraka Türk'ten bilanço değerlendirmesi, Kasım 2025.",
+              "href": "https://www.capital.com.tr/haberler/tum-haberler/albaraka-turkten-bilanco-degerlendirmesi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Politikam, Emlak Katılım 2026 9 aylık net kâr.",
+              "href": "https://www.politikam.com/emlak-katilim-2026-9-aylik-net-kar-finansal-sonuclar"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Türkiye Finans Katılım Bankası ilk dokuz ayda 336 milyar TL finansman desteği sağladı.",
+              "href": "https://www.foreks.com/haber/detay/6af5ca9a4b18523914461760/FRKS/tr/turkiye-finans-katilim-bankasi-ilk-dokuz-ayda-336-milyar-tl-finansman-destegi-sagladi-12-11-26/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Hayat Finans Katılım Bankası'nın toplam aktifleri yılın ilk 9 ayında %58 büyüdü, 13 Kasım 2026.",
+              "href": "https://www.foreks.com/haber/detay/6af6b8b34b18523914461fab/FRKS/tr/hayat-finans-katilim-bankasi-nin-toplam-aktifleri-yilin-ilk-9-ayinda-58-buyudu-13-11-26/"
+            },
+            {
+              "label": "YatırımX, Hayat Finans'ın aktif büyüklüğü 40 milyar liraya ulaştı.",
+              "href": "https://www.yatirimx.com.tr/sirket-haberleri/hayat-finansin-aktif-buyuklugu-40-milyar-liraya-ulasti/28141"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "KAP / Ekonomist, Halkbank: Halk Katılım Bankası'ndaki payların TVF'ye devri, 9 Ekim 2026.",
+              "href": "https://www.ekonomist.com.tr/kap-haberleri/ozel-durum-aciklamasi-genel/287113"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tr": {
+    "number": 7,
+    "subject": "Raf aynı, arkası farklı",
+    "hook": "Türkiye'de 14 katılım bankası lisansı var ve ürün rafları neredeyse aynı. Bu harita bankaları ürünle değil, arkalarındaki güçle ayırıyor.",
+    "cardLinkLabel": "Raporu okuyun",
+    "seo": {
+      "title": "Raf aynı, arkası farklı",
+      "description": "Türkiye'de 14 katılım bankası lisansı var ve ürün rafları neredeyse aynı. Bu harita bankaları ürünle değil, arkalarındaki güçle ayırıyor."
+    },
+    "readingLabel": "Bizim okumamız",
+    "calcLabel": "Bizim hesabımız",
+    "questionLabel": "Asıl soru",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sektör raporları",
+        "Aralık 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Sektör raporu · Türkiye katılım bankacılığı haritası",
+      "titleLead": "Raf aynı, arkası",
+      "titleCut": "farklı.",
+      "sub": "Katılma hesabı, altın hesabı, konut finansmanı, mobil uygulama. Hepsinde var. Bu haritada bankaları ürünle değil, arkalarında duran güçle ayırıyoruz.",
+      "figures": [
+        {
+          "value": "4,92 trilyon TL",
+          "to": 4.92,
+          "decimals": 2,
+          "template": "{n} trilyon TL",
+          "label": "Katılım bankalarının toplam aktifi, 30 Haziran 2026. [1]"
+        },
+        {
+          "value": "%9,3",
+          "to": 9.3,
+          "decimals": 1,
+          "template": "%{n}",
+          "label": "Türk bankacılığı içindeki payı. 2025 için konan yüzde 15 hedefinin altında. [1] [5]"
+        },
+        {
+          "value": "14",
+          "to": 14,
+          "decimals": 0,
+          "template": "{n}",
+          "label": "Lisans: 11 banka faal, 3 banka kuruluş aşamasında. [3] [14] [26] [35] [67]"
+        },
+        {
+          "value": "5 / 14",
+          "to": 5,
+          "decimals": 0,
+          "template": "{n} / 14",
+          "label": "Lisansın kamunun elinde. Bizim hesabımız. [9] [15]"
+        }
+      ]
+    },
+    "short": {
+      "head": {
+        "index": "01",
+        "label": "Tek ekranda harita",
+        "title": "Kısa versiyon."
+      },
+      "items": [
+        {
+          "text": "**Sektör büyüyor ama hedefin gerisinde.** Katılım bankaları 2026'nın ilk yarısında 4,92 trilyon TL aktife ulaştı, bankacılık içindeki payı yüzde 9,3. 2025 için konan yüzde 15 hedefi tutmadı. [1] [5]"
+        },
+        {
+          "text": "**Masa kalabalıklaşıyor.** 2024 sonunda 9 faal katılım bankası vardı. Bugün 11 banka faal, Fuzul, Dost ve Halk Katılım kuruluş aşamasında. [3] [4] [14]"
+        },
+        {
+          "text": "**Kamu masayı yeniden kuruyor.** Ziraat ve Halk Katılım'ın payları Kasım 2026'da Türkiye Varlık Fonu'nun çatısına geçti, Vakıf Katılım da birleşme planında. Emlak Katılım ise Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izinleri aldı. [8] [9] [15]"
+        },
+        {
+          "text": "**Ürün rafı herkes için aynı.** İşlemlerin yüzde 95'i zaten dijitalde. Uygulama artık fark yaratmıyor, masaya oturmanın şartı. [2]"
+        },
+        {
+          "text": "**Fark arkadaki güçte.** Dünya Katılım'ın arkasında altın rafinerisi, TOM ve Dost'un arkasında market rafları, Kuveyt Türk'ün arkasında yılların güveniyle toplanmış ucuz fon, kamunun arkasında devlet ağı var."
+        },
+        {
+          "text": "**Konut hâlâ en büyük boşluk.** 2026'nın ilk on ayında satılan 1,22 milyon konutun yaklaşık yüzde 19'u ipotekli satıldı. Tasarruf finansmanı ile banka arasındaki köprü ise sektörün yeni yarış alanı. [49] [50]",
+          "calc": true
+        }
+      ],
+      "reading": "Katılım bankacılığında ürün artık kimseyi ayırmıyor. Ayıran şey bankanın arkasında ne olduğu ve o gücü müşterinin gerçek bir ihtiyacına nasıl bağladığı. Bu haritayı o gözle okuyun."
+    },
+    "map": {
+      "intro": "Her daire bir banka. Daire ne kadar büyükse aktifi o kadar büyük. Sağa gittikçe banka büyüyor, yukarı çıktıkça aktifine göre daha çok kâr ediyor. Bir daireye dokunun.",
+      "axisX": "Aktif büyüklüğü, milyar TL (logaritmik)",
+      "axisY": "Altı aylık net kâr / aktif",
+      "columns": {
+        "bank": "Banka",
+        "assets": "Aktif (milyar TL)",
+        "ratio": "Kâr/aktif",
+        "profit": "İlk yarı net kâr (milyon TL)",
+        "cluster": "Küme",
+        "owner": "Sahip tipi"
+      },
+      "clusters": {
+        "trust": "Güven ve ölçek",
+        "state": "Kamu bloğu",
+        "group": "Arkasında grup olanlar",
+        "app": "Sadece uygulama"
+      },
+      "banks": [
+        {
+          "key": "kuveyt",
+          "name": "Kuveyt Türk",
+          "assets": 1472,
+          "ratio": 1.62,
+          "assetsText": "1.472",
+          "ratioText": "%1,62",
+          "profitText": "23.775",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "Mevduatının yüzde 61'i cari hesapta. Fonunun büyük kısmına kâr payı ödemiyor. [18]"
+        },
+        {
+          "key": "vakif",
+          "name": "Vakıf Katılım",
+          "assets": 922.4,
+          "ratio": 0.56,
+          "assetsText": "922,4",
+          "ratioText": "%0,56",
+          "profitText": "5.189",
+          "cluster": "state",
+          "owner": "state",
+          "line": "Kamu birleşmesinin üç bankasından biri. [7]"
+        },
+        {
+          "key": "ziraat",
+          "name": "Ziraat Katılım",
+          "assets": 885,
+          "ratio": 0.35,
+          "assetsText": "885",
+          "ratioText": "%0,35",
+          "profitText": "3.120",
+          "cluster": "state",
+          "owner": "state",
+          "line": "Payları Kasım 2026'da Türkiye Varlık Fonu'na geçti. [9]"
+        },
+        {
+          "key": "albaraka",
+          "name": "Albaraka Türk",
+          "assets": 534,
+          "ratio": 0.58,
+          "assetsText": "534",
+          "ratioText": "%0,58",
+          "profitText": "3.087",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "Büyüyor ama kâr baskı altında. Açıklanan ilk yarı kârının yaklaşık yüzde 20'si geçmiş yıl karşılık iptalinden geldi. [20]"
+        },
+        {
+          "key": "emlak",
+          "name": "Emlak Katılım",
+          "assets": 436,
+          "ratio": 1.92,
+          "assetsText": "436",
+          "ratioText": "%1,92",
+          "profitText": "8.900",
+          "cluster": "state",
+          "owner": "state",
+          "line": "Konut ve gayrimenkul kimliğiyle öne çıkan banka. Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izinleri aldı. [15]",
+          "note": "Emlak Katılım'ın kârı bankanın kendi açıklamasından. Oran, bankanın açıkladığı 464 milyar TL aktif üzerinden hesaplandı. [12]"
+        },
+        {
+          "key": "tfkb",
+          "name": "Türkiye Finans",
+          "assets": 436,
+          "ratio": 1.05,
+          "assetsText": "436",
+          "ratioText": "%1,05",
+          "profitText": "4.578",
+          "cluster": "trust",
+          "owner": "foreign",
+          "line": "2025'te 68 şube kapattı, 2026 ilk yarı kârını yüzde 230 artırdı. [21] [1]"
+        },
+        {
+          "key": "dunya",
+          "name": "Dünya Katılım",
+          "assets": 119,
+          "ratio": 2.58,
+          "assetsText": "119",
+          "ratioText": "%2,58",
+          "profitText": "3.074",
+          "cluster": "group",
+          "owner": "local",
+          "line": "Kuveyt Türk'ün on ikide biri büyüklükte, ama aktifine göre en kârlı banka. Arkasında altın rafinerisi var. [1] [39]"
+        },
+        {
+          "key": "hayat",
+          "name": "Hayat Finans",
+          "assets": 40,
+          "ratio": 0.22,
+          "assetsText": "40",
+          "ratioText": "%0,22",
+          "profitText": "90",
+          "cluster": "app",
+          "owner": "local",
+          "line": "Şubesiz, dijital doğdu. İlk yarıda aktifini yüzde 58 büyüttü. [43]"
+        },
+        {
+          "key": "tom",
+          "name": "TOM Katılım",
+          "assets": 30,
+          "ratio": -2.98,
+          "assetsText": "30",
+          "ratioText": "%-2,98",
+          "profitText": "-895",
+          "cluster": "group",
+          "owner": "local",
+          "line": "Şubesi market kasası. İlk yarıda 895 milyon TL zarar etti. [1] [31]"
+        }
+      ],
+      "strips": [
+        "Verisi bu karşılaştırmada olmayanlar: Adil Katılım ve Halk Katılım (ikisinin toplam aktifi yaklaşık 46 milyar TL [1]), İktisat Katılım.",
+        "Masaya oturmak üzere: Fuzul Katılım (13,2 milyar TL kuruluş sermayesi [26]), Dost Katılım (10 milyar TL [34]), Halk Katılım (11,5 milyar TL [46])."
+      ],
+      "owner": {
+        "button": "Sahibine göre boya",
+        "groups": [
+          {
+            "key": "state",
+            "label": "Kamu",
+            "banks": [
+              "Ziraat Katılım",
+              "Vakıf Katılım",
+              "Halk Katılım",
+              "Emlak Katılım",
+              "İktisat Katılım"
+            ]
+          },
+          {
+            "key": "foreign",
+            "label": "Yabancı ortak",
+            "banks": [
+              "Kuveyt Türk",
+              "Türkiye Finans",
+              "Albaraka Türk"
+            ]
+          },
+          {
+            "key": "local",
+            "label": "Yerli grup",
+            "banks": [
+              "Dünya Katılım",
+              "Hayat Finans",
+              "TOM Katılım",
+              "Fuzul Katılım",
+              "Dost Katılım"
+            ]
+          },
+          {
+            "key": "independent",
+            "label": "Bağımsız kurucular",
+            "banks": [
+              "Adil Katılım"
+            ]
+          }
+        ],
+        "cardLabels": {
+          "state": "Kamu",
+          "foreign": "Yabancı",
+          "local": "Yerli grup",
+          "independent": "Bağımsız kurucular"
+        },
+        "note": "İktisat Katılım, Emlak Katılım'ın devri tamamlandığı için kamu sütununda. [15]"
+      },
+      "merge": {
+        "button": "Birleşme sonrası",
+        "name": "Kamu birleşik yapı",
+        "assets": 1807.4,
+        "ratio": 0.46,
+        "assetsText": "1.807,4",
+        "ratioText": "%0,46",
+        "text": "Haziran rakamlarıyla birleşik yapı Kuveyt Türk'ten büyük olur ve sektörün yüzde 36,7'sini tutar. Emlak Katılım eklendiğinde kamunun payı yüzde 45'in üzerine çıkar. Halk Katılım bu hesaba dahil değil. [1] [10]"
+      }
+    },
+    "photo": {
+      "head": {
+        "index": "02",
+        "label": "Sektörün fotoğrafı",
+        "title": "İki yılda neredeyse iki kat.",
+        "lede": "Katılım bankaları 2024 sonundan bu yana aktiflerini neredeyse ikiye katladı. Ama topladıkları kadar fon kullandıramıyorlar."
+      },
+      "series": {
+        "assets": "Aktif",
+        "collected": "Toplanan fon",
+        "lent": "Kullandırılan fon",
+        "banks": "Faal banka"
+      },
+      "points": [
+        {
+          "period": "2024 sonu",
+          "assets": 2.6,
+          "collected": 1.78,
+          "lent": 1.2,
+          "assetsText": "2,6 trilyon TL",
+          "collectedText": "1,78 trilyon TL",
+          "lentText": "1,2 trilyon TL",
+          "banksText": "9",
+          "refs": "[4]"
+        },
+        {
+          "period": "2025 sonu",
+          "assets": 4.3,
+          "collected": 2.8,
+          "lent": 2.2,
+          "assetsText": "4,3 trilyon TL",
+          "collectedText": "2,8 trilyon TL",
+          "lentText": "2,2 trilyon TL",
+          "banksText": "10",
+          "refs": "[2]"
+        },
+        {
+          "period": "Mart 2026",
+          "assets": 4.7,
+          "collected": 3.1,
+          "lent": 2.3,
+          "assetsText": "4,7 trilyon TL",
+          "collectedText": "3,1 trilyon TL",
+          "lentText": "2,3 trilyon TL",
+          "banksText": "11",
+          "refs": "[3]"
+        },
+        {
+          "period": "Haziran 2026",
+          "assets": 4.92,
+          "assetsText": "4,92 trilyon TL",
+          "refs": "[1]"
+        }
+      ],
+      "chartNote": "Haziran rakamı banka bilançolarının toplamından, diğerleri TKBB verisinden geliyor. Birebir kıyaslanmamalı.",
+      "figures": [
+        {
+          "value": "19,9 milyon",
+          "label": "2025 sonunda müşteri. 8,4 milyonu aktif. [2]"
+        },
+        {
+          "value": "%95",
+          "label": "İşlemlerin dijital kanaldan yapılan payı. [2]"
+        },
+        {
+          "value": "%11 · %9",
+          "label": "Mart 2026'da toplanan fonlarda ve kullandırılan fonlarda pazar payı. [3]"
+        }
+      ],
+      "reading": "Topladığından az kullandırmak ilk bakışta likidite fazlası gibi okunuyor. Ama katılım bankacılığı doğası gereği tüketimi değil üretimi finanse etmeyi savunur. Tüketimi tetikleyen bir kredi makinesi kurmak bu ilkeye ters düşer. Kazanan, fonu en hızlı dağıtan değil, onu üretime dönük kaliteli bir finansmana çevirebilen olacak.",
+      "september": {
+        "title": "Eylül'de ne oldu",
+        "sub": "Bankaların kendi açıklamalarından, 2026'nın ilk dokuz ayı.",
+        "cards": [
+          {
+            "bank": "Kuveyt Türk",
+            "text": "Konsolide aktif 1,76 trilyon TL, konsolide net kâr 43 milyar TL.",
+            "refs": "[60]"
+          },
+          {
+            "bank": "Vakıf Katılım",
+            "text": "Aktif 1,1 trilyon TL, net kâr 7,4 milyar TL.",
+            "refs": "[61]"
+          },
+          {
+            "bank": "Albaraka Türk",
+            "text": "Konsolide aktif 589 milyar TL, konsolide net kâr 5,8 milyar TL. Geçen yılın aynı döneminde 11,2 milyar TL'ydi.",
+            "refs": "[62] [63]"
+          },
+          {
+            "bank": "Emlak Katılım",
+            "text": "Aktif 502 milyar TL, net kâr 13 milyar TL.",
+            "refs": "[64]"
+          },
+          {
+            "bank": "Türkiye Finans",
+            "text": "Aktif 457 milyar TL, net kâr 6,3 milyar TL.",
+            "refs": "[65]"
+          },
+          {
+            "bank": "Hayat Finans",
+            "text": "Aktif 40 milyar TL, net kâr 142 milyon TL.",
+            "refs": "[66]"
+          }
+        ],
+        "note": "Bir kısmı konsolide, bir kısmı tek banka rakamı. Yan yana sıralamak için değil, yönü görmek için."
+      }
+    },
+    "table": {
+      "head": {
+        "index": "03",
+        "label": "Masa yeniden kuruluyor",
+        "title": "Bir yılda üç yeni lisans, iki büyük devir.",
+        "lede": "2026 katılım bankacılığında oyuncu sayısının arttığı ama sahip sayısının azaldığı yıl oldu. Zaman çizelgesinde bir olaya dokunun."
+      },
+      "filters": {
+        "all": "Hepsi",
+        "new": "Yeni oyuncu",
+        "state": "Kamu",
+        "takeover": "Devir"
+      },
+      "events": [
+        {
+          "date": "Haziran 2025",
+          "tag": "new",
+          "text": "Halk Katılım 11,5 milyar TL sermayeyle kuruluş izni aldı.",
+          "refs": "[46]"
+        },
+        {
+          "date": "Temmuz 2025",
+          "tag": "state",
+          "text": "Emlak Katılım'ın tasarruf finansmanı şirketi faaliyet izni aldı. Banka ile tasarruf finansmanı ilk kez aynı çatıda.",
+          "refs": "[13]"
+        },
+        {
+          "date": "Eylül 2025",
+          "tag": "new",
+          "text": "Tam dijital Adil Katılım faaliyete geçti.",
+          "refs": "[45]"
+        },
+        {
+          "date": "Mart 2026",
+          "tag": "new",
+          "text": "İktisat Katılım faaliyet izni aldı. Katılımevim ve Birevim'i bünyesinde bulunduran Pusula Holding'e bağlıydı.",
+          "refs": "[14]"
+        },
+        {
+          "date": "Mart 2026",
+          "tag": "new",
+          "text": "Fuzul Katılım 13,2 milyar TL sermayeyle kuruluş izni aldı.",
+          "refs": "[26]"
+        },
+        {
+          "date": "Nisan 2026",
+          "tag": "state",
+          "text": "Emlak Katılım halka arz için SPK'ya başvurdu.",
+          "refs": "[11]"
+        },
+        {
+          "date": "5 Haziran 2026",
+          "tag": "state",
+          "text": "Ziraat, Vakıf ve Halk Katılım'ın birleşeceği açıklandı.",
+          "refs": "[7]"
+        },
+        {
+          "date": "17 Haziran 2026",
+          "tag": "new",
+          "text": "BİM'in ortak olduğu Dost Katılım 10 milyar TL sermayeyle kuruluş izni aldı. 16 Eylül'de tescil edildi.",
+          "refs": "[34] [35]"
+        },
+        {
+          "date": "Eylül 2026",
+          "tag": "takeover",
+          "text": "Pusula grubunun yönettiği fonlarda sorunlar gündeme geldi. Grubun Tera'ya planlanan devri tamamlanmadı.",
+          "refs": "[17]"
+        },
+        {
+          "date": "7 Ekim 2026",
+          "tag": "state",
+          "text": "Ziraat ve Halk Katılım'ın Türkiye Varlık Fonu'na devri için sözleşmeler imzalandı.",
+          "refs": "[8]"
+        },
+        {
+          "date": "Kasım 2026",
+          "tag": "state",
+          "text": "Devir tamamlandı. Vakıf Katılım için henüz bir açıklama yok.",
+          "refs": "[9]"
+        },
+        {
+          "date": "Kasım 2026",
+          "tag": "takeover",
+          "text": "Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izin ve onayları aldığını açıkladı.",
+          "refs": "[15]"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Kamu bloğu büyüyor",
+          "text": "Fitch'e göre birleşik yapı katılım segmentinin yaklaşık yüzde 36'sını tutacak. Emlak Katılım ile birlikte kamu payı yüzde 45'in üzerinde.",
+          "refs": "[10] [1]"
+        },
+        {
+          "title": "Köprü kamuya geçti",
+          "text": "Katılımevim ve Birevim'de birikimlerini değerlendiren 455.708 katılımcı, devirle birlikte kamu bankası çatısına geçiyor.",
+          "refs": "[16]"
+        },
+        {
+          "title": "Birleşme herkesin iyiliğine mi",
+          "text": "Sektörde birleşmelere eleştirel bakan görüşler de var: Türkiye'deki birleşmelerin çoğunlukla beklenen sonucu vermediği ve sektörün makul büyüklükte çok sayıda kuruma ihtiyaç duyduğu.",
+          "refs": "[6]"
+        }
+      ],
+      "reading": "Birleşme kamu tarafında bir süre iç odaklı bir dönem yaratacak: sistem entegrasyonu, şube çakışması, ekip uyumu. Bu dönem özel bankalar için bir müşteri kazanma penceresi. Öte yandan tasarruf finansmanındaki el değiştirmeler sistemin güven katmanını sınadı. Önümüzdeki dönemde güveni artıran her adım, büyümeyi getiren her kampanyadan daha değerli olabilir."
+    },
+    "clusters": {
+      "head": {
+        "index": "04",
+        "label": "Dört küme",
+        "title": "Herkesin bir şubesi var. Soru, o şubeye ne için geldiğin.",
+        "lede": "Bankaları ürünlerine göre değil, arkalarında duran güce göre dört kümeye ayırdık. Bir kümeye dokunun."
+      },
+      "setupLabel": "Kuruluşta",
+      "tabs": [
+        {
+          "key": "trust",
+          "label": "Güven ve ölçek",
+          "definition": "Yıllar içinde güven toplamış, ucuz fonu ve geniş ağı olan bankalar.",
+          "banks": [
+            {
+              "name": "Kuveyt Türk",
+              "text": "452 şube, 6.432 çalışan. Mevduatın yüzde 61'i cari hesapta, ortalama özkaynak getirisi yüzde 40. Ortakları Kuwait Finance House (yüzde 57,81) ve Vakıflar Genel Müdürlüğü (yüzde 24,49).",
+              "refs": "[22] [18] [19]"
+            },
+            {
+              "name": "Türkiye Finans",
+              "text": "224 şube. 2025'te 68 şube kapattı. 2026'nın ilk yarısında katılma hesaplarını yüzde 37 büyüttü, kârını yüzde 230 artırdı.",
+              "refs": "[23] [21]"
+            },
+            {
+              "name": "Albaraka Türk",
+              "text": "Büyüyor ama kâr eriyor. 2026'nın ilk yarısında konsolide kâr yüzde 59 düştü, personel gideri yüzde 48,7 arttı.",
+              "refs": "[20]"
+            }
+          ],
+          "reading": "Kuveyt Türk'ün müşteri tabanı katılım bankacılığına gerçekten inanan bir kitle. Bu kitle kâr payına mesafeli ve parasını cari hesapta tutuyor. Yeni bir bankanın buna yakın bir fon maliyetine ulaşması yıllar alır. Türkiye Finans ise şube sayısının artık büyümenin tek ölçüsü olmadığını gösteriyor."
+        },
+        {
+          "key": "state",
+          "label": "Kamu bloğu",
+          "definition": "Devletin ağına ve ölçeğine yaslanan bankalar.",
+          "banks": [
+            {
+              "name": "Ziraat Katılım",
+              "text": "233 şube. Yurt içi 215 şubesinin 190'ı bireysel. 2025'te en çok şube açan banka.",
+              "refs": "[6] [24] [21]"
+            },
+            {
+              "name": "Vakıf Katılım",
+              "text": "220 şube. Üretim, yatırım ve istihdama 661,6 milyar TL nakdi ve gayrinakdi finansman.",
+              "refs": "[6] [25]"
+            },
+            {
+              "name": "Emlak Katılım",
+              "text": "Konut ve gayrimenkul kimliği. İlk yarıda yüzde 48,7 özkaynak getirisi. Tasarruf finansmanı şirketi var, Katılımevim, Birevim ve İktisat Katılım'ın devri onaylandı.",
+              "refs": "[12] [13] [15]"
+            },
+            {
+              "name": "Halk Katılım",
+              "text": "Kuruluş izni var, henüz faal değil. Halkbank payları Türkiye Varlık Fonu'na devretti.",
+              "refs": "[46] [67] [9]",
+              "setup": true
+            }
+          ],
+          "reading": "Kamu artık katılım bankacılığında hem en büyük şube ağına hem de en geniş konut ve tasarruf finansmanı köprülerinden birine sahip. Asıl soru ölçeğin nasıl kullanılacağı: birleşik yapı tek bir güçlü marka mı olacak, yoksa entegrasyon yıllarında hız mı kaybedecek?"
+        },
+        {
+          "key": "group",
+          "label": "Arkasında grup olanlar",
+          "definition": "Bir sanayi ya da perakende grubunun zaten sahip olduğu değer zincirini bankaya taşıyanlar.",
+          "banks": [
+            {
+              "name": "Dünya Katılım",
+              "text": "Ahlatcı Grubu'nun bankası. Grup Anadolu'nun tek altın rafinerisini işletiyor ve yurt içi bilezik pazarının yaklaşık yarısını kontrol ettiğini açıklıyor. Altın hesabı, hurda altını hesaba çeviren ATOM sistemi, kapıya fiziki altın teslimatı. 15 şehirde 28 şube. İlk notunda Fitch'ten pozitif görünüm.",
+              "refs": "[36] [39] [40] [38] [41]"
+            },
+            {
+              "name": "TOM Katılım",
+              "text": "A101'in de sahibi Aydın Holding'in bankası. Ana kanal HADİ uygulaması. A101 kasalarında ücretsiz para çekme ve yatırma, mağazalarda iki aya kadar \"veresiye\". A101'in 13.500'ün üzerinde mağazası var.",
+              "refs": "[30] [31] [32] [33]"
+            },
+            {
+              "name": "Dost Katılım",
+              "text": "BİM'in ortak olduğu banka. 10 milyar TL sermaye, TOM'un kuruluş sermayesinin yaklaşık 7 katı. BİM'in 2025 sonunda Türkiye'de 12.751 mağazası vardı. İş modeli henüz açıklanmadı.",
+              "refs": "[34] [33] [30]",
+              "setup": true,
+              "calc": true
+            },
+            {
+              "name": "Fuzul Katılım",
+              "text": "Fuzul Holding, Fuzul Yapı ve Akbal ailesinin bankası. Son dönemde kuruluş izni alan bankalar arasında en yüksek sermaye: 13,2 milyar TL. Açıklanan model şubeli ve dijital, gayrimenkul, sigorta ve ödeme sistemleriyle iç içe. Grubun tasarruf finansmanı şirketinin Temmuz 2026'da 256 şubesi vardı, 2024'te pazar payı yüzde 30'u aşmıştı.",
+              "refs": "[26] [27] [28] [29]",
+              "setup": true
+            }
+          ],
+          "reading": "Dünya Katılım bir ürün kopyalamadı, grubun zaten sahip olduğu zinciri bankaya taşıdı: rafineri, kuyumcu ağı, fiziki altın lojistiği. Rakiplerin kopyalayamayacağı şey uygulama değil, arkadaki varlık. Market bankaları ise bankacılığı kasaya indirdi. Kasadan geçen müşteri bankada parasını bırakır mı, bırakmaz mı? TOM'un zararı ve müşteri sayısına göre düşük kalan fonu bu soruyu açık tutuyor. Dost'un ise bireysel müşteriden çok, BİM'in geniş tedarikçi ağı üzerinden ticari müşterilere yönelmesi şaşırtıcı olmaz."
+        },
+        {
+          "key": "app",
+          "label": "Sadece uygulama",
+          "definition": "Şubesiz kurulan, müşteriyi ekrandan kazanan bankalar.",
+          "banks": [
+            {
+              "name": "Hayat Finans",
+              "text": "Hayat Holding'in bankası, Mart 2023'te ilk şubesiz dijital katılım bankası olarak açıldı. İlk dokuz ayda 10,75 milyar TL sukuk ihraç etti. Eylül'de aylık TL kâr payında listenin üst sıralarındaydı.",
+              "refs": "[42] [66] [47]"
+            },
+            {
+              "name": "Adil Katılım",
+              "text": "Beş bireysel kurucu, 3 milyar TL sermaye. Tam dijital ve API üzerinden bankacılık hizmeti sunan bir altyapı olarak konumlanıyor. Uzun vadede Avrupa'daki Türk diasporasını da hedefliyor.",
+              "refs": "[44] [45]"
+            }
+          ],
+          "reading": "Şubesiz bankalar müşteriyi büyük ölçüde fiyatla kazanıyor. Ucuz fonu olmayan yeni banka mevduatı pahalıya topluyor. Bu kalıcı bir ayrışma değil, marj baskısı. Fiyatla gelen müşteri fiyatla gider."
+        }
+      ]
+    },
+    "build": {
+      "head": {
+        "index": "05",
+        "label": "Bankanı kur",
+        "title": "Uygulamayı herkes yapar. Arkasına ne koyacaksın?",
+        "lede": "Bir katılım bankası kurduğunuzu düşünün. Arkasına tek bir güç koyabilirsiniz. Birini seçin."
+      },
+      "bars": [
+        "Hazır müşteri",
+        "Temas noktası",
+        "Büyük bilet ilişkisi",
+        "Ucuz fon"
+      ],
+      "barsNote": "Çubuklar fspark9 değerlendirmesidir.",
+      "exampleLabel": "Gerçek örnek",
+      "stuckLabel": "Nerede sıkışırsın",
+      "empty": "Bir güç seçin.",
+      "options": [
+        {
+          "title": "Market rafı",
+          "bars": [
+            4,
+            4,
+            1,
+            1
+          ],
+          "example": "TOM, Dost",
+          "stuck": "Fiyatla ve kampanyayla gelen müşteri, düşük bakiye, yüksek edinme maliyeti.",
+          "question": "Kasadan geçen müşteri parasını bankada bırakır mı?"
+        },
+        {
+          "title": "Altın zinciri",
+          "bars": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "example": "Dünya Katılım",
+          "stuck": "Altın dışındaki ürünlerde sıradan bir bankaya dönüşme riski.",
+          "question": "Altın müşterisine altından sonra ne satacaksın?"
+        },
+        {
+          "title": "Ev ve tasarruf",
+          "bars": [
+            4,
+            3,
+            4,
+            2
+          ],
+          "example": "Emlak Katılım, Fuzul Katılım",
+          "stuck": "Taksit müşterisini hesap müşterisine çevirmek, ilişkili taraf limitleri, güven katmanı.",
+          "question": "Her ay taksit ödeyen müşteri, bankayı da evinin bankası olarak görür mü?"
+        },
+        {
+          "title": "Devlet ağı",
+          "bars": [
+            4,
+            4,
+            3,
+            3
+          ],
+          "example": "Kamu birleşik yapı",
+          "stuck": "Birleşme yıllarında iç odak, yavaş karar, marka dağınıklığı.",
+          "question": "Entegrasyon sürerken müşteri seni bekler mi?"
+        },
+        {
+          "title": "Yılların güveni",
+          "bars": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "example": "Kuveyt Türk",
+          "stuck": "Yeni kuşağa aynı güveni taşımak, büyüdükçe gider yükü.",
+          "question": "Güven bir sonraki kuşağa nasıl devredilir?"
+        },
+        {
+          "title": "Sadece uygulama",
+          "bars": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "example": "Hayat Finans, Adil Katılım",
+          "stuck": "Pahalı mevduat, marj baskısı, kâra geçişin uzaması.",
+          "question": "Fiyatla gelen müşteri fiyatla gitmez mi?"
+        }
+      ],
+      "always": "Hiçbir seçimde dört çubuk birden dolmuyor. Her banka bir şeyden vazgeçerek kuruluyor.",
+      "sameTitle": "Raf nerede aynılaştı",
+      "same": [
+        {
+          "area": "Ürün rafı",
+          "state": "Katılma hesabı, altın hesabı, konut ve taşıt finansmanı, KOBİ finansmanı, kira sertifikası herkeste var.",
+          "why": "Faizsizlik kategorinin şartı, ayrıştırıcı değil.",
+          "refs": ""
+        },
+        {
+          "area": "Mobil uygulama",
+          "state": "İşlemlerin yüzde 95'i dijital.",
+          "why": "Akışlar birbirine benziyor, müşteri farkı hissetmiyor.",
+          "refs": "[2]"
+        },
+        {
+          "area": "Uzaktan müşteri edinimi",
+          "state": "2025'te 1,3 milyonun üzerinde.",
+          "why": "Artık standart.",
+          "refs": "[2]"
+        },
+        {
+          "area": "Kâr payı",
+          "state": "12 Eylül 2026'da aylık TL oranları yüzde 27,90 ile 37,74 arasında.",
+          "why": "Fiyatla gelen müşteri fiyatla gider.",
+          "refs": "[47]"
+        },
+        {
+          "area": "Şube",
+          "state": "2025 sonunda 1.506 şube.",
+          "why": "Şube sayısından çok şubenin ne işe yaradığı önemli.",
+          "refs": "[2]"
+        }
+      ],
+      "hardTitle": "Rekabet nerede zorlaşıyor",
+      "hard": [
+        {
+          "text": "**Fon maliyeti.** Köklü bankaların güvene dayalı cari hesap tabanı var, yenilerin yok. Yeniler yüksek kâr payıyla fon topluyor.",
+          "refs": "[18] [47]"
+        },
+        {
+          "text": "**Gider enflasyonu.** Albaraka'da personel gideri yüzde 48,7 arttı. Şube ağırlıklı model pahalı.",
+          "refs": "[20]"
+        },
+        {
+          "text": "**Ölçek baskısı.** Kamu birleşmesiyle tek bir yapı segmentin üçte birinden fazlasını tutacak.",
+          "refs": "[10]"
+        },
+        {
+          "text": "**Kitlesel bireyselde market devleri.** A101 ve BİM'in toplam 26 bini aşan noktası var.",
+          "refs": "[33]"
+        },
+        {
+          "text": "**Kâra geçiş süresi.** Yeni dijital bankalarda ilk yıllar zarar ya da çok düşük kâr.",
+          "refs": "[1] [66]"
+        },
+        {
+          "text": "**Topladığını kullandıramamak.** Fon payı yüzde 11, kullandırma payı yüzde 9.",
+          "refs": "[3]"
+        }
+      ],
+      "reading": "Uygulamalar birbirine benziyor diye dijitalin önemi azalmıyor. Tam tersine, işlemlerin yüzde 95'i dijitalde olduğu için dijital kanalların ve kimlik doğrulama ortaklarının en baştan ölçeğe uygun kurulması gerekiyor. Burada yapılan bir hata, sonradan en pahalı düzeltilen hata oluyor. Fark ekranda değil, o ekranın hangi müşteri ve hangi iş için tasarlandığında."
+    },
+    "home": {
+      "head": {
+        "index": "06",
+        "label": "Ev: en büyük boşluk",
+        "title": "Her on evden sekizi bankasız el değiştiriyor.",
+        "lede": "Türkiye'de konut alımlarının büyük kısmı nakit, birikim, aile desteği ve tasarruf finansmanıyla dönüyor. Bankaların en az dokunduğu büyük karar burası."
+      },
+      "figures": [
+        {
+          "value": "%14",
+          "to": 14,
+          "decimals": 0,
+          "template": "%{n}",
+          "label": "2025'te satılan 1.688.910 konutun ipotekli satılan payı. 2024'te yüzde 10,8'di. [48]"
+        },
+        {
+          "value": "%19",
+          "to": 19,
+          "decimals": 0,
+          "template": "%{n}",
+          "calc": true,
+          "label": "2026'nın ilk on ayında satılan 1.223.991 konutun 235.496'sı ipotekli. [49]"
+        },
+        {
+          "value": "1,549 milyon",
+          "to": 1.549,
+          "decimals": 3,
+          "template": "{n} milyon",
+          "label": "Haziran 2026'da tasarruf finansmanı müşterisi. 2020 sonunda aktif müşteri 140 bindi. [50] [29]"
+        }
+      ],
+      "savings": {
+        "title": "Bankaların göremediği pazar",
+        "rows": [
+          {
+            "label": "Aktif",
+            "value": "501 milyar TL, yıllık yüzde 188 artış"
+          },
+          {
+            "label": "Alacak",
+            "value": "257 milyar TL"
+          },
+          {
+            "label": "Şube",
+            "value": "891"
+          },
+          {
+            "label": "Çalışan",
+            "value": "12.801"
+          },
+          {
+            "label": "İlk yarı işlem hacmi",
+            "value": "832 milyar TL, yıllık yüzde 107 artış"
+          }
+        ],
+        "foot": "Haziran 2026. [50]",
+        "text": "BDDK'nın Ağustos 2026 düzenlemesiyle 1 Ekim 2026'dan itibaren konut sözleşme sınırı 6,27 milyon TL'den 12,5 milyon TL'ye çıktı. Biriken fonlar katılım bankası hesaplarında, Hazine kira sertifikalarında veya belirli fonlarda değerlendiriliyor. Yani tasarruf finansmanında biriken para doğal olarak katılım bankalarına akıyor. [51]"
+      },
+      "bridge": {
+        "title": "Köprü hangi yöne kuruluyor",
+        "bank": "Banka",
+        "saving": "Birikim ürünü",
+        "countries": [
+          {
+            "key": "de",
+            "name": "Almanya",
+            "reverse": false,
+            "product": "Bausparkasse",
+            "line": "Volksbank ve Raiffeisenbank şubeleri birikim ürününü satıyor. Pazar lideri Schwäbisch Hall'un yaklaşık 6 milyon müşterisi var, 1948'den bu yana yaklaşık 9 milyon konut alımına ve yenilemeye finansman ortağı oldu.",
+            "refs": "[53]"
+          },
+          {
+            "key": "br",
+            "name": "Brezilya",
+            "reverse": false,
+            "product": "Consórcio",
+            "line": "Caixa, Itaú, Banco do Brasil, Bradesco ve Santander consórcio'yu kendi bünyesinde yürütüyor. 2025'te 12 milyonun üzerinde aktif katılımcı. 2025'in ilk on bir ayında konut finansmanının yüzde 24'ü.",
+            "refs": "[56] [54] [55]"
+          },
+          {
+            "key": "tr",
+            "name": "Türkiye",
+            "reverse": true,
+            "product": "Tasarruf finansmanı",
+            "line": "Türkiye'de köprü ters yönde kuruluyor: tasarruf finansmanı ağları bankaya müşteri getiriyor. Emlak Katılım iki büyük tasarruf finansmanı şirketini devralma onaylarını aldı, Fuzul Katılım ise Türkiye'nin en büyük tasarruf finansmanı ağlarından birinin üzerine kuruluyor.",
+            "refs": "[15] [26] [28]"
+          }
+        ],
+        "link": {
+          "label": "Almanya ile Türkiye'yi yan yana koyduğumuz raporu okuyun: İki ülke, tek havuz.",
+          "formatSlug": "sektor-raporlari",
+          "episodeSlug": "bauspar"
+        }
+      },
+      "race": [
+        {
+          "text": "**Kamu tarafı.** Emlak Katılım banka, kendi tasarruf finansmanı şirketi ve devraldığı Katılımevim ile Birevim'le en geniş konut ve birikim köprülerinden birini kurdu.",
+          "refs": "[13] [15]"
+        },
+        {
+          "text": "**Özel taraf.** Fuzul Katılım, grubun tasarruf finansmanı ağı ve gayrimenkul kimliğiyle bu köprüyü özel sermayeyle kurmaya hazırlanıyor.",
+          "refs": "[26] [27]"
+        },
+        {
+          "text": "**Diğer bankalar.** Kuveyt Türk, Vakıf Katılım, Türkiye Finans ve Albaraka'nın raflarında konut finansmanı var ama kimliklerinin merkezinde değil.",
+          "refs": ""
+        }
+      ],
+      "reading": "Boşluk hâlâ aynı yerde: ev sahibi olma yolculuğunun tamamını, yani birikimi, finansmanı, teslimatı, tapuyu, sigortayı, taşınmayı, yenilemeyi ve yatırımı tek bir çatı altında toplayan bir banka henüz yok. Bu yolculuğun en büyük düşmanı da güven kaybı. Son aylardaki el değiştirmeler, bu yarışta kazananın en hızlı büyüyen değil, müşteriye en çok güven veren olacağını hatırlatıyor."
+    },
+    "story": {
+      "head": {
+        "index": "07",
+        "label": "Kullanıcı hikayesi",
+        "title": "Elif ve Kerem'in dört yılı.",
+        "lede": "Kayseri'de kirada oturan, ev sahibi olmak isteyen bir çift. Katılım bankacılığını onların cüzdanından izliyoruz. Bir yıla dokunun."
+      },
+      "walletLabel": "Cüzdan",
+      "years": [
+        {
+          "year": "2023",
+          "title": "Kapı kapalı",
+          "text": "Kerem'in maaşı büyük bir bankaya yatıyor. Kira ödüyorlar ve ev istiyorlar ama faizli krediye girmek istemiyorlar. Bir tasarruf finansmanı şirketine imza atıp her ay taksit ödemeye başlıyorlar.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Maaş bankası",
+              "text": "Maaşınız hesabınıza yatırıldı."
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "Bugün imzaladık, hayırlı olsun bize"
+            },
+            {
+              "kind": "system",
+              "from": "Tasarruf şirketi",
+              "text": "Tasarruf sözleşmeniz onaylandı. İlk taksit 5'inde."
+            }
+          ],
+          "wallet": 2,
+          "question": "Her ay düzenli ödeme yapan bu çifti hangi banka tanıyor?"
+        },
+        {
+          "year": "2024",
+          "title": "Düğün altınları",
+          "text": "Düğünde takılan altınlar evde durmasın diye bir katılım bankasında altın hesabı açıyorlar. Uygulamayı Elif yönetiyor.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Altın hesabı",
+              "text": "Altın hesabınız açıldı."
+            },
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "Bilezikler ne oldu"
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "Hesapta, merak etme"
+            },
+            {
+              "kind": "system",
+              "from": "Altın hesabı",
+              "text": "Hesabınıza 42,5 gram altın eklendi."
+            }
+          ],
+          "wallet": 3,
+          "question": "Altın ile ev birikimi aynı hedefe hizmet ediyor. Bunu bilen bir kurum var mı?"
+        },
+        {
+          "year": "2025",
+          "title": "Kasada bir hesap",
+          "text": "Market kasasında hesap açıyorlar, küçük alışverişlerde sonra öde seçeneğini kullanıyorlar. Kirayı hâlâ ev sahibine ayrı ödüyorlar. Üç yıllık düzenli kira geçmişleri hiçbir yerde kayıtlı değil.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Market bankası",
+              "text": "Hoş geldiniz, hesabınız hazır."
+            },
+            {
+              "kind": "system",
+              "from": "Market bankası",
+              "text": "Sonra öde: 1.240 TL, 60 gün."
+            },
+            {
+              "kind": "them",
+              "from": "Ev sahibi",
+              "text": "Kira yattı mı"
+            },
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "Yattı abi"
+            }
+          ],
+          "wallet": 4,
+          "question": "Üç yıl kirasını aksatmadan ödeyen bir ailenin bu geçmişi neden hiçbir finansman kararında yok?"
+        },
+        {
+          "year": "2026",
+          "title": "Haberler",
+          "text": "Eylül'de sektörde iki büyük tasarruf finansmanı şirketinin el değiştireceği haberini okuyorlar. Kendi şirketleri değil, ama Elif o akşam sözleşmesini açıp tek tek okuyor. Sıraları yaklaşıyor. Tapu, sigorta, taşınma, beyaz eşya: her biri ayrı bir yerden gelecek.",
+          "messages": [
+            {
+              "kind": "them",
+              "from": "Kerem",
+              "text": "Haberi gördün mü"
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "Gördüm, bizim sözleşmeye bakıyorum"
+            },
+            {
+              "kind": "system",
+              "from": "Tasarruf şirketi",
+              "text": "Teslimat sıranız yaklaşıyor."
+            },
+            {
+              "kind": "me",
+              "from": "Elif",
+              "text": "Sigortayı kimden yaptıracağız"
+            }
+          ],
+          "wallet": 5,
+          "question": "Dört yıldır düzenli ödeme yapan bu aileyi bir bütün olarak gören bir banka var mı?",
+          "source": "Sektördeki el değiştirmeler gerçek. [15]"
+        }
+      ],
+      "walletItems": [
+        "Maaş bankası",
+        "Tasarruf şirketi",
+        "Altın hesabı",
+        "Market bankası",
+        "Sigorta"
+      ],
+      "fiction": "Elif ve Kerem kurgu. Ama dağınık cüzdanları, bugün ev sahibi olmaya çalışan pek çok ailenin cüzdanı."
+    },
+    "open": {
+      "head": {
+        "index": "08",
+        "label": "Açık kalan alanlar",
+        "title": "Kimsenin tam doldurmadığı beş boşluk.",
+        "lede": "Taradığımız kaynaklarda hiçbir bankanın uçtan uca sahiplenmediği beş alan. Bir boşluğa dokunun."
+      },
+      "labels": {
+        "today": "Bugün",
+        "gap": "Boşluk",
+        "edge": "Avantajı kimin elinde"
+      },
+      "items": [
+        {
+          "title": "Kira geçmişi",
+          "today": "Bankalarda düzenli kira ödeme talimatı ve kiracıya ile ev sahibine ücret avantajı sağlayan paketler var.",
+          "refs": "[57] [58]",
+          "gap": "Taradığımız kaynaklarda kira ödeme geçmişini finansman değerlendirmesine bağlayan bir ürüne rastlamadık.",
+          "edge": "Ev ve tasarruf"
+        },
+        {
+          "title": "Bekleme süresi",
+          "today": "Tasarruf finansmanı müşterisi sırası gelene kadar yıllarca taksit ödüyor.",
+          "refs": "[50]",
+          "gap": "Bu bekleme süresi bir banka ilişkisine dönüşmüyor: hesap getirisi, kira desteği, küçük eşya finansmanı ayrı ayrı.",
+          "edge": "Ev ve tasarruf"
+        },
+        {
+          "title": "Teslimattan sonrası",
+          "today": "Konut finansmanı tapu gününde bitiyor.",
+          "refs": "",
+          "gap": "Tapu, deprem ve konut sigortası, taşınma, beyaz eşya, tadilat, güneş paneli tek bir akışta sunulmuyor.",
+          "edge": "Ev ve tasarruf"
+        },
+        {
+          "title": "Üretimi finanse etmek",
+          "today": "Katılım bankaları topladıkları kadar fon kullandıramıyor. Fon payı yüzde 11, kullandırma payı yüzde 9.",
+          "refs": "[3]",
+          "gap": "Özellikle Anadolu'daki orta ölçekli yapı ve üretim firmalarına uzmanlıkla finansman sunan, ilkeyle uyumlu bir model hâlâ dar.",
+          "edge": "Arkasında grup olanlar"
+        },
+        {
+          "title": "Şubenin işi",
+          "today": "1.506 şube var, bir kısmı kapanıyor, bir kısmı açılıyor.",
+          "refs": "[2] [21]",
+          "gap": "Şubeyi klasik banka maliyetiyle değil, satış ve danışmanlık noktası mantığıyla kuran bir model yaygın değil.",
+          "edge": "Güven ve ölçek"
+        }
+      ],
+      "reading": "Bu boşlukların hepsi aynı cümleye çıkıyor: müşteri evle ilgili kararlarını bölük pörçük veriyor, bankalar da onu bölük pörçük görüyor. Bu boşlukları kim doldurursa, ürünle değil ilişkiyle ayrışır."
+    },
+    "note": {
+      "head": {
+        "index": "09",
+        "label": "fspark9 notu",
+        "title": "Dışarıdan bakınca sorduğumuz dört soru.",
+        "lede": "Bu harita tamamen kamuya açık kaynaklarla, pazarı dışarıdan okuyan bir gözle hazırlandı. Bankaların kendi planlarını bilmiyoruz. O yüzden yargıdan çok soru bırakıyoruz."
+      },
+      "questions": [
+        "Kamu birleşik yapısı entegrasyon yıllarında müşteriyi elinde tutabilecek mi, yoksa özel bankalara bir pencere mi açacak?",
+        "Market bankaları kasadan geçen müşteriyi, parasını bırakan müşteriye çevirebilecek mi?",
+        "Tasarruf finansmanı ile banka arasındaki köprüyü özel sermayeyle ölçekli kuran ilk banka kim olacak?",
+        "Ürün rafı bu kadar aynılaşmışken, bir sonraki katılım bankası arkasına ne koyacak?"
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "close": {
+      "title": "Yeni bir banka mı kuruyorsunuz?",
+      "text": "Ürünü değil, arkasındaki gücü müşteriye bağlayan kanalları ve akışları birlikte kuralım. fspark9, Almanya, İngiltere ve Türkiye'de dijital bankacılık ve fintech alanında bağımsız danışmanlık yapıyor.",
+      "bookLabel": "Görüşme ayarla",
+      "serviceLabel": "Zero to Live hizmetine bakın",
+      "serviceSlug": "zero-to-live",
+      "storyLabel": "Elif ve Kerem'in hikayesine dönün"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Kaynaklar",
+        "title": "Kaynaklar"
+      },
+      "intro": "Bu rapor yalnızca kamuya açık kaynaklarla hazırlandı. \"Bizim hesabımız\" etiketli rakamlar kaynak verilerden türetildi. \"Bizim okumamız\" kutuları fspark9'a aittir.",
+      "sourceTemplate": "Kaynak {n}",
+      "items": [
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kar rakamlarının karşılaştırılması, 30 Haziran 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-aktif-buyukluk-ve-kar-rakamlarinin-karsilastirilmasi-30-haziran-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Borsa Gündem, TKBB: katılım bankalarının net dönem kârı 86 milyar TL.",
+              "href": "https://www.borsagundem.com.tr/tkbb-akben-katilim-bankalarinin-net-donem-kari-86-milyar-tl-oldu"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Rakamlarla katılım bankacılığı, Mayıs 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/rakamlarla-katilim-bankaciligi-sektor-buyumeye-devam-ediyor-1789197"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Ekonomisi, Katılım bankacılığı 2024'te rekor kırdı.",
+              "href": "https://www.katilimekonomisi.com/katilim-bankaciligi-2024te-rekor-kirdi-aktifler-26-trilyon-tlyi-asti/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomim, Katılım bankacılığı strateji belgesi güncellendi.",
+              "href": "https://www.ekonomim.com/finans/haberler/turkiye-katilim-bankaciligi-strateji-belgesi-guncellendi-haberi-615828"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Kamu katılım bankalarının birleştirilmesi: yeniden düşünmek.",
+              "href": "https://www.ekonomigazetesi.com/kose-yazisi/kamu-katilim-bankalarinin-birlestirilmesi-yeniden-dusunmek-84842"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Kamu katılım bankacılığında büyük birleşme.",
+              "href": "https://bankadunyasi.com/kamu-katilim-bankaciliginda-buyuk-birlesme-tarih-netlesti/"
+            },
+            {
+              "label": "TRT Haber",
+              "href": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-kamu-katilim-bankalari-birlesecek-947288.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Ziraat Katılım ve Halk Katılım TVF çatısı altında birleşiyor, 9 Ekim 2026.",
+              "href": "https://bloomberght.com/ziraat-katilim-ve-halk-katilim-tvf-catisi-altinda-birlesiyor-3791007"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Gazetesi, Ziraat Katılım ve Halk Katılım TVF çatısı altında birleşti, Kasım 2026.",
+              "href": "https://www.dunya.com/sirketler/ziraat-katilim-ve-halk-katilim-tvf-catisi-altinda-birlesti-haberi-847162"
+            },
+            {
+              "label": "Hisse.net, TVF'den resmi açıklama, 10 Kasım 2026.",
+              "href": "https://www.hisse.net/haber/3-kamu-bankasi-birlesiyor-tvf-den-resmi-aciklama-geldi-106555"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Timeturk, Katılım bankacılığında yeni dönem: birleşme ve halka arz (Fitch değerlendirmesi).",
+              "href": "https://www.timeturk.com/katilim-bankaciliginda-yeni-donem-birlesme-ve-halka-arz"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Emlak Katılım halka arz sürecini resmen başlattı, Nisan 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/sirket-haberleri/emlak-katilim-halka-arz-surecini-resmen-baslatti-1783084"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Emlak Katılım'dan ilk yarıda 8,9 milyar TL net kâr.",
+              "href": "https://www.bloomberght.com/emlak-katilimdan-yilin-ilk-yarisinda-8-9-milyar-tl-net-kr-3785098"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Emlak Katılım Tasarruf Finansman'a faaliyet izni.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/emlak-katilim-tasarruf-finansmana-faaliyet-izni-55341"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Forbes Türkiye, İktisat Katılım Bankası'na faaliyet izni verildi, 4 Mart 2026.",
+              "href": "https://www.forbes.com.tr/ekonomi/iktisat-katilim-bankasi-na-faaliyet-izni-verildi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Sabah, Emlak Katılım 3 şirket için izin ve onayı aldı.",
+              "href": "https://www.sabah.com.tr/ekonomi/emlak-katilim-3-sirket-icin-izin-ve-onayi-aldi-7699085"
+            },
+            {
+              "label": "Gazete Oksijen, Katılımevim ve Birevim devirleri onaylandı.",
+              "href": "https://gazeteoksijen.com/ekonomi/emlak-katilimdan-kap-duyurusu-katilimevim-ve-birevim-devirleri-onaylandi-295551"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ensonhaber, Emlak Katılım'dan KAP'a Katılımevim ve Birevim için resmi başvuru.",
+              "href": "https://www.ensonhaber.com/emlak-katilimdan-kapa-basvuru-aciklamasi-h1568419"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halk TV, Tera'dan açıklama: Pusula'da işlem tamamlanmamış, Eylül 2026.",
+              "href": "https://halktv.com.tr/ekonomi/son-dakika-teradan-sorumlu-degiliz-aciklamasi-katilimevim-de-bunyesinde-pusulada-islem-tamamlanmamis-1055219h"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Patron Rehberi, Kuveyt Türk katılım finansında liderliği pekiştirdi, Ağustos 2026.",
+              "href": "https://www.patronrehberi.com/finans/44451/kuveyt-turk-katilim-finansinda-liderligi-pekistirdi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Kuveyt Türk, 2025 Kurumsal Yönetim Derecelendirme Raporu.",
+              "href": "https://www.kuveytturk.com.tr/medium/2025-kurumsal-yonetim-derecelendirme-raporu-2857.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "TC Lira, Albaraka Türk'te verimlilik alarmı.",
+              "href": "https://tclira.com/albaraka-turkte-verimlilik-alarmi-karin-yuzde-20si-karsilik-iptalinden-geldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Çalışan ve şube sayısı karşılaştırması 2024/2025.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2024-31-aralik-2025-calisan-ve-sube-sayisi-karsilastirmasi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Çalışan ve şube sayısı 2025/Haziran 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2025-30-haziran-2026-calisan-ve-sube-sayisi-karsilastirmasi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Patron Rehberi, Türkiye Finans 2026 ilk yarı sonuçları.",
+              "href": "https://www.patronrehberi.com/finans/44577/uretim-icin-fon-kaynagi-muslugu-acildi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ziraat Katılım, 2025 II. Ara Dönem Faaliyet Raporu.",
+              "href": "https://www.ziraatkatilim.com.tr/sites/default/files/media-file/Ziraat%20Kat%C4%B1l%C4%B1m%20Bankas%C4%B1_2025_%20II.%20Ara%20D%C3%B6nem%20Konsolide%20Faaliyet%20Raporu.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Para Dergi, Vakıf Katılım ekonomiye 661,6 milyar TL destek sağladı.",
+              "href": "https://www.paradergi.com.tr/finans/2026/08/12/vakif-katilim-ekonomiye-6616-milyar-tl-destek-sagladi/amp"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Gazetesi, Fuzul Katılım Bankası'na kuruluş izni.",
+              "href": "https://www.dunya.com/dunya/bddkdan-fuzul-katilim-bankasi-asye-13-milyar-tl-sermayeyle-kurulus-izni-haberi-818643"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Investing.com, Fuzul Holding katılım bankacılığı sektörüne adım atıyor.",
+              "href": "https://tr.investing.com/news/stock-market-news/fuzul-holding-katlm-bankaclg-sektorune-adm-atyor-3815514"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FintekWins, Fuzul şube sayısını 256'ya çıkardı, Temmuz 2026.",
+              "href": "https://www.fintekwins.com/fuzul-sube-sayisini-256ya-cikardi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AA, Tasarruf finansman sektöründe aktif katılımcı sayısı 500 bine yaklaştı.",
+              "href": "https://www.aa.com.tr/tr/ekonomi/tasarruf-finansman-sektorundeki-aktif-katilimci-sayisi-500-bine-yaklasti/3446509"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bilişim Profesyonelleri, TOM faaliyet izni aldı.",
+              "href": "https://bilisimprofesyonelleri.com/a101in-dijital-perakende-bankasi-tom-faaliyet-izni-aldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BankaVitrini, TOM Bank HADİ veresiye kampanyası.",
+              "href": "https://bankavitrini.com/tom-bank-hadi-uygulamasiyla-veresiye-kampanyasi-baslatti/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "TOM Bank web sitesi.",
+              "href": "https://tombank.com.tr/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomim, En fazla mağazası olan marketler, Eylül 2026.",
+              "href": "https://www.ekonomim.com/foto-galeri/aktuel/ve-bim-buyuk-atak-yapti-sube-sayisinda-a101e-yaklasti-iste-en-fazla-magazasi-bulunan-marketler-galeri-917564"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Bloomberg HT, Dost Katılım Bankası'na kuruluş izni.",
+              "href": "https://www.bloomberght.com/bddk-dan-dost-katilim-bankasi-nin-kurulmasina-izin-3780238"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halk TV, Dost Katılım Bankası'nın kuruluşu tescil edildi, Eylül 2026.",
+              "href": "https://halktv.com.tr/ekonomi/bim-resmen-kurdu-turkiyenin-yeni-bankasi-oldu-1055550h"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Ekonomisi, Dünya Katılım Bankası kimin.",
+              "href": "https://www.katilimekonomisi.com/dunya-katilim-bankasi-kimin-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Katılım, Sermaye artırımı duyurusu.",
+              "href": "https://dunyakatilim.com.tr/haberler/dunya-katilim-bankasi-sermayesini-artirmaya-devam-ediyor"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Yayla Haber, Dünya Katılım 15 şehirde 28 şubeye ulaştı, Ağustos 2026.",
+              "href": "https://www.yaylahaber.com.tr/ahlatci-holding-bunyesindeki-dunya-katilim-sube-agini-buyutuyor-15-sehirde-28-subeye-ulasti"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ahlatcı Holding, altın sektörü.",
+              "href": "https://www.ahlatci.com.tr/SektorAltin.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dünya Katılım, altın bankacılığı.",
+              "href": "https://dunyakatilim.com.tr/kendim-icin/altin-bankaciligi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Dünya Katılım'a Fitch'ten ilk not.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/2-yillik-bankaya-uluslararasi-guven-dunya-katilima-fitchten-ilk-not-1798840"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FinTech İstanbul, Hayat Katılım kuruluş iznini aldı, Nisan 2022.",
+              "href": "https://fintechistanbul.org/2022/04/22/turkiyenin-ilk-subesiz-dijital-bankasi-hayat-katilim-kurulus-iznini-aldi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Fintechtime, Hayat Finans'ın aktifleri ilk yarıyılda %58 büyüdü.",
+              "href": "https://fintechtime.com/2026/08/hayat-finansin-aktifleri-ilk-yariyilda-x-buyudu/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkinform, Adil Katılım Bankası kimin.",
+              "href": "https://turkinform.com.tr/adil-katilim-bankasi-kimin-sahibi-kim-ortaklik-yapisi-nasil-kuruculari-kim-ne-zaman-kuruldu-dijital-banka-mi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FinTech İstanbul, Adil Katılım'a faaliyet izni.",
+              "href": "https://fintechistanbul.org/2025/09/21/bddkdan-adil-katilim-bankasina-faaliyet-izni/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Halk Katılım kuruluş izni.",
+              "href": "https://bankadunyasi.com/bddkdan-bir-bankaya-faaliyet-izni-bir-bankaya-kurulus-izni/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Kâr payı oranlarında son durum, 12 Eylül 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/kar-payi-oranlarinda-son-durum-500-bin-tlnin-aylik-getirisi-kac-tl-1815463"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Şehir Medya, Konut piyasasında nakit dönemi (TÜİK verisi).",
+              "href": "https://www.sehirmedya.com/ozel-haber/konut-piyasasinda-nakit-donemi-546329"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Politikam, TÜİK Ekim 2026 konut satış istatistikleri.",
+              "href": "https://www.politikam.com/ev-alacaklarin-gundemindeki-konut-satis-rakamlari-aciklandi-ekim-ayinda-turkiye-genelinde-131-bin-72-konut-satildi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Türkiye Gazetesi, Tasarruf finansmanında müşteri sayısı 1,5 milyonu aştı, Ağustos 2026.",
+              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/tasarruf-finansmaninda-musteri-sayisi-15-milyonu-asti-aktif-buyukluk-501-milyar-liray-1811702"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AA, BDDK'den tasarruf finansman şirketlerine yeni düzenleme, Ağustos 2026.",
+              "href": "https://www.aa.com.tr/tr/ekonomi/bddkden-tasarruf-finansman-sirketlerine-yeni-duzenleme/4021250"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Katılım Uzmanı, BDDK lisanslı tasarruf finansman şirketleri 2026.",
+              "href": "https://katilimuzmani.com/blog/bddk-lisansli-tasarruf-finansman-sirketleri-2026-tam-liste-ve-rehber/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Genossenschaftliche FinanzGruppe, Bausparkasse Schwäbisch Hall.",
+              "href": "https://www.finanzgruppe.de/bausparkasse-schwaebisch-hall.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ABAC, Sistema de Consórcios em dezembro/2025.",
+              "href": "https://blog.abac.org.br/drops-de-mercado/sistema-de-consorcios-em-dezembro-2025-dados-economicos"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Registro de Imóveis do Brasil, Consórcio cresce 31,9% e bate recordes em 2025.",
+              "href": "https://www.registrodeimoveis.org.br/consorcio-cresce-31-9-e-bate-recordes-em-2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "AEM Corretora, Qual melhor banco para fazer consórcio.",
+              "href": "https://aemcorretoradeseguros.com.br/blog/qual-melhor-banco-para-fazer-consorcio/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ziraat Bankası, Ayrıcalıklı Kira Hizmet Paketi.",
+              "href": "https://www.ziraatbank.com.tr/tr/bireysel/hizmetler/ayricalikli-kira-hizmet-paketi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Halkbank, Düzenli Kira Ödeme Talimatı.",
+              "href": "https://www.halkbank.com.tr/tr/bireysel/odemeler/odemeler/duzenli-kira-odeme-talimati"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Katılım bankalarının 2025 yılı aktif, kâr, katılım fonu ve özkaynak analizi.",
+              "href": "https://bankadunyasi.com/katilim-bankalarinin-2025-yili-aktif-buyukluk-kar-katilim-fonu-ve-ozkaynaklar-analizi/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Kuveyt Türk'ün konsolide aktif büyüklüğü 2026'nın üçüncü çeyreğinde 1,76 trilyon TL'ye ulaştı.",
+              "href": "https://www.foreks.com/haber/detay/6afab9c94b18523914462f83/FRKS/tr/kuveyt-turk-un-konsolide-aktif-buyuklugu-2026-nin-ucuncu-ceyreginde-1-76-trilyon-tl-ye-ulasti-16-11-26/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Ekonomi Gazetesi, Vakıf Katılım'dan 9 ayda 7,4 milyar lira net kâr.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/vakif-katilimdan-9-ayda-74-milyar-lira-net-kar-91944"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "YatırımX, Albaraka Türk 9 aylık bilançosunu açıkladı: aktif büyüklük 589 milyar TL.",
+              "href": "https://www.yatirimx.com.tr/sirket-haberleri/albaraka-turk-9-aylik-bilancosunu-acikladi-aktif-buyukluk-589-milyar-tl/27952"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capital, Albaraka Türk'ten bilanço değerlendirmesi, Kasım 2025.",
+              "href": "https://www.capital.com.tr/haberler/tum-haberler/albaraka-turkten-bilanco-degerlendirmesi"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Politikam, Emlak Katılım 2026 9 aylık net kâr.",
+              "href": "https://www.politikam.com/emlak-katilim-2026-9-aylik-net-kar-finansal-sonuclar"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Türkiye Finans Katılım Bankası ilk dokuz ayda 336 milyar TL finansman desteği sağladı.",
+              "href": "https://www.foreks.com/haber/detay/6af5ca9a4b18523914461760/FRKS/tr/turkiye-finans-katilim-bankasi-ilk-dokuz-ayda-336-milyar-tl-finansman-destegi-sagladi-12-11-26/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Foreks, Hayat Finans Katılım Bankası'nın toplam aktifleri yılın ilk 9 ayında %58 büyüdü, 13 Kasım 2026.",
+              "href": "https://www.foreks.com/haber/detay/6af6b8b34b18523914461fab/FRKS/tr/hayat-finans-katilim-bankasi-nin-toplam-aktifleri-yilin-ilk-9-ayinda-58-buyudu-13-11-26/"
+            },
+            {
+              "label": "YatırımX, Hayat Finans'ın aktif büyüklüğü 40 milyar liraya ulaştı.",
+              "href": "https://www.yatirimx.com.tr/sirket-haberleri/hayat-finansin-aktif-buyuklugu-40-milyar-liraya-ulasti/28141"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "KAP / Ekonomist, Halkbank: Halk Katılım Bankası'ndaki payların TVF'ye devri, 9 Ekim 2026.",
+              "href": "https://www.ekonomist.com.tr/kap-haberleri/ozel-durum-aciklamasi-genel/287113"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

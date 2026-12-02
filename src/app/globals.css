@@ -1095,3 +1095,63 @@ html:not(.js) .video-only { display: none; }
   .js .sme-tokens[data-wait] .sme-token,
   .js .sme-bar[data-wait] { transform: none; }
 }
+
+/* Türkiye katılım haritası (Nº 07). Hepsi bir kez oynar, tek easing.
+   kat-grow: haritadaki daireler ilk görünüşte küçükten büyüğe bir kez büyür
+   (sıra --i). kat-draw: büyüme grafiğinin çizgileri soldan sağa bir kez
+   çizilir (pathLength 1). kat-fill: "Bankanı kur" kareleri seçimde soldan
+   sağa bir kez dolar. kat-arrow: köprü oku ülke seçilince bir kez çizilir.
+   kat-in: cüzdana eklenen kare bir kez kayarak gelir. Görünene kadar
+   bekleyenler sadece JS açıkken gizli ([data-wait]). */
+@keyframes kat-grow {
+  from { transform: scale(0); }
+  to { transform: none; }
+}
+.kat-grow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kat-grow 640ms var(--ease-brand) both;
+  animation-delay: calc(var(--i) * 90ms);
+}
+.js [data-wait] .kat-grow { animation: none; transform: scale(0); }
+@keyframes kat-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+.kat-draw { stroke-dasharray: 1; animation: kat-draw 1200ms var(--ease-brand) both; }
+.js [data-wait] .kat-draw { animation: none; stroke-dashoffset: 1; }
+@keyframes kat-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.kat-dot { animation: kat-fade 300ms var(--ease-brand) both; animation-delay: calc(300ms + var(--i) * 280ms); }
+.js [data-wait] .kat-dot { animation: none; opacity: 0; }
+@keyframes kat-fill {
+  from { background-color: transparent; }
+}
+.kat-fill { animation: kat-fill 260ms var(--ease-brand) both; animation-delay: calc(var(--i) * 70ms); }
+@keyframes kat-arrow {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+.kat-arrow { stroke-dasharray: 1; animation: kat-arrow 700ms var(--ease-brand) both; }
+.kat-arrow-head { animation: kat-fade 200ms var(--ease-brand) 600ms both; }
+@keyframes kat-in {
+  from { opacity: 0; transform: translateX(-16px); }
+  to { opacity: 1; transform: none; }
+}
+.kat-in { animation: kat-in 420ms var(--ease-brand) both; }
+.kat-merge-line { animation: kat-fade 400ms var(--ease-brand) 640ms both; }
+@media (prefers-reduced-motion: reduce) {
+  .kat-grow,
+  .kat-draw,
+  .kat-dot,
+  .kat-fill,
+  .kat-arrow,
+  .kat-arrow-head,
+  .kat-in,
+  .kat-merge-line { animation: none; }
+  .js [data-wait] .kat-grow { transform: none; }
+  .js [data-wait] .kat-draw { stroke-dashoffset: 0; }
+  .js [data-wait] .kat-dot { opacity: 1; }
+}

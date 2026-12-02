@@ -135,6 +135,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sector report",
+          number: "Nº 07",
+          title: "Same shelf, different backbone",
+          line: "14 licences, nearly the same shelf. A map of Türkiye's participation banks, read by what stands behind them rather than what they sell.",
+          date: "2 Dec 2026",
+          linkLabel: "Read the report",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sector-reports", episodeSlug: "katilim-haritasi" },
+          },
+        },
+        {
+          format: "Sector report",
           number: "Nº 05",
           title: "Germany SME banking",
           line: "Germany has 3.87 million SMEs. Apps run their daily money, Sparkassen still hold their loans. Nobody stands in between.",
@@ -155,18 +167,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sector-reports", episodeSlug: "kyc-kyb" },
-          },
-        },
-        {
-          format: "Sector report",
-          number: "Nº 03",
-          title: "PSD3 and FiDA: Who Pays for Fraud",
-          line: "PSD3, PSR and FiDA change who pays for fraud and what customer data is worth.",
-          date: "27 Oct 2026",
-          linkLabel: "Read the report",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sector-reports", episodeSlug: "psd3-fida" },
           },
         },
       ],
@@ -301,6 +301,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sektör raporu",
+          number: "Nº 07",
+          title: "Raf aynı, arkası farklı",
+          line: "14 lisans, neredeyse aynı raf. Türkiye'de katılım bankalarını ürünle değil, arkalarındaki güçle okuyan bir harita.",
+          date: "2 Ara 2026",
+          linkLabel: "Raporu okuyun",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sektor-raporlari", episodeSlug: "katilim-haritasi" },
+          },
+        },
+        {
+          format: "Sektör raporu",
           number: "Nº 05",
           title: "Almanya KOBİ bankacılığı",
           line: "Almanya'da 3,87 milyon KOBİ var. Günlük parasını uygulamalar yönetiyor, kredisini hâlâ Sparkasse veriyor. Arada kimse yok.",
@@ -321,18 +333,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sektor-raporlari", episodeSlug: "kyc-kyb" },
-          },
-        },
-        {
-          format: "Sektör raporu",
-          number: "Nº 03",
-          title: "PSD3 ve FiDA: Dolandırıcılığı Kim Öder",
-          line: "PSD3, PSR ve FiDA dolandırıcılığın faturasını kimin ödediğini ve müşteri verisinin değerini değiştiriyor.",
-          date: "27 Eki 2026",
-          linkLabel: "Raporu okuyun",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sektor-raporlari", episodeSlug: "psd3-fida" },
           },
         },
       ],
