@@ -136,7 +136,7 @@ export const home: Record<Locale, HomeContent> = {
         {
           format: "Sector report",
           number: "Nº 07",
-          title: "Same shelf, different backbone",
+          title: "Türkiye participation banking",
           line: "14 licences, nearly the same shelf. A map of Türkiye's participation banks, read by what stands behind them rather than what they sell.",
           date: "2 Dec 2026",
           linkLabel: "Read the report",
@@ -302,7 +302,7 @@ export const home: Record<Locale, HomeContent> = {
         {
           format: "Sektör raporu",
           number: "Nº 07",
-          title: "Raf aynı, arkası farklı",
+          title: "Türkiye katılım bankacılığı",
           line: "14 lisans, neredeyse aynı raf. Türkiye'de katılım bankalarını ürünle değil, arkalarındaki güçle okuyan bir harita.",
           date: "2 Ara 2026",
           linkLabel: "Raporu okuyun",

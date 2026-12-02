@@ -1,11 +1,11 @@
 {
   "en": {
     "number": 7,
-    "subject": "Same shelf, different backbone",
+    "subject": "Türkiye participation banking",
     "hook": "Türkiye has 14 participation banking licences and almost identical product shelves. This map sorts the banks by what stands behind them, not by what they sell.",
     "cardLinkLabel": "Read the report",
     "seo": {
-      "title": "Same shelf, different backbone",
+      "title": "Türkiye participation banking",
       "description": "Türkiye has 14 participation banking licences and almost identical product shelves. This map sorts the banks by what stands behind them, not by what they sell."
     },
     "readingLabel": "Our view",
@@ -19,9 +19,9 @@
       ],
       "bigNo": "02",
       "kicker": "Sector report · Türkiye's participation banking map",
-      "titleLead": "Same shelf, different",
-      "titleCut": "backbone.",
-      "sub": "Profit share accounts, gold accounts, home finance, a mobile app. Every bank has them. This map sorts the banks by what stands behind them, not by what they sell.",
+      "titleLead": "Türkiye participation",
+      "titleCut": "banking",
+      "sub": "Same shelf, different backbone. Profit share accounts, gold accounts, home finance, a mobile app. Every bank has them. This map sorts the banks by what stands behind them, not by what they sell.",
       "figures": [
         {
           "value": "TRY 4.92tn",
@@ -1636,11 +1636,11 @@
   },
   "tr": {
     "number": 7,
-    "subject": "Raf aynı, arkası farklı",
+    "subject": "Türkiye katılım bankacılığı",
     "hook": "Türkiye'de 14 katılım bankası lisansı var ve ürün rafları neredeyse aynı. Bu harita bankaları ürünle değil, arkalarındaki güçle ayırıyor.",
     "cardLinkLabel": "Raporu okuyun",
     "seo": {
-      "title": "Raf aynı, arkası farklı",
+      "title": "Türkiye katılım bankacılığı",
       "description": "Türkiye'de 14 katılım bankası lisansı var ve ürün rafları neredeyse aynı. Bu harita bankaları ürünle değil, arkalarındaki güçle ayırıyor."
     },
     "readingLabel": "Bizim okumamız",
@@ -1654,9 +1654,9 @@
       ],
       "bigNo": "02",
       "kicker": "Sektör raporu · Türkiye katılım bankacılığı haritası",
-      "titleLead": "Raf aynı, arkası",
-      "titleCut": "farklı.",
-      "sub": "Katılma hesabı, altın hesabı, konut finansmanı, mobil uygulama. Hepsinde var. Bu haritada bankaları ürünle değil, arkalarında duran güçle ayırıyoruz.",
+      "titleLead": "Türkiye katılım",
+      "titleCut": "bankacılığı",
+      "sub": "Raf aynı, arkası farklı. Katılma hesabı, altın hesabı, konut finansmanı, mobil uygulama. Hepsinde var. Bu haritada bankaları ürünle değil, arkalarında duran güçle ayırıyoruz.",
       "figures": [
         {
           "value": "4,92 trilyon TL",
