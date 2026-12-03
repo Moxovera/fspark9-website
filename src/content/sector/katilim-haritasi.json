@@ -67,7 +67,7 @@
           "text": "**The table is getting crowded.** There were 9 operating participation banks at the end of 2024. Today 11 are operating, and Fuzul, Dost and Halk Katılım are still being set up. [3] [4] [14]"
         },
         {
-          "text": "**The state is rebuilding the table.** Ziraat and Halk Katılım moved under the Türkiye Wealth Fund in November 2026, and Vakıf Katılım is part of the merger plan. Emlak Katılım got the approvals to take over Katılımevim, Birevim and İktisat Katılım. [8] [9] [15]"
+          "text": "**The state is rebuilding the table.** Ziraat and Halk Katılım moved under the Türkiye Wealth Fund in November 2026, and Vakıf Katılım is part of the merger plan. Emlak Katılım completed its takeover of Katılımevim, Birevim and İktisat Katılım on 27 November 2026. [8] [9] [15] [69]"
         },
         {
           "text": "**Everyone has the same shelf.** 95 percent of transactions already happen on digital channels. The app is no longer an edge, it is the entry ticket. [2]"
@@ -159,7 +159,7 @@
           "profitText": "8,900",
           "cluster": "state",
           "owner": "state",
-          "line": "The bank that stands out for its housing and real estate identity. It got the approvals to take over Katılımevim, Birevim and İktisat Katılım. [15]",
+          "line": "The bank that stands out for its housing and real estate identity. It completed its takeover of Katılımevim, Birevim and İktisat Katılım in November 2026. [15] [69]",
           "note": "Emlak Katılım's profit is from the bank's own release. The ratio uses the TRY 464 billion of assets the bank reported. [12]"
         },
         {
@@ -263,7 +263,7 @@
           "local": "Local group",
           "independent": "Independent founders"
         },
-        "note": "İktisat Katılım is in the state column because Emlak Katılım's takeover has been approved. [15]"
+        "note": "İktisat Katılım is in the state column because Emlak Katılım completed its takeover. Adil Katılım's management and shareholder rights, except dividends, have been with the deposit insurance fund TMSF since 17 November 2026. [15] [68] [69]"
       },
       "merge": {
         "button": "After the merger",
@@ -468,6 +468,18 @@
           "tag": "takeover",
           "text": "Emlak Katılım announced it had the approvals to take over Katılımevim, Birevim and İktisat Katılım.",
           "refs": "[15]"
+        },
+        {
+          "date": "17 November 2026",
+          "tag": "takeover",
+          "text": "The regulator moved Adil Katılım's shareholder rights, except dividends, and its management and oversight to the deposit insurance fund TMSF. The decision followed the Istanbul prosecutor's investigation into investment funds.",
+          "refs": "[68]"
+        },
+        {
+          "date": "27 November 2026",
+          "tag": "takeover",
+          "text": "Emlak Katılım completed the share transfers of Katılımevim, Birevim and İktisat Katılım. The price was not disclosed.",
+          "refs": "[69]"
         }
       ],
       "cards": [
@@ -538,8 +550,8 @@
             },
             {
               "name": "Emlak Katılım",
-              "text": "Housing and real estate identity. 48.7 percent return on equity in the first half. Owns a savings finance company, and its takeover of Katılımevim, Birevim and İktisat Katılım is approved.",
-              "refs": "[12] [13] [15]"
+              "text": "Housing and real estate identity. 48.7 percent return on equity in the first half. Owns a savings finance company, and completed its takeover of Katılımevim, Birevim and İktisat Katılım in November 2026.",
+              "refs": "[12] [13] [15] [69]"
             },
             {
               "name": "Halk Katılım",
@@ -593,8 +605,8 @@
             },
             {
               "name": "Adil Katılım",
-              "text": "Five individual founders, TRY 3 billion of capital. Fully digital, positioned as banking infrastructure delivered through APIs. Its long term targets include the Turkish diaspora in Europe.",
-              "refs": "[44] [45]"
+              "text": "Five individual founders, TRY 3 billion of capital. Fully digital, positioned as banking infrastructure delivered through APIs. Its long term targets include the Turkish diaspora in Europe. Since 17 November 2026 its management and shareholder rights, except dividends, have been with the deposit insurance fund TMSF.",
+              "refs": "[44] [45] [68]"
             }
           ],
           "reading": "Branchless banks mostly win customers on price. A new bank without cheap funding pays up for deposits. That is not a lasting edge, it is margin pressure. Customers who come for the rate leave for the rate."
@@ -839,8 +851,8 @@
             "name": "Türkiye",
             "reverse": true,
             "product": "Savings finance",
-            "line": "In Türkiye the bridge runs the other way: savings finance networks bring customers to the bank. Emlak Katılım has approval to take over two large savings finance companies, and Fuzul Katılım is being built on one of the country's largest savings finance networks.",
-            "refs": "[15] [26] [28]"
+            "line": "In Türkiye the bridge runs the other way: savings finance networks bring customers to the bank. Emlak Katılım took over two large savings finance companies in November 2026, and Fuzul Katılım is being built on one of the country's largest savings finance networks.",
+            "refs": "[15] [26] [28] [69]"
           }
         ],
         "link": {
@@ -1630,6 +1642,22 @@
               "href": "https://www.ekonomist.com.tr/kap-haberleri/ozel-durum-aciklamasi-genel/287113"
             }
           ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Hisse.net, Adil Katılım Bankası TMSF'ye devredildi: Resmi Gazete'de yayımlandı (BDDK kararı 11601), 18 Kasım 2026.",
+              "href": "https://www.hisse.net/haber/adil-katilim-bankasi-tmsf-ye-devredildi-resmi-gazete-de-yayimlandi-107596"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım'ın devrini tamamladı, 27 Kasım 2026.",
+              "href": "https://bankadunyasi.com/emlak-katilim-katilimevim-birevim-devir-tamamladi/"
+            }
+          ]
         }
       ]
     }
@@ -1702,7 +1730,7 @@
           "text": "**Masa kalabalıklaşıyor.** 2024 sonunda 9 faal katılım bankası vardı. Bugün 11 banka faal, Fuzul, Dost ve Halk Katılım kuruluş aşamasında. [3] [4] [14]"
         },
         {
-          "text": "**Kamu masayı yeniden kuruyor.** Ziraat ve Halk Katılım'ın payları Kasım 2026'da Türkiye Varlık Fonu'nun çatısına geçti, Vakıf Katılım da birleşme planında. Emlak Katılım ise Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izinleri aldı. [8] [9] [15]"
+          "text": "**Kamu masayı yeniden kuruyor.** Ziraat ve Halk Katılım'ın payları Kasım 2026'da Türkiye Varlık Fonu'nun çatısına geçti, Vakıf Katılım da birleşme planında. Emlak Katılım ise Katılımevim, Birevim ve İktisat Katılım'ın devrini 27 Kasım 2026'da tamamladı. [8] [9] [15] [69]"
         },
         {
           "text": "**Ürün rafı herkes için aynı.** İşlemlerin yüzde 95'i zaten dijitalde. Uygulama artık fark yaratmıyor, masaya oturmanın şartı. [2]"
@@ -1794,7 +1822,7 @@
           "profitText": "8.900",
           "cluster": "state",
           "owner": "state",
-          "line": "Konut ve gayrimenkul kimliğiyle öne çıkan banka. Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izinleri aldı. [15]",
+          "line": "Konut ve gayrimenkul kimliğiyle öne çıkan banka. Katılımevim, Birevim ve İktisat Katılım'ın devrini Kasım 2026'da tamamladı. [15] [69]",
           "note": "Emlak Katılım'ın kârı bankanın kendi açıklamasından. Oran, bankanın açıkladığı 464 milyar TL aktif üzerinden hesaplandı. [12]"
         },
         {
@@ -1898,7 +1926,7 @@
           "local": "Yerli grup",
           "independent": "Bağımsız kurucular"
         },
-        "note": "İktisat Katılım, Emlak Katılım'ın devri tamamlandığı için kamu sütununda. [15]"
+        "note": "İktisat Katılım, Emlak Katılım'ın devri tamamlandığı için kamu sütununda. Adil Katılım'ın yönetimi ve temettü dışındaki ortaklık hakları 17 Kasım 2026'dan beri TMSF'de. [15] [68] [69]"
       },
       "merge": {
         "button": "Birleşme sonrası",
@@ -2103,6 +2131,18 @@
           "tag": "takeover",
           "text": "Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım'ın devri için gereken izin ve onayları aldığını açıkladı.",
           "refs": "[15]"
+        },
+        {
+          "date": "17 Kasım 2026",
+          "tag": "takeover",
+          "text": "BDDK, Adil Katılım'ın temettü dışındaki ortaklık hakları ile yönetim ve denetimini TMSF'ye devretti. Karar, İstanbul Cumhuriyet Başsavcılığı'nın fon soruşturmasının ardından geldi.",
+          "refs": "[68]"
+        },
+        {
+          "date": "27 Kasım 2026",
+          "tag": "takeover",
+          "text": "Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım'ın pay devirlerini tamamladı. Devir bedeli açıklanmadı.",
+          "refs": "[69]"
         }
       ],
       "cards": [
@@ -2173,8 +2213,8 @@
             },
             {
               "name": "Emlak Katılım",
-              "text": "Konut ve gayrimenkul kimliği. İlk yarıda yüzde 48,7 özkaynak getirisi. Tasarruf finansmanı şirketi var, Katılımevim, Birevim ve İktisat Katılım'ın devri onaylandı.",
-              "refs": "[12] [13] [15]"
+              "text": "Konut ve gayrimenkul kimliği. İlk yarıda yüzde 48,7 özkaynak getirisi. Tasarruf finansmanı şirketi var, Katılımevim, Birevim ve İktisat Katılım'ın devrini Kasım 2026'da tamamladı.",
+              "refs": "[12] [13] [15] [69]"
             },
             {
               "name": "Halk Katılım",
@@ -2228,8 +2268,8 @@
             },
             {
               "name": "Adil Katılım",
-              "text": "Beş bireysel kurucu, 3 milyar TL sermaye. Tam dijital ve API üzerinden bankacılık hizmeti sunan bir altyapı olarak konumlanıyor. Uzun vadede Avrupa'daki Türk diasporasını da hedefliyor.",
-              "refs": "[44] [45]"
+              "text": "Beş bireysel kurucu, 3 milyar TL sermaye. Tam dijital ve API üzerinden bankacılık hizmeti sunan bir altyapı olarak konumlanıyor. Uzun vadede Avrupa'daki Türk diasporasını da hedefliyor. 17 Kasım 2026'dan beri yönetimi ve temettü dışındaki ortaklık hakları TMSF'de.",
+              "refs": "[44] [45] [68]"
             }
           ],
           "reading": "Şubesiz bankalar müşteriyi büyük ölçüde fiyatla kazanıyor. Ucuz fonu olmayan yeni banka mevduatı pahalıya topluyor. Bu kalıcı bir ayrışma değil, marj baskısı. Fiyatla gelen müşteri fiyatla gider."
@@ -2474,8 +2514,8 @@
             "name": "Türkiye",
             "reverse": true,
             "product": "Tasarruf finansmanı",
-            "line": "Türkiye'de köprü ters yönde kuruluyor: tasarruf finansmanı ağları bankaya müşteri getiriyor. Emlak Katılım iki büyük tasarruf finansmanı şirketini devralma onaylarını aldı, Fuzul Katılım ise Türkiye'nin en büyük tasarruf finansmanı ağlarından birinin üzerine kuruluyor.",
-            "refs": "[15] [26] [28]"
+            "line": "Türkiye'de köprü ters yönde kuruluyor: tasarruf finansmanı ağları bankaya müşteri getiriyor. Emlak Katılım iki büyük tasarruf finansmanı şirketini Kasım 2026'da devraldı, Fuzul Katılım ise Türkiye'nin en büyük tasarruf finansmanı ağlarından birinin üzerine kuruluyor.",
+            "refs": "[15] [26] [28] [69]"
           }
         ],
         "link": {
@@ -3263,6 +3303,22 @@
             {
               "label": "KAP / Ekonomist, Halkbank: Halk Katılım Bankası'ndaki payların TVF'ye devri, 9 Ekim 2026.",
               "href": "https://www.ekonomist.com.tr/kap-haberleri/ozel-durum-aciklamasi-genel/287113"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Hisse.net, Adil Katılım Bankası TMSF'ye devredildi: Resmi Gazete'de yayımlandı (BDDK kararı 11601), 18 Kasım 2026.",
+              "href": "https://www.hisse.net/haber/adil-katilim-bankasi-tmsf-ye-devredildi-resmi-gazete-de-yayimlandi-107596"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Banka Dünyası, Emlak Katılım, Katılımevim, Birevim ve İktisat Katılım'ın devrini tamamladı, 27 Kasım 2026.",
+              "href": "https://bankadunyasi.com/emlak-katilim-katilimevim-birevim-devir-tamamladi/"
             }
           ]
         }
