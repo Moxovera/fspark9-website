@@ -135,6 +135,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sector report",
+          number: "Nº 08",
+          title: "German retail banking",
+          line: "3.5 trillion euros in deposits, two rate hikes, four new foreign banks. A map of Germany's deposit war.",
+          date: "3 Dec 2026",
+          linkLabel: "Read the report",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sector-reports", episodeSlug: "almanya-bireysel-bankacilik" },
+          },
+        },
+        {
+          format: "Sector report",
           number: "Nº 07",
           title: "Türkiye participation banking",
           line: "14 licences, nearly the same shelf. A map of Türkiye's participation banks, read by what stands behind them rather than what they sell.",
@@ -155,18 +167,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sector-reports", episodeSlug: "de-sme" },
-          },
-        },
-        {
-          format: "Sector report",
-          number: "Nº 04",
-          title: "Europe's KYC rules are changing",
-          line: "Europe's new rules put eID first. What it means for KYC and KYB providers, banks and fintechs, with the UK side by side.",
-          date: "2 Nov 2026",
-          linkLabel: "Read the report",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sector-reports", episodeSlug: "kyc-kyb" },
           },
         },
       ],
@@ -301,6 +301,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sektör raporu",
+          number: "Nº 08",
+          title: "Almanya bireysel bankacılık",
+          line: "3,5 trilyon euro mevduat, iki faiz artışı, dört yeni yabancı banka. Almanya'da mevduat savaşının haritası.",
+          date: "3 Ara 2026",
+          linkLabel: "Raporu okuyun",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sektor-raporlari", episodeSlug: "almanya-bireysel-bankacilik" },
+          },
+        },
+        {
+          format: "Sektör raporu",
           number: "Nº 07",
           title: "Türkiye katılım bankacılığı",
           line: "14 lisans, neredeyse aynı raf. Türkiye'de katılım bankalarını ürünle değil, arkalarındaki güçle okuyan bir harita.",
@@ -321,18 +333,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sektor-raporlari", episodeSlug: "de-sme" },
-          },
-        },
-        {
-          format: "Sektör raporu",
-          number: "Nº 04",
-          title: "Avrupa'da KYC kuralları değişiyor",
-          line: "Avrupa'nın yeni kuralları eID'yi öne alıyor. KYC ve KYB sağlayıcıları, bankalar ve fintechler için ne değişiyor, İngiltere ile birlikte.",
-          date: "2 Kas 2026",
-          linkLabel: "Raporu okuyun",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sektor-raporlari", episodeSlug: "kyc-kyb" },
           },
         },
       ],

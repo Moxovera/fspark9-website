@@ -76,6 +76,13 @@
  *   --only=katilim-haritasi     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
  *   --publish-katilim-haritasi  status published, previewLive kalkar (--only=katilim-haritasi ile birlikte).
  *
+ * Sektör raporları Nº 08 (Almanya bireysel bankacılık, layout "retail")
+ * Katılım ile aynı. Gövde src/content/sector/almanya-bireysel-bankacilik.json.
+ * Belge ilk oluşturulurken `gated: true` (01 Tek ekranda harita'dan sonrası
+ * bülten kapısının arkasında).
+ *   --only=almanya-bireysel-bankacilik     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
+ *   --publish-almanya-bireysel-bankacilik  status published, previewLive kalkar (--only=almanya-bireysel-bankacilik ile birlikte).
+ *
  * Koruma: canlıda `published` olan bir bölümü geri çekecek (durumunu
  * değiştirecek, previewLive koyacak ya da createOrReplace ile ezecek) her
  * çalıştırma, hiçbir şey yazmadan hata verir. Bilerek geri çekmek için
@@ -97,6 +104,7 @@ import { psd3 } from "../content/spark-psd3";
 import { kyc } from "../content/spark-kyc";
 import { sme } from "../content/spark-sme";
 import { katilim } from "../content/spark-katilim";
+import { retail } from "../content/spark-retail";
 import { fidor } from "../content/spark-fidor";
 import { yolt } from "../content/spark-yolt";
 import { xinja } from "../content/spark-xinja";
@@ -117,6 +125,7 @@ import type {
   SparkKycReport,
   SparkSmeReport,
   SparkKatilimReport,
+  SparkRetailReport,
   SparkSourceLink,
   SparkStoryCard,
   SparkEpisodeStory,
@@ -153,6 +162,9 @@ if (publishSme && !onlySme) throw new Error("--publish-de-sme needs --only=de-sm
 const onlyKatilim = process.argv.includes("--only=katilim-haritasi");
 const publishKatilim = process.argv.includes("--publish-katilim-haritasi");
 if (publishKatilim && !onlyKatilim) throw new Error("--publish-katilim-haritasi needs --only=katilim-haritasi.");
+const onlyRetail = process.argv.includes("--only=almanya-bireysel-bankacilik");
+const publishRetail = process.argv.includes("--publish-almanya-bireysel-bankacilik");
+if (publishRetail && !onlyRetail) throw new Error("--publish-almanya-bireysel-bankacilik needs --only=almanya-bireysel-bankacilik.");
 /** Sadece ana sayfa açılışının video ve kanıt satırı alanları (YouTube kimliklerine dokunmaz). */
 const onlyHomeHero = process.argv.includes("--only=home-hero");
 /** Sadece ana sayfa Four services halkasındaki videonun metinleri (YouTube kimliklerine dokunmaz). */
@@ -208,6 +220,8 @@ const KYC_PUBLISHED = "2026-11-02";
 const SME_PUBLISHED = "2026-11-06";
 /** Türkiye katılım bankacılığı haritasının yayın tarihi (canlıya çıktığı gün; banka verisi 30 Haziran 2026). */
 const KATILIM_PUBLISHED = "2026-12-02";
+/** Almanya bireysel bankacılık raporunun yayın tarihi (canlıya çıktığı gün; faiz ilanları 2026 sonbaharı). */
+const RETAIL_PUBLISHED = "2026-12-03";
 
 // ─── Yardımcılar ──────────────────────────────────────────────────
 
@@ -1093,7 +1107,7 @@ const BAUSPAR_ID = "sparkEpisode-sector-reports-bauspar";
 const BAUSPAR_COMING_ID = "sparkEpisode-sector-reports-01";
 
 /** Raporun gövdesi: sayı, konu, kanca ve SEO belgenin kendi alanlarında, gerisi dil başına JSON. */
-function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport | SparkKatilimReport) {
+function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport | SparkKatilimReport | SparkRetailReport) {
   const own = ["number", "subject", "hook", "seo", "cardLinkLabel"];
   return JSON.stringify(Object.fromEntries(Object.entries(report).filter(([key]) => !own.includes(key))));
 }
@@ -1333,6 +1347,51 @@ function katilimPatch() {
   };
 }
 
+/**
+ * Sektör raporları Nº 08 Almanya bireysel bankacılık (layout "retail"):
+ * Katılım gibi ayrı belge, gövde reportBody'de dil başına JSON.
+ * Oluşturulurken draft + previewLive + gated; durum sadece
+ * --publish-almanya-bireysel-bankacilik ile yazılır.
+ */
+const RETAIL_ID = "sparkEpisode-sector-reports-almanya-bireysel-bankacilik";
+
+function retailStub(): SanityDocumentStub & { _id: string } {
+  return {
+    _id: RETAIL_ID,
+    _type: "sparkEpisode",
+    format: { _type: "reference", _ref: FORMAT_IDS[1] },
+    number: 8,
+    layout: "retail",
+    status: "draft",
+    previewLive: true,
+    gated: true,
+  };
+}
+
+function retailPatch() {
+  const e = retail.en;
+  const t = retail.tr;
+  return {
+    id: RETAIL_ID,
+    set: {
+      layout: "retail",
+      number: e.number,
+      subject: ls(e.subject, t.subject),
+      hook: lt(e.hook, t.hook),
+      seo: seo(e.seo, t.seo),
+      cardLinkLabel: ls(e.cardLinkLabel, t.cardLinkLabel),
+      reportBody: { en: reportBodyJson(e), tr: reportBodyJson(t) },
+      ...(publishRetail ? { status: "published" } : {}),
+      // Tek slug iki dilde (diğer raporlar gibi).
+      slug: { _type: "localeSlug", en: { _type: "slug", current: "almanya-bireysel-bankacilik" }, tr: { _type: "slug", current: "almanya-bireysel-bankacilik" } },
+      publishedAt: RETAIL_PUBLISHED,
+      lastCheckedAt: RETAIL_PUBLISHED,
+      ...cardLineSet("Nº 08", "Sector report", "Sektör raporu"),
+    },
+    unset: publishRetail ? ["previewLive"] : [],
+  };
+}
+
 // Sektör raporları formatı Bauspar ile canlı oluyor (preparing yerine live, açma linki); --only=bauspar bunu da yazar.
 
 // Legal: src/content/legal/*.ts → legalBlock* (yalnızca Privacy ve Cookies,
@@ -1445,8 +1504,8 @@ async function guardPublished(
 }
 
 async function main() {
-  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch()];
-  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
+  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), retailPatch()];
+  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
   const creates = only
     ? []
     : onlySpark
@@ -1468,6 +1527,7 @@ async function main() {
         ...(onlyKyc ? [kycPatch()] : []),
         ...(onlySme ? [smePatch()] : []),
         ...(onlyKatilim ? [katilimPatch()] : []),
+        ...(onlyRetail ? [retailPatch()] : []),
       ]
     : onlySpark
     ? sparkPatches
@@ -1480,7 +1540,7 @@ async function main() {
 
   // Formatlar yoksa önce boş olarak oluşturuluyor, sonra patch'le dolduruluyor.
   const existingFormats = await client.fetch<string[]>(`*[_type == "sparkFormat"]._id`);
-  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
+  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
 
   await guardPublished(creates, patches);
 
@@ -1519,6 +1579,8 @@ async function main() {
     tx.createIfNotExists(smeStub());
   } else if (onlyKatilim) {
     tx.createIfNotExists(katilimStub());
+  } else if (onlyRetail) {
+    tx.createIfNotExists(retailStub());
   } else {
     tx.createIfNotExists(fidorStub());
     tx.createIfNotExists(yoltStub());
@@ -1528,6 +1590,7 @@ async function main() {
     tx.createIfNotExists(psd3Stub());
     tx.createIfNotExists(kycStub());
     tx.createIfNotExists(katilimStub());
+    tx.createIfNotExists(retailStub());
   }
   for (const id of formatIdsToCreate) {
     tx.createIfNotExists({ _id: id, _type: "sparkFormat" });

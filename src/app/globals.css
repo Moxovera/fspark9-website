@@ -902,3 +902,35 @@ html:not(.js) .video-only { display: none; }
   .js [data-wait] .kat-draw { stroke-dashoffset: 0; }
   .js [data-wait] .kat-dot { opacity: 1; }
 }
+
+/* Almanya bireysel bankacılık (Nº 08). Hepsi bir kez oynar, tek easing.
+   Cephe hattının daireleri kat-grow, çizgilerin noktaları kat-dot, cüzdan
+   kareleri kat-in kullanır. rt-wipe: 02'nin iki çizgisi (biri kesik)
+   kırpma dikdörtgeniyle soldan sağa bir kez açılır. rt-rung: merdivenin
+   basamakları oyuncu seçilince alttan üste bir kez yanar (sıra --i).
+   rt-fade: şikayet listesi anahtar değişince bir kez yer değiştirir. */
+@keyframes rt-wipe {
+  from { transform: scaleX(0); }
+  to { transform: none; }
+}
+.rt-wipe {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: rt-wipe 1200ms var(--ease-brand) both;
+}
+.js [data-wait] .rt-wipe { animation: none; transform: scaleX(0); }
+@keyframes rt-rung {
+  from { background-color: transparent; color: var(--color-stone); border-color: var(--color-rule); }
+}
+.rt-rung { animation: rt-rung 320ms var(--ease-brand) both; animation-delay: calc(var(--i) * 80ms); }
+@keyframes rt-fade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.rt-fade { animation: rt-fade 240ms var(--ease-brand) both; }
+@media (prefers-reduced-motion: reduce) {
+  .rt-wipe,
+  .rt-rung,
+  .rt-fade { animation: none; }
+  .js [data-wait] .rt-wipe { transform: none; }
+}

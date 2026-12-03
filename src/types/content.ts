@@ -11,7 +11,7 @@
  * ve karar dizileri paylaşılan, alanlar içeride {en, tr} taşıyor.
  */
 
-import type { CSSProperties, ReactNode, RefObject } from "react";
+import type { CSSProperties, KeyboardEvent, ReactNode, RefObject } from "react";
 // ─────────────────────────────────────────────
 // Ortak
 // ─────────────────────────────────────────────
@@ -1492,6 +1492,160 @@ export interface SparkKatilimReport {
 
 export type SparkKatilimReportBody = Omit<SparkKatilimReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
 
+// Sektör raporu Nº 08 Almanya bireysel bankacılık (layout "retail").
+// Metin `[n]` kaynak işaretleri ve `**kalın**` taşır (Psd3Text). `refs`
+// alanları metnin yanındaki kaynak işaretleri ("[62] [63]"), boş olabilir.
+export type RetailCamp = 'kale' | 'ozel' | 'direkt' | 'app' | 'yeni'
+export type RetailStep = 'y' | 'p' | 'n'
+export type RetailTag = 'move' | 'response' | 'rule' | 'rival'
+
+export interface RetailPlayer {
+  key: string
+  name: string
+  camp: RetailCamp
+  /** Daire büyüklüğü (milyon); null: sayı yok, kesik halka. */
+  size: number | null
+  label: string
+  refs: string
+  line: string
+  /** "Sadece yeni gelenler" açıkken parlak kalır. */
+  newcomer?: boolean
+  /** Etiketin yanında "Bizim hesabımız" ve altta açıklama. */
+  calc?: boolean
+  calcNote?: string
+}
+
+/** Sayan sayı: `to` yoksa (tarih, ok, kesir) sayı sayılmadan olduğu gibi görünür. */
+export interface RetailFigure {
+  value: string
+  label: string
+  to?: number
+  decimals?: number
+  template?: string
+}
+
+export interface RetailHead extends ReportHead {
+  lede?: string
+}
+
+export interface SparkRetailReport {
+  number: number
+  subject: string
+  hook: string
+  cardLinkLabel: string
+  seo: PageSeo
+  readingLabel: string
+  calcLabel: string
+  questionLabel: string
+  hero: { meta: string[]; bigNo: string; kicker: string; titleLead: string; titleCut: string; sub: string; figures: RetailFigure[] }
+  short: { head: RetailHead; items: { title: string; text: string }[]; reading: string }
+  map: {
+    title: string
+    intro: string
+    camps: { key: RetailCamp; name: string; text: string }[]
+    players: RetailPlayer[]
+    newButton: string
+    newLine: string
+    columns: { player: string; camp: string; label: string; line: string }
+  }
+  photo: {
+    head: RetailHead
+    series: { banks: string; branches: string }
+    points: { year: number; refs: string; banks?: number; banksText?: string; branches?: number; branchesText?: string }[]
+    chartNote: string
+    chartRefs: string
+    pillars: { title: string; rows: string[]; refs: string }[]
+    figures: RetailFigure[]
+    reading: string
+  }
+  war: {
+    head: RetailHead
+    rates: { date: string; text: string; refs: string }[]
+    bars: {
+      title: string
+      button: string
+      afterLabel: string
+      /** ECB, Trade Republic (ikisi 2,50'de), piyasa ortalaması (1,81). */
+      refLines: string[]
+      rows: {
+        bank: string
+        sub?: string
+        promo: number
+        promoText: string
+        after: number
+        afterText: string
+        afterQual?: string
+        afterNote?: string
+        afterNoteRefs?: string
+        term: string
+        refs: string
+      }[]
+      notes: string[]
+    }
+    calc: {
+      title: string
+      intro: string
+      amountLabel: string
+      rows: { label: string; rate: number; rateText: string; note: string; refs: string }[]
+      warn: string
+      notes: string[]
+    }
+    weaponsTitle: string
+    weapons: { title: string; text: string; refs: string }[]
+    whyTitle: string
+    why: { title: string; text: string; refs: string }[]
+    reading: string
+  }
+  camps: {
+    head: RetailHead
+    tabs: { key: RetailCamp; definition: string; players: { name: string; text: string; refs: string }[]; reading: string }[]
+    ladder: {
+      title: string
+      intro: string
+      rungs: string[]
+      players: { name: string; steps: RetailStep[]; notes: (string | null)[]; refs: string[] }[]
+      always: string
+    }
+  }
+  products: {
+    head: RetailHead
+    digitalLabel: string
+    traditionalLabel: string
+    tabs: { label: string; figures: RetailFigure[]; digital: string; traditional: string; traditionalCalc?: boolean; reading: string }[]
+  }
+  front: {
+    head: RetailHead
+    filters: Record<'all' | RetailTag, string>
+    events: { date: string; tag: RetailTag; text: string; refs: string }[]
+    cards: { title: string; text: string; refs: string }[]
+    reading: string
+  }
+  story: {
+    head: RetailHead
+    walletLabel: string
+    years: { year: string; title: string; text: string; messages: KatilimMessage[]; wallet: string[]; question: string; source?: string }[]
+    fiction: string
+  }
+  voice: {
+    head: RetailHead
+    figures: RetailFigure[]
+    switch: { traditional: string; digital: string }
+    lists: Record<'traditional' | 'digital', { title: string; data: string; refs: string }[]>
+    reading: string
+  }
+  open: {
+    head: RetailHead
+    labels: { today: string; gap: string; edge: string }
+    items: { title: string; today: string; gap: string; edge: RetailCamp; refs: string }[]
+    reading: string
+  }
+  note: { head: RetailHead & { lede: string }; questions: string[]; signature: string }
+  close: { title: string; text: string; bookLabel: string; serviceLabel: string; serviceSlug: string; storyLabel: string }
+  sources: { head: ReportHead; intro: string; sourceTemplate: string; items: { parts: { label: string; href: string }[] }[] }
+}
+
+export type SparkRetailReportBody = Omit<SparkRetailReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
+
 export interface PageSeo {
   title: string
   description: string
@@ -2334,6 +2488,7 @@ export type SparkEpisodeEntry = SparkEpisodeEntryBase &
     | { layout: 'kyc'; story: SparkKycReport }
     | { layout: 'sme'; story: SparkSmeReport }
     | { layout: 'katilim'; story: SparkKatilimReport }
+    | { layout: 'retail'; story: SparkRetailReport }
   )
 
 interface SparkEpisodeEntryBase {
@@ -3769,4 +3924,111 @@ export interface KatilimPhoneProps {
 export interface KatilimOpenProps {
   open: SparkKatilimReport['open']
   template: string
+}
+
+// Sektör raporu Nº 08 Almanya bireysel bankacılık bileşenleri (components/spark/report/retail)
+export interface RetailEpisodeProps {
+  report: SparkRetailReport
+  locale: Locale
+  gate?: ReportGateInfo
+  portraitSrc?: string
+  portraitAlt: string
+}
+
+export interface RetailReadingProps {
+  label: string
+  text: string
+  template: string
+  /** 03'ün kutusu: bir kademe büyük, Flare sol çizgi. */
+  big?: boolean
+  /** Beyaz bantta kart Paper zeminli. */
+  onWhite?: boolean
+}
+
+export interface RetailFiguresProps {
+  figures: RetailFigure[]
+  locale: Locale
+  template: string
+  variant: 'hero' | 'band'
+  /** Sekme içindeyse sekme açılana kadar saymaz. */
+  active?: boolean
+}
+
+export interface RetailTabsProps {
+  labels: string[]
+  index: number
+  idPrefix: string
+  setRef: (i: number) => (el: HTMLButtonElement | null) => void
+  onSelect: (i: number) => void
+  onKeyDown: (event: KeyboardEvent<HTMLButtonElement>, i: number) => void
+}
+
+export interface RetailMapProps {
+  map: SparkRetailReport['map']
+  calcLabel: string
+  template: string
+}
+
+export interface RetailLinesProps {
+  photo: SparkRetailReport['photo']
+  locale: Locale
+  template: string
+}
+
+export interface RetailBarsProps {
+  bars: SparkRetailReport['war']['bars']
+  template: string
+}
+
+export interface RetailCalcProps {
+  calc: SparkRetailReport['war']['calc']
+  locale: Locale
+  template: string
+}
+
+export interface RetailCampsProps {
+  camps: SparkRetailReport['camps']
+  campNames: Record<RetailCamp, string>
+  readingLabel: string
+  template: string
+}
+
+export interface RetailLadderProps {
+  ladder: SparkRetailReport['camps']['ladder']
+  template: string
+}
+
+export interface RetailProductsProps {
+  products: SparkRetailReport['products']
+  locale: Locale
+  readingLabel: string
+  calcLabel: string
+  template: string
+}
+
+export interface RetailTimelineProps {
+  front: SparkRetailReport['front']
+  template: string
+}
+
+export interface RetailStoryProps {
+  story: SparkRetailReport['story']
+  questionLabel: string
+  template: string
+}
+
+export interface RetailVoiceProps {
+  voice: SparkRetailReport['voice']
+  template: string
+}
+
+export interface RetailOpenProps {
+  open: SparkRetailReport['open']
+  campNames: Record<RetailCamp, string>
+  template: string
+}
+
+export interface RetailCampDotProps {
+  camp: RetailCamp
+  className?: string
 }

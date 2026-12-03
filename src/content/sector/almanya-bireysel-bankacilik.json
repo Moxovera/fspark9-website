@@ -1,0 +1,4428 @@
+{
+  "en": {
+    "number": 8,
+    "subject": "German retail banking",
+    "hook": "German households hold more than 3.5 trillion euros in cash and deposits. Rates are back, new banks have arrived and everyone wants the same money. A map of German retail banking, digital and traditional.",
+    "cardLinkLabel": "Read the report",
+    "seo": {
+      "title": "German retail banking",
+      "description": "German households hold more than 3.5 trillion euros in cash and deposits. Rates are back, new banks have arrived and everyone wants the same money. A map of German retail banking, digital and traditional."
+    },
+    "readingLabel": "Our view",
+    "calcLabel": "Our calculation",
+    "questionLabel": "The real question",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sector reports",
+        "December 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Sector report · December 2026",
+      "titleLead": "German retail",
+      "titleCut": "banking.",
+      "sub": "Trillions of household euros still sit in current accounts. On one side, branch networks two centuries old. On the other, apps promising 4 percent for four months at a time. This map shows who is after whose money, and with what.",
+      "figures": [
+        {
+          "value": "€3.54tn",
+          "to": 3.54,
+          "decimals": 2,
+          "template": "€{n}tn",
+          "label": "Cash and deposits of German households, end of 2025. [1]"
+        },
+        {
+          "value": "4.25% · 1.81%",
+          "to": 4.25,
+          "decimals": 2,
+          "template": "{n}% · 1.81%",
+          "label": "The highest instant access rate offered to new customers in October 2026, and the market average. [4]"
+        },
+        {
+          "value": "10m+",
+          "to": 10,
+          "decimals": 0,
+          "template": "{n}m+",
+          "label": "Trade Republic customers. Assets on the platform: 150 billion euros. [28]"
+        },
+        {
+          "value": "16,799",
+          "to": 16799,
+          "decimals": 0,
+          "template": "{n}",
+          "label": "Bank branches left at the end of 2025. 1,071 closed in a single year. [12]"
+        }
+      ]
+    },
+    "short": {
+      "head": {
+        "index": "01",
+        "label": "The whole map on one screen",
+        "title": "The short version."
+      },
+      "items": [
+        {
+          "title": "The money is still in the fortress.",
+          "text": "Sparkassen hold 1,247 billion euros in customer deposits, Volksbanken 925 billion. 589 billion of the Volksbanken deposits are instant access. [16] [19]"
+        },
+        {
+          "title": "Rates are back.",
+          "text": "The ECB raised its deposit rate twice in 2026, from 2 to 2.50 percent. It paused in October; the next decision is on 17 December. [9] [10] [8]"
+        },
+        {
+          "title": "4 percent in the window, 1.8 inside.",
+          "text": "More banks now pay new customers above 4 percent for four months. The market average is 1.81 percent. Not one Sparkasse or cooperative bank in the sample raised rates for existing customers. [4] [5]"
+        },
+        {
+          "title": "Four foreign banks at the door.",
+          "text": "BBVA arrived in 2025, Chase in May 2026, Crédit Agricole in April and October 2026. Santander rebranded everything in Germany as Openbank. All of them open the door with deposits. [53] [44] [47] [49] [54]"
+        },
+        {
+          "title": "The investing app became a bank.",
+          "text": "Trade Republic, with more than 10 million customers, positions itself as the home of all your wealth. Scalable has a full banking licence too. The target is no longer trades, it is the whole pot. [28] [35] [42]"
+        },
+        {
+          "title": "Credit still lives at the old address.",
+          "text": "Nearly half of mortgage business runs through broker platforms, and consumer loan rates are at a 23 year high. Most app banks have not climbed to the lending rung at all. [72] [69]"
+        },
+        {
+          "title": "The war will get harder.",
+          "text": "The Altersvorsorgedepot starts on 1 January 2027, UniCredit takes control of Commerzbank in early 2027, and the newcomers are chasing billions in deposits by 2028. The years ahead will be the hardest of Germany's deposit war. [77] [23] [47]"
+        }
+      ],
+      "reading": "German retail banking is no longer a product race, it is a deposit race. Everyone walks in through the same door: an account opened with a high rate. The winner will not be whoever collects the most money in the first four months, but whoever can keep it after month four."
+    },
+    "map": {
+      "title": "The front line",
+      "intro": "Each circle is a player. The bigger the circle, the more customers or accounts it reports. Left to right, we move from the fortress to the newcomers. Tap a circle.",
+      "camps": [
+        {
+          "key": "kale",
+          "name": "The fortress",
+          "text": "Branch networks and local trust. Most of the money sits here."
+        },
+        {
+          "key": "ozel",
+          "name": "The big private banks",
+          "text": "National brands, changing ownership."
+        },
+        {
+          "key": "direkt",
+          "name": "Direct banks",
+          "text": "No branches, but established. They grew on free accounts."
+        },
+        {
+          "key": "app",
+          "name": "App banks",
+          "text": "Started with investing or cards, turned into banks."
+        },
+        {
+          "key": "yeni",
+          "name": "Foreign newcomers",
+          "text": "Digital banks of large groups. They open the door with interest."
+        }
+      ],
+      "players": [
+        {
+          "key": "sparkassen",
+          "name": "Sparkassen",
+          "camp": "kale",
+          "size": 53.2,
+          "label": "53.2m current accounts",
+          "refs": "[17]",
+          "line": "Deposits grew 29.3 billion euros in 2025. Since April 2026 the app has its own investing product, S-Neo. [16] [79]"
+        },
+        {
+          "key": "volksbanken-raiffeisenbanken",
+          "name": "Volksbanken Raiffeisenbanken",
+          "camp": "kale",
+          "size": 30.0,
+          "label": "30m customers",
+          "refs": "[21]",
+          "line": "18.6 percent market share in deposits, holding steady. Growth came from instant access accounts. [20]"
+        },
+        {
+          "key": "commerzbank",
+          "name": "Commerzbank",
+          "camp": "ozel",
+          "size": 10.0,
+          "label": "10m+ private customers",
+          "refs": "[22]",
+          "line": "UniCredit plans to take control in early 2027. [23]"
+        },
+        {
+          "key": "deutsche-bank-ve-postbank",
+          "name": "Deutsche Bank and Postbank",
+          "camp": "ozel",
+          "size": null,
+          "label": "No figure in this report",
+          "refs": "",
+          "line": "Closed 114 classic branches in 2025. Postbank is paying 3.75 percent for six months on new money this winter. [15] [7]"
+        },
+        {
+          "key": "ing-deutschland",
+          "name": "ING Deutschland",
+          "camp": "direkt",
+          "size": 9.0,
+          "label": "9m+ customers",
+          "refs": "[26]",
+          "line": "159 billion euros in customer deposits. Fee income rose from 504 to 715 million euros in a year. [24]"
+        },
+        {
+          "key": "dkb",
+          "name": "DKB",
+          "camp": "direkt",
+          "size": 5.9,
+          "label": "5.9m customers",
+          "refs": "[27]",
+          "line": "A 4 percent promotion from November 2026, existing customers included. [4]"
+        },
+        {
+          "key": "trade-republic",
+          "name": "Trade Republic",
+          "camp": "app",
+          "size": 10.0,
+          "label": "10m+ customers, Europe",
+          "refs": "[28]",
+          "line": "Has passed the ECB rate straight to customers since 2023. Today that is 2.50 percent. [30] [31]"
+        },
+        {
+          "key": "n26",
+          "name": "N26",
+          "camp": "app",
+          "size": 6.0,
+          "label": "About 6m revenue relevant customers, Europe",
+          "refs": "[58]",
+          "line": "2025 was its first profitable year. 30 to 40 percent of its German customers use it as their main bank. [57] [58]"
+        },
+        {
+          "key": "revolut",
+          "name": "Revolut",
+          "camp": "app",
+          "size": 3.0,
+          "label": "3m+ customers, Germany",
+          "refs": "[56]",
+          "line": "4.25 percent for four months to new customers. Savings account money is held in trust at Deutsche Bank. [4] [56]"
+        },
+        {
+          "key": "scalable-capital",
+          "name": "Scalable Capital",
+          "camp": "app",
+          "size": null,
+          "label": "German figure not disclosed",
+          "refs": "",
+          "line": "Got a full banking licence in September 2025. Pays 2.60 percent on its savings account. [42] [10]",
+          "newcomer": true
+        },
+        {
+          "key": "openbank-eski-santander",
+          "name": "Openbank (formerly Santander)",
+          "camp": "yeni",
+          "size": 3.1,
+          "label": "3.1m customers",
+          "refs": "[54]",
+          "line": "Since September 2026 nine Santander products are sold under the Openbank name. It has 119 branches. [54] [55]",
+          "newcomer": true
+        },
+        {
+          "key": "cr-dit-agricole-deutschland",
+          "name": "Crédit Agricole Deutschland",
+          "camp": "yeni",
+          "size": 1.0,
+          "label": "About 1m, targeting 2m by 2028",
+          "refs": "[48]",
+          "line": "Targets deposit potential of up to 30 billion euros in Germany by 2028. [47]",
+          "newcomer": true,
+          "calc": true,
+          "calcNote": "The bank aims to double its customer base to 2 million. [48]"
+        },
+        {
+          "key": "bbva",
+          "name": "BBVA",
+          "camp": "yeni",
+          "size": 0.2,
+          "label": "Six figure customer base",
+          "refs": "[50]",
+          "line": "23 percent of its customers hold more than 100,000 euros. [50]",
+          "newcomer": true
+        },
+        {
+          "key": "chase",
+          "name": "Chase",
+          "camp": "yeni",
+          "size": null,
+          "label": "No figure disclosed",
+          "refs": "",
+          "line": "Launched in May 2026 with nothing but a savings account and a 4 percent rate. [44] [45]",
+          "newcomer": true
+        }
+      ],
+      "newButton": "Newcomers only",
+      "newLine": "In eighteen months, five players either walked in or changed identity. All five led with an account that pays interest.",
+      "columns": {
+        "player": "Player",
+        "camp": "Camp",
+        "label": "Figure",
+        "line": "Note"
+      }
+    },
+    "photo": {
+      "head": {
+        "index": "02",
+        "label": "The market in one picture",
+        "title": "Fewer banks, fewer branches, more money.",
+        "lede": "Germany is still one of the most crowded banking markets in the world. But the number of banks fell by a third in ten years, and branches are closing faster."
+      },
+      "series": {
+        "banks": "Number of banks",
+        "branches": "Number of branches"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "refs": "[13]",
+          "banks": 1960,
+          "banksText": "1,960"
+        },
+        {
+          "year": 2020,
+          "refs": "[13]",
+          "banks": 1679,
+          "banksText": "1,679"
+        },
+        {
+          "year": 2023,
+          "refs": "[14]",
+          "branches": 19501,
+          "branchesText": "19,501"
+        },
+        {
+          "year": 2024,
+          "refs": "[13] [14]",
+          "banks": 1368,
+          "banksText": "1,368",
+          "branches": 17870,
+          "branchesText": "17,870"
+        },
+        {
+          "year": 2025,
+          "refs": "[13] [12]",
+          "banks": 1327,
+          "banksText": "1,327",
+          "branches": 16799,
+          "branchesText": "16,799"
+        }
+      ],
+      "chartNote": "Bank counts include building societies that are not legally independent.",
+      "chartRefs": "[13] [12] [14]",
+      "pillars": [
+        {
+          "title": "Sparkassen",
+          "rows": [
+            "342 banks (339 by June 2026)",
+            "1,247 billion euros in customer deposits",
+            "53.2 million current accounts"
+          ],
+          "refs": "[17] [16]"
+        },
+        {
+          "title": "Volksbanken Raiffeisenbanken",
+          "rows": [
+            "646 banks",
+            "925 billion euros in customer deposits",
+            "30 million customers, 17.5 million members"
+          ],
+          "refs": "[19] [21]"
+        },
+        {
+          "title": "Private and direct banks",
+          "rows": [
+            "Commerzbank 10m+ private customers",
+            "ING Deutschland 159 billion euros in deposits",
+            "DKB 5.9 million customers"
+          ],
+          "refs": "[22] [24] [27]"
+        }
+      ],
+      "figures": [
+        {
+          "value": "37%",
+          "to": 37,
+          "decimals": 0,
+          "template": "{n}%",
+          "label": "Share of cooperative banks that closed or merged in ten years: from 1,027 to 647. [15]"
+        },
+        {
+          "value": "+€63bn",
+          "to": 63,
+          "decimals": 0,
+          "template": "+€{n}bn",
+          "label": "What households added to cash and instant access deposits in the last quarter of 2025. [2]"
+        },
+        {
+          "value": "45%",
+          "to": 45,
+          "decimals": 0,
+          "template": "{n}%",
+          "label": "Share of new current accounts opened at a neobank or direct bank. Ten years ago it was 12 percent. [59]"
+        }
+      ],
+      "reading": "Germany is losing banks, not money. Households like to stay liquid: even as rates rose, they put another 63 billion euros into instant access money in a single quarter. That explains why the newcomers knock with interest rates. There is a very large, very lazy and very cheap pile of money on the table."
+    },
+    "war": {
+      "head": {
+        "index": "03",
+        "label": "The deposit war",
+        "title": "Everyone wants the same money.",
+        "lede": "Rates started rising again in 2026. The newcomers saw a chance; the incumbents chose not to pay their existing customers. The gap between the two is Germany's biggest and quietest fight."
+      },
+      "rates": [
+        {
+          "date": "11 June 2026",
+          "text": "The ECB raised its deposit rate from 2 to 2.25 percent.",
+          "refs": "[9]"
+        },
+        {
+          "date": "16 September 2026",
+          "text": "Second hike: 2.50 percent.",
+          "refs": "[10]"
+        },
+        {
+          "date": "29 October 2026",
+          "text": "The ECB paused. Euro area inflation was 3.8 percent in September.",
+          "refs": "[8] [11]"
+        },
+        {
+          "date": "17 December 2026",
+          "text": "The last decision of the year.",
+          "refs": ""
+        }
+      ],
+      "bars": {
+        "title": "The window and the back room",
+        "button": "When the promo ends",
+        "afterLabel": "after promo",
+        "refLines": [
+          "ECB 2.50%",
+          "Trade Republic 2.50%",
+          "Market average 1.81%"
+        ],
+        "rows": [
+          {
+            "bank": "Revolut",
+            "promo": 4.25,
+            "promoText": "4.25%",
+            "after": 2.25,
+            "afterText": "2.25%",
+            "term": "4 months, up to €25,000",
+            "refs": "[4]",
+            "afterQual": "first €5,000",
+            "afterNote": "1.25% above €5,000",
+            "afterNoteRefs": "[4]"
+          },
+          {
+            "bank": "Bigbank",
+            "promo": 4.05,
+            "promoText": "4.05%",
+            "after": 2.25,
+            "afterText": "2.25%",
+            "term": "4 months",
+            "refs": "[6]"
+          },
+          {
+            "bank": "Chase",
+            "promo": 4.0,
+            "promoText": "4.00%",
+            "after": 2.0,
+            "afterText": "2.00%",
+            "term": "4 months",
+            "refs": "[6]"
+          },
+          {
+            "bank": "DKB",
+            "promo": 4.0,
+            "promoText": "4.00%",
+            "after": 1.0,
+            "afterText": "1.00%",
+            "term": "November 2026 to February 2027, existing customers included",
+            "refs": "[4]"
+          },
+          {
+            "bank": "BBVA",
+            "sub": "current account",
+            "promo": 3.5,
+            "promoText": "3.50%",
+            "after": 2.25,
+            "afterText": "2.25%",
+            "term": "6 months",
+            "refs": "[6]"
+          },
+          {
+            "bank": "Postbank",
+            "promo": 3.2,
+            "promoText": "3.20%",
+            "after": 0.75,
+            "afterText": "0.75%",
+            "term": "promo period",
+            "refs": "[6]"
+          }
+        ],
+        "notes": [
+          "Once promos end, rates fall to between 0.60 and 2.30 percent. [4]",
+          "Figures from July and October 2026 offers. In November 2026 Postbank launched a separate six month 3.75 percent offer for new money. [6] [7]"
+        ]
+      },
+      "calc": {
+        "title": "The price of loyalty",
+        "intro": "You have 20,000 euros. Four ways to behave for a year, four different results.",
+        "amountLabel": "Amount",
+        "rows": [
+          {
+            "label": "Leave it in the current account",
+            "rate": 0.0,
+            "rateText": "0.00%",
+            "note": "Assumes a current account that pays no interest.",
+            "refs": ""
+          },
+          {
+            "label": "The average savings account",
+            "rate": 1.81,
+            "rateText": "1.81%",
+            "note": "October 2026 market average.",
+            "refs": "[4]"
+          },
+          {
+            "label": "Move it to an app bank",
+            "rate": 2.5,
+            "rateText": "2.50%",
+            "note": "Trade Republic's rate since September 2026.",
+            "refs": "[31]"
+          },
+          {
+            "label": "Switch promos every four months",
+            "rate": 4.0,
+            "rateText": "4.00%",
+            "note": "Three separate four month promos at 4 percent each.",
+            "refs": "[4] [6]"
+          }
+        ],
+        "warn": "Note: most promos are capped at 25,000 euros. [4] [48]",
+        "notes": [
+          "Excludes tax, promo conditions and the hassle of opening accounts. Our calculation.",
+          "At 20,000 euros, loyalty can cost up to 800 euros a year. Banks know that gap survives on customer inertia."
+        ]
+      },
+      "weaponsTitle": "Who fights with what",
+      "weapons": [
+        {
+          "title": "The promo rate",
+          "text": "Chase, Revolut, Bigbank, Openbank: 4 percent or more for four months. Crédit Agricole: 4.1 percent for four months, up to 25,000 euros.",
+          "refs": "[4] [48]"
+        },
+        {
+          "title": "The standing rate",
+          "text": "Trade Republic passes on the ECB rate as is; Scalable is a step ahead at 2.60 percent. Trade Republic has paid customers 2.5 billion euros in interest since 2023.",
+          "refs": "[10] [30]"
+        },
+        {
+          "title": "The current account that pays",
+          "text": "Since 15 September 2026 BBVA pays new customers 3.75 percent on the current account itself. No separate savings account needed.",
+          "refs": "[51]"
+        },
+        {
+          "title": "Including existing customers",
+          "text": "DKB included existing customers in its 4 percent offer from November 2026 to February 2027. The condition: bring money from another bank.",
+          "refs": "[4]"
+        },
+        {
+          "title": "New money",
+          "text": "Postbank pays 3.75 percent only on money that sat elsewhere in November. Incumbents now bid for rivals' money, not for their own customers.",
+          "refs": "[7]"
+        }
+      ],
+      "whyTitle": "Why the war will get harder",
+      "why": [
+        {
+          "title": "Rates turned up.",
+          "text": "The ECB hiked twice in 2026 and inflation is above target. As rates rise, the gap between the window and the back room widens, and the wider it gets, the more money moves.",
+          "refs": "[9] [10] [11]"
+        },
+        {
+          "title": "The newcomers' balance sheets want deposits.",
+          "text": "Crédit Agricole targets deposit potential of up to 30 billion euros by 2028. Chase promises a full product range by 2028, BBVA by 2027. These banks pay for scale, not for profit.",
+          "refs": "[47] [46] [52]"
+        },
+        {
+          "title": "App banks made interest permanent.",
+          "text": "Trade Republic and Scalable do not run promos; they give everyone the ECB rate. That creates a harbour for money to sail to when promos end.",
+          "refs": "[30] [10]"
+        },
+        {
+          "title": "Money is flowing into investment accounts.",
+          "text": "The Altersvorsorgedepot starts on 1 January 2027. Frühstart-Rente for children became law in October. People using savings plans rose by 1.7 million in a year to 5.3 million. Every euro that goes into a depot leaves someone's deposit book.",
+          "refs": "[77] [78] [75]"
+        },
+        {
+          "title": "A big private bank is changing hands.",
+          "text": "UniCredit will take control of Commerzbank in early 2027. Commerzbank has more than 10 million private customers. Integration years are a window for rivals.",
+          "refs": "[23] [22]"
+        },
+        {
+          "title": "The credit side is expensive and tight.",
+          "text": "Consumer loan rates are at a 23 year high, banks' mortgage margins have fallen below the 2022 low, and since 20 November 2026 buy now, pay later falls under credit rules too. When lending is not easy money, the fight moves to cheap deposits and fees.",
+          "refs": "[69] [71] [70]"
+        }
+      ],
+      "reading": "The next two to three years will be the hardest of Germany's deposit war. There are 3.5 trillion euros on the table, and much of it is money that has sat at almost zero interest for years without anyone making it an offer. The newcomers want it with promo rates, the app banks with standing rates and investing, and the incumbents only with \"new money\" campaigns. But promo money is hot money: after four months it moves to the next offer. So the real war is not about the rate. It is about what keeps the customer after month four: the account the salary lands in, the card, the savings plan and, in the end, credit. Any player that gathers deposits but cannot turn them into loans stays a storefront carrying money for someone else's balance sheet. And the incumbents' biggest risk is not having to pay interest. It is waiting without ever making their existing customers an offer. A fortress that stays silent has left its gate open."
+    },
+    "camps": {
+      "head": {
+        "index": "04",
+        "label": "Who stands where",
+        "title": "Everyone opens accounts. Few climb to credit.",
+        "lede": "We opened up all five camps. Below is a ladder: from the first rung, the account, to the last, the mortgage, who can climb how high."
+      },
+      "tabs": [
+        {
+          "key": "kale",
+          "definition": "Branch networks, local trust and huge instant access balances.",
+          "players": [
+            {
+              "name": "Sparkassen",
+              "text": "1,247 billion euros in deposits, up 29.3 billion in 2025. 53.2 million current accounts. Fee income up 101 percent since 2005, more than 235 euros per account a year. About 20 million app users, half of them with no investment account.",
+              "refs": "[16] [17] [18] [80]"
+            },
+            {
+              "name": "Volksbanken Raiffeisenbanken",
+              "text": "925 billion euros in deposits, 589 billion of it instant access, which grew 6.4 percent. 18.6 percent deposit market share. 6,813 branches and outlets, 17.5 million members.",
+              "refs": "[19] [20]"
+            }
+          ],
+          "reading": "The fortress still has a very strong weapon: people trust it with their salary, their card and their big savings. But it sets prices locally, one bank at a time. In a world where the same brand charges 0.95 euros per trade in one city and 1.95 in another, it is hard to fight a digital rival with a single price. The fortress's best card is its 20 million app users. The first fortress to put an investing and interest offer in front of them can close the gate. [79]"
+        },
+        {
+          "key": "ozel",
+          "definition": "National brands. Closing branches while ownership changes.",
+          "players": [
+            {
+              "name": "Deutsche Bank and Postbank",
+              "text": "Deutsche Bank closed 114 classic branches in 2025. In November 2026 Postbank opened a six month 3.75 percent offer for new money only.",
+              "refs": "[15] [7]"
+            },
+            {
+              "name": "Commerzbank",
+              "text": "More than 10 million private customers. UniCredit expected the remaining approvals by the end of November and plans to take control in early 2027.",
+              "refs": "[22] [23]"
+            }
+          ],
+          "reading": "The big private banks are closing branches and leaning on \"new money\" campaigns to hold deposits. That means paying interest to a rival's customers, not their own loyal ones. Commerzbank changing hands opens a period of uncertainty for more than 10 million private customers. Digital rivals that move fast in that window can win customers for good."
+        },
+        {
+          "key": "direkt",
+          "definition": "No branches, but established. They grew on free accounts and now grow on fees.",
+          "players": [
+            {
+              "name": "ING Deutschland",
+              "text": "More than 9 million customers, 2.9 million mobile primary customers. 159 billion euros in deposits. Record highs in investing, mortgages and consumer loans in 2025. Fee income rose from 504 to 715 million euros.",
+              "refs": "[26] [25] [24]"
+            },
+            {
+              "name": "DKB",
+              "text": "5.9 million customers. From November 2026, 4 percent including existing customers, as long as they bring money from another bank. Its regular rate is 1 percent.",
+              "refs": "[27] [4]"
+            },
+            {
+              "name": "comdirect ve Consorsbank",
+              "text": "3.75 and 3.80 percent on savings for new customers.",
+              "refs": "[4]"
+            }
+          ],
+          "reading": "Direct banks already climbed the ladder app banks are trying to climb today: account, investing, mortgages, consumer loans. ING's jump in fee income shows deposits alone are not enough, and that whoever can turn money into investments wins. This camp's problem is that \"free account\" is now everyone's message."
+        },
+        {
+          "key": "app",
+          "definition": "They started with investing or cards, got banking licences and now want to be the main account.",
+          "players": [
+            {
+              "name": "Trade Republic",
+              "text": "More than 10 million customers, 150 billion euros in assets, a 12.5 billion euro valuation. 70 percent of customers are first time investors. 2.50 percent on the current account, but no overdraft, no joint account and no cash deposits.",
+              "refs": "[28] [29] [31] [32]"
+            },
+            {
+              "name": "Scalable Capital",
+              "text": "Full banking licence in September 2025. Securities backed loans from 1,000 to 100,000 euros at 3.24 and 4.24 percent. 2.60 percent on savings. No current account yet.",
+              "refs": "[42] [10] [43]"
+            },
+            {
+              "name": "N26",
+              "text": "501.6 million euros in gross revenue and a first full year of profit in 2025. About 6 million revenue relevant customers. 30 to 40 percent of German customers use it as their main bank.",
+              "refs": "[57] [58]"
+            },
+            {
+              "name": "Revolut",
+              "text": "More than 3 million customers in Germany with German IBANs. Savings account money is now held in trust at Deutsche Bank, and Revolut markets it with German deposit protection.",
+              "refs": "[56]"
+            }
+          ],
+          "reading": "This camp collects the money but mostly does not turn it into its own loans. Trade Republic's list of gaps is really a roadmap: overdraft, joint account, cash. Until those arrive, customers will most likely keep their salary in the fortress. Revolut moving under German deposit protection is an admission too: German customers ask about protection before they ask about the rate."
+        },
+        {
+          "key": "yeni",
+          "definition": "Digital banks of big groups. They opened the door with deposits and say full banking will follow.",
+          "players": [
+            {
+              "name": "BBVA",
+              "text": "Arrived in June 2025 with a current account that pays interest and reached a six figure customer base. 23 percent of its customers hold more than 100,000 euros. Targets a full product range in 2027.",
+              "refs": "[53] [50] [52]"
+            },
+            {
+              "name": "Chase",
+              "text": "Launched on 20 May 2026 with only a savings account, 4 percent for four months. Has gathered more than 3 million customers in the UK since 2021. A broad product range by 2028.",
+              "refs": "[44] [45] [46]"
+            },
+            {
+              "name": "Crédit Agricole Deutschland",
+              "text": "A savings platform in April 2026, then a full bank with current account and Visa debit card at the end of October. It absorbed Creditplus: about 600 staff and 20 branches. Investing and broader lending from 2027.",
+              "refs": "[47] [49] [85]"
+            },
+            {
+              "name": "Openbank",
+              "text": "Santander Consumer Bank became Openbank Deutschland in May 2026, with nine products renamed in September. 3.1 million customers, 119 branches. 4.01 percent for four months to new customers.",
+              "refs": "[54] [55] [4]"
+            }
+          ],
+          "reading": "This camp has patience and money. Close to a quarter of BBVA's customers holding more than 100,000 euros shows the newcomers are attracting wealthy savers, not small ones. Crédit Agricole and Openbank are building a mixed model with branches rather than going digital only. They know trust in Germany still has a physical address."
+        }
+      ],
+      "ladder": {
+        "title": "Who climbs which rung",
+        "intro": "Pick a player. A lit rung is a product confirmed by a source. A dashed rung is an announced plan.",
+        "rungs": [
+          "Current account",
+          "Interest",
+          "Card",
+          "Investing",
+          "Consumer credit",
+          "Mortgage"
+        ],
+        "players": [
+          {
+            "name": "Sparkasse",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "y"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              "S-Neo",
+              null,
+              null
+            ],
+            "refs": [
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]"
+            ]
+          },
+          {
+            "name": "ING Deutschland",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "y"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]"
+            ]
+          },
+          {
+            "name": "Trade Republic",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "n",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "",
+              ""
+            ]
+          },
+          {
+            "name": "Scalable Capital",
+            "steps": [
+              "n",
+              "y",
+              "n",
+              "y",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              "securities backed",
+              null
+            ],
+            "refs": [
+              "",
+              "[43] [10] [42]",
+              "",
+              "[43] [10] [42]",
+              "[43] [10] [42]",
+              ""
+            ]
+          },
+          {
+            "name": "N26",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[58]",
+              "[83] [84]",
+              "[58]",
+              "[83] [84]",
+              "[83] [84]",
+              ""
+            ]
+          },
+          {
+            "name": "BBVA",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "n",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[51] [53] [52]",
+              "[51] [53] [52]",
+              "[51] [53] [52]",
+              "",
+              "[51] [53] [52]",
+              ""
+            ]
+          },
+          {
+            "name": "Crédit Agricole Deutschland",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "p",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              "2027",
+              "Creditplus",
+              null
+            ],
+            "refs": [
+              "[49] [47] [85]",
+              "[49] [47] [85]",
+              "[49] [47] [85]",
+              "[49]",
+              "[49] [47] [85]",
+              ""
+            ]
+          },
+          {
+            "name": "Chase",
+            "steps": [
+              "p",
+              "y",
+              "p",
+              "p",
+              "p",
+              "n"
+            ],
+            "notes": [
+              "by 2028",
+              null,
+              "by 2028",
+              "by 2028",
+              "by 2028",
+              null
+            ],
+            "refs": [
+              "[46]",
+              "[44]",
+              "[46]",
+              "[46]",
+              "[46]",
+              ""
+            ]
+          }
+        ],
+        "always": "Whichever player you pick, almost none of the newcomers reach the mortgage rung. The biggest line in a household's balance sheet still lives at the old address."
+      }
+    },
+    "products": {
+      "head": {
+        "index": "05",
+        "label": "Products up close",
+        "title": "Digital won the account. The mortgage is still a human job.",
+        "lede": "We opened six products one by one. Each tab shows the size of the product, where the line between digital and traditional runs, and our note."
+      },
+      "digitalLabel": "What digital does",
+      "traditionalLabel": "What traditional does",
+      "tabs": [
+        {
+          "label": "Account and card",
+          "figures": [
+            {
+              "value": "98%",
+              "label": "People with a debit card. 90 percent have a girocard. [65]",
+              "to": 98,
+              "decimals": 0,
+              "template": "{n}%"
+            },
+            {
+              "value": "55%",
+              "label": "In 2025, for the first time, more than half of purchases were paid without cash. [66]",
+              "to": 55,
+              "decimals": 0,
+              "template": "{n}%"
+            },
+            {
+              "value": "22%",
+              "label": "Share of main current accounts that got more expensive in the last 12 months. 80 percent of respondents pay fees for their account. [62]",
+              "to": 22,
+              "decimals": 0,
+              "template": "{n}%"
+            }
+          ],
+          "digital": "45 percent of new accounts open at a neobank or direct bank. People with their salary account at a direct bank rose to 29.8 percent. They win with free accounts, interest and cashback. [59] [61]",
+          "traditional": "Raising fees. Sparkassen fee income has doubled since 2005. But the salary still mostly lands here: 54 percent of digital bank users have their salary paid into their traditional bank. [18] [60]",
+          "reading": "The current account is no longer a product that earns on its own; it is the key at the door. Whoever receives the salary gets to offer the card, the credit and the first deal. Incumbents are saving today by raising fees, but handing over tomorrow's key."
+        },
+        {
+          "label": "Deposits",
+          "figures": [
+            {
+              "value": "€516bn",
+              "label": "Cash in household hands, end of 2025. [1]",
+              "to": 516,
+              "decimals": 0,
+              "template": "€{n}bn"
+            },
+            {
+              "value": "1.81%",
+              "label": "Average savings rate, end of September. [4]",
+              "to": 1.81,
+              "decimals": 2,
+              "template": "{n}%"
+            },
+            {
+              "value": "€2.5bn",
+              "label": "Interest Trade Republic has paid customers since 2023. [30]",
+              "to": 2.5,
+              "decimals": 1,
+              "template": "€{n}bn"
+            }
+          ],
+          "digital": "A standing rate that gives everyone the ECB rate, or a four month 4 percent promo. Accounts open in minutes. [30] [4]",
+          "traditional": "No raise for existing customers, campaigns only for new money. Even so, the fortress keeps growing: Sparkasse deposits rose 29.3 billion euros in 2025. [5] [7] [16]",
+          "reading": "Deposits in Germany live at two speeds: a huge instant access pile that has not moved for years, and hot money that moves every four months. Most banks look at both with the same product. The real opportunity is a second product that keeps the movers without treating the loyal ones unfairly."
+        },
+        {
+          "label": "Consumer credit",
+          "figures": [
+            {
+              "value": "€90.5bn",
+              "label": "New consumer loans to households in 2025. [68]",
+              "to": 90.5,
+              "decimals": 1,
+              "template": "€{n}bn"
+            },
+            {
+              "value": "8.99%",
+              "label": "Average effective rate on new consumer loans in August 2026, the highest in about 23 years. [69]",
+              "to": 8.99,
+              "decimals": 2,
+              "template": "{n}%"
+            },
+            {
+              "value": "20 Nov 2026",
+              "label": "Buy now, pay later and loans below 200 euros now count as consumer credit, with a credit check required whatever the amount. [70]"
+            }
+          ],
+          "digital": "The decision happens on platforms: consumer loans on Europace grew 11 percent in the first half. Scalable lends against securities from 3.24 percent. [73] [42]",
+          "traditional": "Overdrafts and instalment loans still sit with the bank that receives the salary. ING hit a record in consumer loans in 2025. [25]",
+          "reading": "The new rule pushes credit checks down to small amounts. That favours whoever sees the customer's spending and income in real time. App banks holding both the deposits and the card have never had a better excuse to climb to the lending rung."
+        },
+        {
+          "label": "Mortgages",
+          "figures": [
+            {
+              "value": "€1,671bn",
+              "label": "Mortgage stock, a record. New business was 59 billion euros in Q3, down 10 percent on last year after nine months. [71]",
+              "to": 1671,
+              "decimals": 0,
+              "template": "€{n}bn"
+            },
+            {
+              "value": "~4.4%",
+              "label": "Ten year mortgage rate. Banks' margins have fallen below the 2022 low. [71]",
+              "to": 4.4,
+              "decimals": 1,
+              "template": "~{n}%"
+            },
+            {
+              "value": "~50%",
+              "label": "Share of new business in Q2 2026 that went through broker platforms. [72]",
+              "to": 50,
+              "decimals": 0,
+              "template": "~{n}%"
+            }
+          ],
+          "digital": "Digital here does not mean app banks but broker platforms: Interhyp, Dr. Klein, Europace. 38.31 billion euros of loans went through Europace in the first half. [72] [73]",
+          "traditional": "The bank still lends and carries the risk. But according to KPMG, Volksbanken have weak reach among customers under 40, and most members already have their mortgage. [74]",
+          "reading": "In Germany the mortgage is a household's biggest decision, and still one made with a person. The app banks winning the deposit war are absent here; the brokers are winning. Who will connect the one who gathers the deposits with the one who lends for the home? Today nobody owns that bridge."
+        },
+        {
+          "label": "Credit cards",
+          "figures": [
+            {
+              "value": "50%",
+              "label": "People with a credit card. For debit cards it is 98 percent. [65]",
+              "to": 50,
+              "decimals": 0,
+              "template": "{n}%"
+            },
+            {
+              "value": "24% → 17%",
+              "label": "Credit cards' share of payments, 2018 to 2024. [67]"
+            },
+            {
+              "value": "10%",
+              "label": "Mobile payments' share of all payments, up 4 points in two years. [66]",
+              "to": 10,
+              "decimals": 0,
+              "template": "{n}%"
+            }
+          ],
+          "digital": "App banks issue debit cards, not credit cards, and add cashback or round ups into savings plans. Payments happen in the wallet app. [66]",
+          "traditional": "The girocard is the most common card and the cheapest for merchants. Credit cards are mostly a second card for travel and online. [67]",
+          "reading": "In Germany the credit card is a payment tool, not a credit product. The culture of carrying debt is weak, and buy now, pay later was filling the gap. The new rules reopen it. A bank that offers credit on a card without shame, as a transparent instalment product, could be the first to fill it."
+        },
+        {
+          "label": "Investing",
+          "figures": [
+            {
+              "value": "14.1m",
+              "label": "People owning shares, funds or ETFs in 2025. A record, up 2 million in a year. [76]",
+              "to": 14.1,
+              "decimals": 1,
+              "template": "{n}m"
+            },
+            {
+              "value": "5.3m",
+              "label": "People using regular savings plans. Up 1.7 million in a year. [75]",
+              "to": 5.3,
+              "decimals": 1,
+              "template": "{n}m"
+            },
+            {
+              "value": "1 Jan 2027",
+              "label": "The state backed Altersvorsorgedepot starts. [77]"
+            }
+          ],
+          "digital": "70 percent of Trade Republic customers are first time investors. Payment for order flow has been banned since 1 July 2026; it made up less than 20 percent of Trade Republic's fee income. [29] [34]",
+          "traditional": "Sparkassen brought investing inside the app with S-Neo. Each Sparkasse sets its own trade fee, between 0.95 and 1.95 euros. ING's fee income rose more than 40 percent in 2025, a record year for its investing business. [79] [24] [25]",
+          "reading": "This is the hidden front of the deposit war. With the Altersvorsorgedepot, the state will for the first time steer millions of people from the bank account to the investment account. That money will be lost as deposits and won as investment relationships. A bank that loses the deposit but wins the depot has not lost. One that loses both has.",
+          "traditionalCalc": true
+        }
+      ]
+    },
+    "front": {
+      "head": {
+        "index": "06",
+        "label": "The Trade Republic front",
+        "title": "When an investing app attacks the bank.",
+        "lede": "When Trade Republic started passing the ECB rate straight to customers in 2023, it was an investing app. Today it is a bank that calls itself the home for all your wealth. This timeline puts the attack and the responses side by side. Pick a filter."
+      },
+      "filters": {
+        "all": "All",
+        "move": "Move",
+        "response": "Response",
+        "rule": "Rule",
+        "rival": "Rival"
+      },
+      "events": [
+        {
+          "date": "January 2023",
+          "tag": "move",
+          "text": "Started passing the ECB deposit rate straight to customers.",
+          "refs": "[30]"
+        },
+        {
+          "date": "September 2025",
+          "tag": "rival",
+          "text": "Scalable Capital got a full banking licence.",
+          "refs": "[42]"
+        },
+        {
+          "date": "October 2025",
+          "tag": "move",
+          "text": "Interest paid to customers passed 2.5 billion euros.",
+          "refs": "[30]"
+        },
+        {
+          "date": "December 2025",
+          "tag": "move",
+          "text": "10 million customers and a 12.5 billion euro valuation. 70 percent of customers are first time investors.",
+          "refs": "[29]"
+        },
+        {
+          "date": "January 2026",
+          "tag": "move",
+          "text": "Got a licence for its own trading venue.",
+          "refs": "[33]"
+        },
+        {
+          "date": "April 2026",
+          "tag": "move",
+          "text": "24/7 support from real people. The goal: the long term home for customers' entire wealth.",
+          "refs": "[35] [36]"
+        },
+        {
+          "date": "April 2026",
+          "tag": "response",
+          "text": "Sparkassen launched S-Neo, investing inside their app, as a pilot.",
+          "refs": "[79]"
+        },
+        {
+          "date": "May 2026",
+          "tag": "move",
+          "text": "The biggest campaign in the company's history, fronted by Brad Pitt.",
+          "refs": "[37]"
+        },
+        {
+          "date": "May 2026",
+          "tag": "rival",
+          "text": "Chase launched in Germany with 4 percent for four months.",
+          "refs": "[44]"
+        },
+        {
+          "date": "July 2026",
+          "tag": "rule",
+          "text": "The ban on payment for order flow took effect.",
+          "refs": "[34]"
+        },
+        {
+          "date": "July 2026",
+          "tag": "response",
+          "text": "S-Neo went live at about 90 percent of Sparkassen.",
+          "refs": "[79]"
+        },
+        {
+          "date": "September 2026",
+          "tag": "rival",
+          "text": "Scalable raised its rate to 2.60 percent, moving ahead of Trade Republic.",
+          "refs": "[10] [82]"
+        },
+        {
+          "date": "September 2026",
+          "tag": "move",
+          "text": "Rate up to 2.50 percent. Investment account launched for single shareholder companies.",
+          "refs": "[31] [38]"
+        },
+        {
+          "date": "October 2026",
+          "tag": "rule",
+          "text": "The Baden Württemberg consumer centre issued a warning over interest advertising and contract terms.",
+          "refs": "[39]"
+        },
+        {
+          "date": "November 2026",
+          "tag": "response",
+          "text": "Postbank offered 3.75 percent for six months on money from other banks.",
+          "refs": "[7]"
+        },
+        {
+          "date": "January 2027",
+          "tag": "rule",
+          "text": "The Altersvorsorgedepot starts. Trade Republic is preparing to enter below rivals' prices.",
+          "refs": "[77] [34]"
+        }
+      ],
+      "cards": [
+        {
+          "title": "From hunter to hunted",
+          "text": "Trade Republic, which invented the standing rate, fell behind a rival, Scalable, for the first time in 2026.",
+          "refs": "[82] [10]"
+        },
+        {
+          "title": "The main account gap",
+          "text": "No overdraft, no joint account and no cash deposits on the current account. That is why the independent consumer site Finanztip does not recommend it as a main account.",
+          "refs": "[32]"
+        },
+        {
+          "title": "The cost of service",
+          "text": "3.3 out of 5 on Trustpilot from more than 32,900 reviews. In 85 percent of negative reviews the main complaint is unreachable support.",
+          "refs": "[40]"
+        }
+      ],
+      "reading": "The target of Trade Republic's attack is not the current account, it is the household's wealth. Interest is the bait; the investment account is the business. That is why the Sparkassen answered with S-Neo rather than a rate: not sending customers to another app to invest. Both sides approach the same question from opposite ends. Trade Republic has to close its gaps, overdraft, joint account and reliable support, to become a main account. The Sparkassen need to sell investing to 20 million app users at one clear price. Whichever closes its gap first will catch the Altersvorsorgedepot wave."
+    },
+    "story": {
+      "head": {
+        "index": "07",
+        "label": "User story",
+        "title": "Four years with Leyla and Tobias.",
+        "lede": "A couple renting in Cologne and saving to buy a flat. We follow Germany's deposit war through their wallet. Tap a year."
+      },
+      "walletLabel": "Wallet",
+      "years": [
+        {
+          "year": "2023",
+          "title": "Everything in one place",
+          "text": "Leyla has banked with her family's Sparkasse since she was sixteen. The couple's 18,000 euros of savings sit in the current account. At the end of the year the bank sends a letter with new account fees.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Sparkasse",
+              "text": "Your account plan changes from 1 January."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Did they charge a fee again this month?"
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "4 euros more a month. Whatever, moving is a pain."
+            }
+          ],
+          "wallet": [
+            "Sparkasse"
+          ],
+          "question": "As rates come back, who will be the first to tell the customer?"
+        },
+        {
+          "year": "2024",
+          "title": "The savings go travelling",
+          "text": "On a friend's tip, Tobias opens Trade Republic. He moves 10,000 euros there, earns interest and sets up a 200 euro a month ETF plan. Both salaries still land at the Sparkasse.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Trade Republic",
+              "text": "Your interest payment has arrived."
+            },
+            {
+              "kind": "system",
+              "from": "Trade Republic",
+              "text": "Your savings plan was executed, €200."
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "Half our money in an app, are you sure?"
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "It's protected, I checked."
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic"
+          ],
+          "question": "The salary is in one place, the savings in another. Which one owns the relationship?"
+        },
+        {
+          "year": "2025",
+          "title": "The promo hunter",
+          "text": "Leyla moves the rest of the savings to a direct bank paying 3.5 percent for four months. She puts a reminder in her calendar to move on when it ends.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Direct bank",
+              "text": "Welcome, your promo rate is active."
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "It's in the calendar, it ends in April."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Are we switching banks or collecting interest?"
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic",
+            "Direct bank"
+          ],
+          "question": "Who is money loyal to when it moves every four months?"
+        },
+        {
+          "year": "2026",
+          "title": "Time for a home",
+          "text": "In May Chase advertises 4 percent and Leyla moves part of the savings there. At the end of summer they find a flat. They go to the Sparkasse first for the loan, and the adviser asks for a breakdown of all their savings. The money is in four places. In the end they apply through a broker platform.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Chase",
+              "text": "Your account is open, your rate is 4% for four months."
+            },
+            {
+              "kind": "system",
+              "from": "Sparkasse adviser",
+              "text": "Please bring statements for all your accounts."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "From four banks, one by one?"
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "I uploaded them to the broker, it gathers everything."
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic",
+            "Direct bank",
+            "Chase"
+          ],
+          "question": "Who will lend for a home to a family whose money sits in four places, and looking at which picture?",
+          "source": "Chase's 4 percent promo and the brokers' share of mortgages are real. [44] [72]"
+        }
+      ],
+      "fiction": "Leyla and Tobias are fictional. Their scattered wallet belongs to a lot of German families saving today."
+    },
+    "voice": {
+      "head": {
+        "index": "08",
+        "label": "The customer's voice",
+        "title": "One side complains about fees, the other about not getting through.",
+        "lede": "Complaints come from different places in each camp. Flip the switch to see both lists."
+      },
+      "figures": [
+        {
+          "value": "46,400",
+          "label": "Complaints received by BaFin in 2025, up a third in a year. 25,700 of them about banks. [64]",
+          "to": 46400,
+          "decimals": 0,
+          "template": "{n}"
+        },
+        {
+          "value": "~1/3",
+          "label": "Share of bank complaints concerning neobanks. [64]"
+        },
+        {
+          "value": "52% · 12%",
+          "label": "People who prefer a traditional bank and a digital bank for large balances. [60]",
+          "to": 52,
+          "decimals": 0,
+          "template": "{n}% · 12%"
+        }
+      ],
+      "switch": {
+        "traditional": "Traditional",
+        "digital": "Digital"
+      },
+      "lists": {
+        "traditional": [
+          {
+            "title": "Fees keep rising",
+            "data": "22 percent of main current accounts got more expensive in a year.",
+            "refs": "[62]"
+          },
+          {
+            "title": "No interest for existing customers",
+            "data": "No Sparkasse or cooperative bank in the sample raised rates for existing customers.",
+            "refs": "[5]"
+          },
+          {
+            "title": "Branches are closing",
+            "data": "1,071 branches closed in 2025.",
+            "refs": "[12]"
+          },
+          {
+            "title": "People far from digital are left behind",
+            "data": "Older people, low earners and those with little digital experience cannot take part equally. Some banks make it hard for vulnerable people to open accounts.",
+            "refs": "[66] [81]"
+          }
+        ],
+        "digital": [
+          {
+            "title": "I can't get through",
+            "data": "Reachability and customer service are the most common topics in complaints to BaFin.",
+            "refs": "[64]"
+          },
+          {
+            "title": "Support is a bot",
+            "data": "Complaints about Trade Republic to consumer centres more than doubled in the first nine months of 2025.",
+            "refs": "[41]"
+          },
+          {
+            "title": "Moving takes months",
+            "data": "Investment account transfers can take several months. Depot transfers are also among the main topics of BaFin complaints.",
+            "refs": "[33] [64]"
+          },
+          {
+            "title": "The small print on interest",
+            "data": "In October 2026 the Baden Württemberg consumer centre warned Trade Republic over misleading interest advertising.",
+            "refs": "[39]"
+          }
+        ]
+      },
+      "reading": "Each camp's complaints mirror the other's. The traditional customer says \"you don't value me\", the digital customer says \"I can't reach you\". Oliver Wyman's finding fits right here: for big balances people still trust the traditional bank, but they move money to where the interest is. The player that offers trust and interest in the same place holds the most valuable thing in this war: the customer who stays after month four."
+    },
+    "open": {
+      "head": {
+        "index": "09",
+        "label": "Open spaces",
+        "title": "Five gaps nobody has fully filled.",
+        "lede": "Five areas no player owns end to end in the sources we scanned. Tap a gap."
+      },
+      "labels": {
+        "today": "Today",
+        "gap": "The gap",
+        "edge": "Who has the edge"
+      },
+      "items": [
+        {
+          "title": "A loyalty rate",
+          "today": "High rates go only to new customers and new money. When promos end, rates drop to between 0.60 and 2.30 percent.",
+          "gap": "A rate or loyalty product that rewards customers who stay, and grows over the years, is not common.",
+          "edge": "kale",
+          "refs": "[4] [5]"
+        },
+        {
+          "title": "Credit that sees the scattered wallet",
+          "today": "59 percent of digital bank users save at the digital bank, while 54 percent have their salary paid into a traditional bank. Half of mortgages go through brokers.",
+          "gap": "A bank product that sees a customer's savings and income across banks in one picture, and lends on that basis, is thin on the ground.",
+          "edge": "direkt",
+          "refs": "[60] [72]"
+        },
+        {
+          "title": "A main account at an app bank",
+          "today": "Trade Republic has no overdraft, joint account or cash. At N26, 30 to 40 percent of customers use it as their main bank.",
+          "gap": "An app bank combining interest and investing with all the daily functions of a salary account is not yet the norm.",
+          "edge": "app",
+          "refs": "[32] [58]"
+        },
+        {
+          "title": "The bridge from deposits to depots",
+          "today": "About half of the roughly 20 million Sparkasse app users have no investment account. The Altersvorsorgedepot starts on 1 January 2027.",
+          "gap": "There is no path yet that takes cautious savers step by step from deposits to investing, at a clear price and with human support.",
+          "edge": "kale",
+          "refs": "[80] [77]"
+        },
+        {
+          "title": "Customers far from digital",
+          "today": "1,071 branches closed in 2025. Older and low income people cannot take part equally in the shift to digital payments.",
+          "gap": "A mixed model that teaches digital and offers human help when needed is thin in areas losing branches. Crédit Agricole and Openbank are arriving with mixed models that include branches.",
+          "edge": "yeni",
+          "refs": "[12] [66] [49] [55]"
+        }
+      ],
+      "reading": "All five gaps lead to the same sentence: customers spread their money in pieces, and banks see them in pieces. In the deposit war, promo rates win a season. What wins for good is putting the pieces back into a single relationship."
+    },
+    "note": {
+      "head": {
+        "index": "10",
+        "label": "fspark9 note",
+        "title": "Four questions from the outside.",
+        "lede": "This map was built entirely from public sources, by someone reading the market from the outside. We do not know the banks' internal plans, so we leave questions rather than verdicts."
+      },
+      "questions": [
+        "When will the Sparkassen and Volksbanken make their existing customers an interest offer: before the promos force them to, or after?",
+        "The foreign banks arriving with 4 percent for four months: what will keep customers in month five?",
+        "Which of the deposit gathering app banks will be first to climb to lending, or will they leave credit to someone else?",
+        "When the Altersvorsorgedepot wave arrives, will banks losing deposits win that money back in the depot?"
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "close": {
+      "title": "Coming to Germany to gather deposits?",
+      "text": "Beyond the promo rate, let's build the product, channels and partners that keep customers after month four. fspark9 is an independent digital banking and fintech advisory working across Germany, the UK and Türkiye.",
+      "bookLabel": "Book a call",
+      "serviceLabel": "See Expansion & GTM",
+      "serviceSlug": "expansion-gtm",
+      "storyLabel": "Back to Leyla and Tobias's story"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Sources",
+        "title": "Sources"
+      },
+      "intro": "This report uses public sources only. Figures tagged \"Our calculation\" are derived from source data. \"Our view\" boxes are fspark9's own.",
+      "sourceTemplate": "Source {n}",
+      "items": [
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Finanzierungsrechnung, Private Haushalte: Geldvermögen und Verbindlichkeiten, 1 Haziran 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/809204/db358ada59efa2209f3ce8ed34563fce/472B63F073F071307366337C94F8C870/fr1d0902-data.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im vierten Quartal 2025.",
+              "href": "https://www.bundesbank.de/de/presse/pressenotizen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im zweiten Quartal 2026.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-zweiten-quartal-2026-1012260"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "inside digital, Tagesgeld-Vergleich: Wo es jetzt die meisten Zinsen gibt, Ekim 2026.",
+              "href": "https://www.inside-digital.de/news/tagesgeld-bei-der-naechste-bank-gibt-es-3-prozent-zinsen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Tagesgeld und Festgeld: Zinserhöhungen.",
+              "href": "https://www.biallo.de/geldanlage/news/tagesgeld-festgeld-zinserhoehungen/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent, Temmuz 2026.",
+              "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-lockt-mit-3-5-prozent/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Postbank: 3,75 Prozent für Neugeld, Kasım 2026.",
+              "href": "https://www.biallo.de/tagesgeld/news/postbank-tagesgeld-3-75-prozent-fuer-neugeld/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldpolitische Beschlüsse, 29 Ekim 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/959126/5e186f26f006772bbfb1bb528ff8b547/472B63F073F071307366337C94F8C870/2026-10-29-beschluesse-download.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börse Online, Ab sofort mehr Zinsen bei Trade Republic, Haziran 2026.",
+              "href": "https://www.boerse-online.de/nachrichten/aktien/ab-sofort-mehr-zinsen-bei-trade-republic-doch-lohnt-sich-das-angebot-noch-20402749.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Cash Online, EZB-Leitzinsen steigen: Diese Banken zahlen jetzt die besten Zinsen, Eylül 2026.",
+              "href": "https://www.cash-online.de/a/ezb-leitzinsen-steigen-diese-banken-zahlen-jetzt-die-besten-zinsen-725614/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, EZB pausiert trotz hohem Inflationsdruck, Ekim 2026.",
+              "href": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/ezb-pausiert-trotz-hohem-inflationsdruck"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenentwicklung im Jahr 2025.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2025-951792"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenbericht 2025.",
+              "href": "https://www.bundesbank.de/de/aufgaben/finanzaufsicht/dokumentation/bankstellenbericht-2025-1013590"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenentwicklung im Jahr 2024.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2024-945292"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, 41 Banken und Hunderte Filialen weniger.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/41-banken-weniger"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, Sparkassen treiben Digitalisierung voran, 18 Mart 2026.",
+              "href": "https://www.it-finanzmagazin.de/sparkassen-treiben-digitalisierung-und-wertpapieroffensive-voran-milliarden-fuer-zukunftsinvestitionen-241512/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "DSGV, Sparkassen-Finanzgruppe in Zahlen 2025.",
+              "href": "https://finanzbericht.dsgv.de/downloads/SFG_in_Zahlen_2025.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "inside digital, Sparkasse erhöht Kontogebühren (Barkow Consulting verisi).",
+              "href": "https://www.inside-digital.de/news/sparkasse-erhoeht-kontogebuehren-kunden-bezahlen-mehr-oder-verlieren-ihr-konto"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Jahresbericht 2025.",
+              "href": "https://www.bvr.de/p.nsf/0/22809976BD355FADC1258DE800461F99/%24FILE/260423_BVR_JB25_RZ_barr_Gesamt.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler açıklaması, 10 Mart 2026.",
+              "href": "https://www.bvr.de/p.nsf/0/8E7A97E8FD9C0539C1258DB50036E41E/$file/Final%20BVR%20PK%20M%C3%BCller-Ziegler%20Statement_10.03.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Cooperative banks generate a profit of €9.5 billion in 2025.",
+              "href": "https://www.bvr.de/Press/Press_releases/Cooperative_banks_generate_a_profit_of_Euro9_5_billion_in_2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Commerzbank, Fragen und Antworten zum Übernahmeangebot der UniCredit.",
+              "href": "https://www.commerzbank.de/konzern/was-uns-bewegt/commerzbank-als-unternehmen/2026-unicredit-position-faq.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Cash Online, Unicredit will ab 2027 die Kontrolle übernehmen, Kasım 2026.",
+              "href": "https://www.cash-online.de/a/commerzbank-aktie-unicredit-will-ab-2027-die-kontrolle-uebernehmen-729808/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ING Deutschland, Geschäftsbericht 2025.",
+              "href": "https://www.ing.de/dokumente/ueber-uns-publikationen/berichte/geschaeftsbericht-2025/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ING Deutschland, Geschäftsjahr 2025 basın bülteni, 29 Ocak 2026.",
+              "href": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/geschaeftsjahr_2025/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "dpa-AFX / Börse Online, Digitalbank Revolut will in Deutschland als Hausbank punkten.",
+              "href": "https://www.boerse-online.de/dpa-afx/digitalbank-revolut-will-in-deutschland-als-hausbank-punkten-400037.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "DKB, Zahlen und Fakten.",
+              "href": "https://www.dkb.de/ueber-uns/zahlen-fakten"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Trade Republic hat jetzt über 10 Millionen Kunden.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/trade-republic-ueberschreitet-marke-von-10-millionen-kunden"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, Secondary basın bülteni, 17 Aralık 2025.",
+              "href": "https://assets.traderepublic.com/assets/files/251217_Secondary_PressRelease_DE_DE2.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, 2,5 Milliarden Euro Zinsen ausgeschüttet, Ekim 2025.",
+              "href": "https://assets.traderepublic.com/assets/files/251015_TradeRepublic_PressRelease_Fixed_Income_DE_DE.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capitalo, Trade Republic erhöht Zinsen auf 2,50 % ab 16. September 2026.",
+              "href": "https://www.capitalo.de/anbieter/traderepublic/news/trade-republic-tagesgeld-zinsen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Neue Banken, Trade Republic Girokonto 2026.",
+              "href": "https://www.neuebanken.de/trade-republic-girokonto-2026-lohnt-sich-das-konto-der-neobank/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Neue Banken, Trade Republic im Test 2026.",
+              "href": "https://www.neuebanken.de/trade-republic/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Trade Republic unterbietet Rivalen beim Altersvorsorgedepot.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/trade-republic-unterbietet-rivalen-beim-altersvorsorgedepot"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Der Standard, Trade Republic führt Kundensupport ein, Nisan 2026.",
+              "href": "https://www.derstandard.at/story/3000000316708/trade-republic-fuehrt-kundensupport-ein"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Trade Republic reagiert auf Kritik: Neuer 24/7-Support, 21 Nisan 2026.",
+              "href": "https://www.biallo.de/depot/news/trade-republic-reagiert-auf-kritik-neuer-24-7-support-mit-echten-menschen/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, Brad Pitt kampanyası basın bülteni, 12 Mayıs 2026.",
+              "href": "https://assets.traderepublic.com/assets/files/PressRelease_Brad_Pitt_DE_DE.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Trade Republic startet Firmendepot, Eylül 2026.",
+              "href": "https://finanzwissen.de/news/trade-republic-startet-firmendepot-25-prozent-zinsen-ohne-limit-fuer-gmbhs-und-ugs/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FundResearch, Trade Republic erneut abgemahnt, 15 Ekim 2026.",
+              "href": "https://www.fundresearch.de/banken/trade-republic-erneut-abgemahnt.php"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "financer, Trade Republic Bewertung.",
+              "href": "https://financer.de/bewertung/trade-republic/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Menschen statt Chatbots: Trade Republic investiert Millionen in Kundenservice.",
+              "href": "https://t3n.de/news/?p=1738356"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Private Banking Magazin, Scalable Capital wird zur Bank.",
+              "href": "https://www.private-banking-magazin.de/nachricht-28878/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Scalable Capital: Vom Neobroker zur Bank.",
+              "href": "https://www.biallo.de/geldanlage/news/scalable-capital-vollbank-bedeutung-anleger/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Chase, Chase launches in Germany with top rate savings account, 20 Mayıs 2026.",
+              "href": "https://media.chase.com/news/chase-launches-in-germany-with-top-rate-savings-account"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, JP Morgan Chase startet in Deutschland.",
+              "href": "https://t3n.de/news/?p=1743523"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, J.P. Morgan Chase startet Attacke im deutschen Retailbankenmarkt.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/jpmorgan-chase-startet-attacke-im-deutschen-retailbankenmarkt"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 Nisan 2026.",
+              "href": "https://credit-agricole.de/en/newsroom/the-channels/group-channel/credit-agricole-savings-a-new-simple-secure-and-comprehensive-digital-savings-platform-in-germany"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Crédit Agricole wird Vollsortimenter in Deutschland.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/credit-agricole-startet-deutsche-universalbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IBS Intelligence, Crédit Agricole expands in Germany with digital bank launch and IKB acquisition.",
+              "href": "https://ibsintelligence.com/?p=576623"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BBVA, BBVA with six figure customer base in Germany with 23% of customers holding over €100,000.",
+              "href": "https://www.bbva.com/en/innovation/bbva-reaches-six-figure-customer-base-in-germany-with-23-of-customers-holding-over-100000-e/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, BBVA-Girokonto: Zinserhöhung auf 3,75 Prozent.",
+              "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-zinserhoehung/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, BBVA baut Angebot in Deutschland aus.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/bbva-baut-angebot-in-deutschland-aus"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, BBVA Deutschland, 16 Nisan 2026.",
+              "href": "https://www.it-finanzmagazin.de/?p=242836"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Santander wird Openbank.",
+              "href": "https://finanzwissen.de/news/santander-wird-openbank-was-die-umstellung-jetzt-fuer-sparer-und-anleger-bedeutet/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Openbank.",
+              "href": "https://finanzwissen.de/anbieter/openbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Revolut arbeitet bei Tagesgeldkonten mit Deutscher Bank zusammen.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/revolut-arbeitet-bei-tagesgeldkonten-mit-deutscher-bank-zusammen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "N26, 2025 sonuçları basın bülteni, 25 Haziran 2026.",
+              "href": "https://n26.com/de-de/presse/pressemitteilung/n26-erzielt-2025-bruttoertraege-von-ueber-500m-euro-einen-rohertrag-von-350m-euro-und-erreicht-erstmals-profitabilitaet-auf-gesamtjahresbasis"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "mobiFlip, N26 will für deutlich mehr Kunden zur Hausbank werden.",
+              "href": "https://www.mobiflip.de/?p=496154"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "McKinsey, Privatkundengeschäft: Digitalbanken verschärfen den Wettbewerb, 30 Eylül 2025.",
+              "href": "https://www.mckinsey.com/de/news/presse/2025-09-30-german-retail-banking-report-2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Gehalt zur Hausbank, Erspartes zur Digitalbank (Oliver Wyman, Retail Distribution 2026).",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/gehalt-zur-hausbank-erspartes-zur-digitalbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, Direktbanken auf dem Vormarsch (norisbank ve Innofact anketi), 27 Mart 2026.",
+              "href": "https://www.it-finanzmagazin.de/direktbanken-auf-dem-vormarsch-digitales-banking-wird-fuer-viele-deutsche-zur-ersten-wahl-242037/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Verivox, Steigende Kontogebühren: Jedes fünfte Girokonto wurde im letzten Jahr teurer.",
+              "href": "https://www.verivox.de/girokonto/nachrichten/steigende-kontogebuehren-jedes-fuenfte-girokonto-wurde-im-letzten-jahr-teurer-1121126/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Girokonto-Gebühren steigen: diese Banken bleiben kostenlos, 23 Şubat 2026.",
+              "href": "https://www.biallo.de/konten-karten/news/girokonto-onlinebanking-preisunterschiede-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "mobiFlip, Bafin meldet deutlich mehr Beschwerden über Banken und Versicherer.",
+              "href": "https://www.mobiflip.de/bafin-meldet-deutlich-mehr-beschwerden-ueber-banken-und-versicherer/amp/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, sunum, 17 Haziran 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/997850/d8e8acb1cf03ecba7adadb0d6031f369/472B63F073F071307366337C94F8C870/2026-06-17-zahlungsverhalten-praesentation-data.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, basın bülteni.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverkehr im Wandel: kontaktloses Zahlen und Echtzeitüberweisungen auf dem Vormarsch.",
+              "href": "https://www.bundesbank.de/de/aufgaben/themen/-zahlungsverkehr-im-wandel-kontaktloses-zahlen-und-echtzeitueberweisungen-auf-dem-vormarsch--973602"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "financer, Privatkredit Statistiken Deutschland 2026 (Bundesbank MFI faiz istatistiği).",
+              "href": "https://financer.de/kredite/privatkredit-statistiken-deutschland/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capitalo, Ratenkredit-Zinsen: 8,99 % und höchster Stand seit 23 Jahren (smava, Bundesbank verisi).",
+              "href": "https://www.capitalo.de/anbieter/capitalo/news/studie-ratenkredit-zinsen-23-jahres-hoch"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Stiftung Warentest, Verbraucherkreditrichtlinie.",
+              "href": "https://www.test.de/Verbraucherkreditrichtlinie-6337900-0/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "PwC, Baufinanzierungsstudie Q3 2026, 23 Kasım 2026.",
+              "href": "https://www.pwc.de/de/pressemitteilungen/2026/pwc-baufinanzierungsstudie-q3-2026-markt-bewegt-sich-zwischen-stabilisierung-und-neuorientierung.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Volksstimme, Schneller zum Kredit? Wie Bau-Kreditvermittler arbeiten.",
+              "href": "https://www.volksstimme.de/leben/finanzen/schneller-zum-kredit-wie-bau-kreditvermittler-arbeiten-4315738"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dr. Web, Immobilienfinanzierung: Europace im ersten Halbjahr 2026.",
+              "href": "https://www.drweb.de/immobilienfinanzierung-europace-vorzieheffekt-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "KPMG, Baufinanzierung im Umbruch: Welche Anbieter 2030 überleben.",
+              "href": "https://kpmg.com/de/de/themen/business-performance-und-resilienz/baufinanzierung-im-umbruch-welche-anbieter-2030-ueberleben.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Sparkasse.de, Rekord bei der Aktienanlage 2025 (DAI verisi).",
+              "href": "https://www.sparkasse.de/aktuelles/rekord-aktienanlage-2025.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Jüngere Anleger treiben Aktionärszahlen auf Rekordhöhe.",
+              "href": "https://www.boersen-zeitung.de/konjunktur-politik/dai-aktionaerszahlen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "extraETF, Altersvorsorgedepot.",
+              "href": "https://extraetf.com/de/wissen/altersvorsorgedepot"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Rentenversicherung, Frühstart-Rente im Bundestag beschlossen, 19 Ekim 2026.",
+              "href": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261019_fruehstartrente_faq.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "reisetopia, S-Neo Depot.",
+              "href": "https://reisetopia.de/geldanlage/depot/s-neo/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Sparkassen starten Brokerage-App S-Neo.",
+              "href": "https://t3n.de/news/s-neo-broker-sparkassen-1753733/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "vzbv, Verbraucherreport 2025: Finanzen.",
+              "href": "https://www.vzbv.de/verbraucherreport/2025/finanzen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Nordkurier, Kampf um Sparer: Trade Republic wird vom Jäger zum Gejagten.",
+              "href": "https://www.nordkurier.de/wirtschaft/kampf-um-sparer-trade-republic-wird-vom-jaeger-zum-gejagten-4481101"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Angriff auf Neobroker: So wollen die Sparkassen ihre 20 Millionen App-Nutzer zu Anlegern machen.",
+              "href": "https://t3n.de/news/sparkassen-s-neo-neobroker-trade-republic-scalable-capital-konkurrenz-1734739/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "N26 SE, Zusammengefasster Lagebericht und Konzernabschluss 2025.",
+              "href": "https://www.lobbyregister.bundestag.de/media/a2/fe/811259/N26_Financial-Report_.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "The Paypers, Crédit Agricole Deutschland taps Enfuce for Visa debit card issuing.",
+              "href": "https://thepaypers.com/fintech/news/credit-agricole-deutschland-taps-enfuce-for-visa-debit-card-issuing"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tr": {
+    "number": 8,
+    "subject": "Almanya bireysel bankacılık",
+    "hook": "Almanya'da hanelerin 3,5 trilyon eurodan fazla nakdi ve mevduatı var. Faizler geri döndü, yeni bankalar geldi ve herkes aynı parayı istiyor. Bireysel bankacılığın dijital ve geleneksel haritası.",
+    "cardLinkLabel": "Raporu okuyun",
+    "seo": {
+      "title": "Almanya bireysel bankacılık",
+      "description": "Almanya'da hanelerin 3,5 trilyon eurodan fazla nakdi ve mevduatı var. Faizler geri döndü, yeni bankalar geldi ve herkes aynı parayı istiyor. Bireysel bankacılığın dijital ve geleneksel haritası."
+    },
+    "readingLabel": "Bizim okumamız",
+    "calcLabel": "Bizim hesabımız",
+    "questionLabel": "Asıl soru",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sektör raporları",
+        "Aralık 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Sektör raporu · Aralık 2026",
+      "titleLead": "Almanya bireysel",
+      "titleCut": "bankacılık.",
+      "sub": "Hanelerin trilyonlarca eurosu hâlâ vadesiz hesapta duruyor. Bir yanda iki asırlık şube ağı, diğer yanda dört ayda bir yüzde 4 faiz vaat eden uygulamalar. Bu haritada kimin, hangi silahla, kimin parasına göz diktiğini gösteriyoruz.",
+      "figures": [
+        {
+          "value": "3,54 trilyon €",
+          "to": 3.54,
+          "decimals": 2,
+          "template": "{n} trilyon €",
+          "label": "Alman hanelerinin nakit ve mevduatı, 2025 sonu. [1]"
+        },
+        {
+          "value": "%4,25 · %1,81",
+          "to": 4.25,
+          "decimals": 2,
+          "template": "%{n} · %1,81",
+          "label": "Ekim 2026'da yeni müşteriye verilen en yüksek vadesiz mevduat faizi ve piyasa ortalaması. [4]"
+        },
+        {
+          "value": "10 milyon+",
+          "to": 10,
+          "decimals": 0,
+          "template": "{n} milyon+",
+          "label": "Trade Republic müşterisi. Platformdaki varlık 150 milyar euro. [28]"
+        },
+        {
+          "value": "16.799",
+          "to": 16799,
+          "decimals": 0,
+          "template": "{n}",
+          "label": "2025 sonunda kalan banka şubesi. Bir yılda 1.071 şube kapandı. [12]"
+        }
+      ]
+    },
+    "short": {
+      "head": {
+        "index": "01",
+        "label": "Tek ekranda harita",
+        "title": "Kısa versiyon."
+      },
+      "items": [
+        {
+          "title": "Para hâlâ kalede.",
+          "text": "Sparkasse'lerde 1.247 milyar euro, Volksbank'larda 925 milyar euro müşteri mevduatı var. Volksbank'ların mevduatının 589 milyarı vadesiz. [16] [19]"
+        },
+        {
+          "title": "Faiz geri döndü.",
+          "text": "ECB 2026'da mevduat faizini iki kez artırdı, yüzde 2'den yüzde 2,50'ye. Ekimde durdu, karar 17 Aralık'ta. [9] [10] [8]"
+        },
+        {
+          "title": "Vitrinde yüzde 4, içeride yüzde 1,8.",
+          "text": "Yeni müşteriye dört ay boyunca yüzde 4'ün üzerinde faiz veren banka sayısı arttı. Piyasa ortalaması yüzde 1,81. biallo'nun izlediği Sparkasse ve kooperatif bankaların hiçbiri mevcut müşterisinin faizini artırmadı. [4] [5]"
+        },
+        {
+          "title": "Dört yabancı banka kapıda.",
+          "text": "BBVA 2025'te, Chase Mayıs 2026'da, Crédit Agricole Nisan ve Ekim 2026'da geldi. Santander tüm Alman markalarını Openbank'a çevirdi. Hepsi kapıyı mevduatla açıyor. [53] [44] [47] [49] [54]"
+        },
+        {
+          "title": "Yatırım uygulaması banka oldu.",
+          "text": "Trade Republic 10 milyonu aşan müşterisiyle kendini \"varlığın evi\" olarak konumluyor. Scalable da tam banka lisanslı. Hedef artık işlem değil, tüm birikim. [28] [35] [42]"
+        },
+        {
+          "title": "Kredi hâlâ eski adreste.",
+          "text": "Konut kredisinin neredeyse yarısı aracı platformlardan geçiyor, tüketici kredisi faizi 23 yılın zirvesinde. Uygulama bankalarının çoğu kredi basamağına hiç çıkmadı. [72] [69]"
+        },
+        {
+          "title": "Savaş sertleşecek.",
+          "text": "Altersvorsorgedepot 1 Ocak 2027'de başlıyor, UniCredit 2027 başında Commerzbank'ın kontrolünü alıyor, yeni gelenler 2028'e kadar milyarlarca euro mevduat hedefliyor. Önümüzdeki yıllar Almanya'da mevduat savaşının en sert yılları olacak. [77] [23] [47]"
+        }
+      ],
+      "reading": "Almanya'da bireysel bankacılık artık bir ürün yarışı değil, bir mevduat yarışı. Herkes aynı kapıdan giriyor: yüksek faizle açılan bir hesap. Kazanan ilk dört ayda en çok parayı toplayan değil, dördüncü aydan sonra o parayı tutabilen olacak."
+    },
+    "map": {
+      "title": "Cephe hattı",
+      "intro": "Her daire bir oyuncu. Daire ne kadar büyükse açıkladığı müşteri ya da hesap sayısı o kadar büyük. Soldan sağa kaleden yeni gelenlere doğru gidiyoruz. Bir daireye dokunun.",
+      "camps": [
+        {
+          "key": "kale",
+          "name": "Kale",
+          "text": "Şube ağı ve yerel güven. Paranın çoğu burada."
+        },
+        {
+          "key": "ozel",
+          "name": "Büyük özel bankalar",
+          "text": "Ulusal markalar, el değiştiren sahiplik."
+        },
+        {
+          "key": "direkt",
+          "name": "Direkt bankalar",
+          "text": "Şubesiz ama yerleşik. Ücretsiz hesapla büyüdüler."
+        },
+        {
+          "key": "app",
+          "name": "Uygulama bankaları",
+          "text": "Yatırım ya da kartla başladılar, bankaya dönüştüler."
+        },
+        {
+          "key": "yeni",
+          "name": "Yabancı yeni gelenler",
+          "text": "Büyük grupların dijital bankaları. Kapıyı faizle açıyorlar."
+        }
+      ],
+      "players": [
+        {
+          "key": "sparkassen",
+          "name": "Sparkassen",
+          "camp": "kale",
+          "size": 53.2,
+          "label": "53,2 milyon cari hesap",
+          "refs": "[17]",
+          "line": "2025'te mevduat 29,3 milyar euro arttı. Nisan 2026'dan beri uygulamada kendi yatırım ürünü S-Neo var. [16] [79]"
+        },
+        {
+          "key": "volksbanken-raiffeisenbanken",
+          "name": "Volksbanken Raiffeisenbanken",
+          "camp": "kale",
+          "size": 30.0,
+          "label": "30 milyon müşteri",
+          "refs": "[21]",
+          "line": "Mevduatta pazar payı yüzde 18,6 ve sabit. Büyümeyi vadesiz hesaplar taşıdı. [20]"
+        },
+        {
+          "key": "commerzbank",
+          "name": "Commerzbank",
+          "camp": "ozel",
+          "size": 10.0,
+          "label": "10 milyonun üzerinde bireysel müşteri",
+          "refs": "[22]",
+          "line": "UniCredit kontrolü 2027 başında almayı planlıyor. [23]"
+        },
+        {
+          "key": "deutsche-bank-ve-postbank",
+          "name": "Deutsche Bank ve Postbank",
+          "camp": "ozel",
+          "size": null,
+          "label": "Bu raporda sayı yok",
+          "refs": "",
+          "line": "2025'te 114 klasik şube kapattı. Postbank Aralık'ta yeni paraya altı ay yüzde 3,75 veriyor. [15] [7]"
+        },
+        {
+          "key": "ing-deutschland",
+          "name": "ING Deutschland",
+          "camp": "direkt",
+          "size": 9.0,
+          "label": "9 milyonun üzerinde müşteri",
+          "refs": "[26]",
+          "line": "159 milyar euro müşteri mevduatı. Komisyon geliri bir yılda 504'ten 715 milyon euroya çıktı. [24]"
+        },
+        {
+          "key": "dkb",
+          "name": "DKB",
+          "camp": "direkt",
+          "size": 5.9,
+          "label": "5,9 milyon müşteri",
+          "refs": "[27]",
+          "line": "Kasım 2026'dan itibaren mevcut müşteriler dahil yüzde 4 kampanya. [4]"
+        },
+        {
+          "key": "trade-republic",
+          "name": "Trade Republic",
+          "camp": "app",
+          "size": 10.0,
+          "label": "10 milyonun üzerinde müşteri, Avrupa",
+          "refs": "[28]",
+          "line": "ECB faizini 2023'ten beri müşteriye aynen veriyor. Bugün yüzde 2,50. [30] [31]"
+        },
+        {
+          "key": "n26",
+          "name": "N26",
+          "camp": "app",
+          "size": 6.0,
+          "label": "Yaklaşık 6 milyon gelir getiren müşteri, Avrupa",
+          "refs": "[58]",
+          "line": "2025 ilk kârlı yılı. Almanya'daki müşterilerin yüzde 30 ile 40'ı N26'yı ana banka olarak kullanıyor. [57] [58]"
+        },
+        {
+          "key": "revolut",
+          "name": "Revolut",
+          "camp": "app",
+          "size": 3.0,
+          "label": "3 milyonun üzerinde müşteri, Almanya",
+          "refs": "[56]",
+          "line": "Yeni müşteriye dört ay yüzde 4,25. Vadesiz mevduat hesabındaki para Deutsche Bank'ta emanet tutuluyor. [4] [56]"
+        },
+        {
+          "key": "scalable-capital",
+          "name": "Scalable Capital",
+          "camp": "app",
+          "size": null,
+          "label": "Almanya sayısı açıklanmadı",
+          "refs": "",
+          "line": "Eylül 2025'te tam banka lisansı aldı. Vadesiz mevduatta yüzde 2,60 veriyor. [42] [10]",
+          "newcomer": true
+        },
+        {
+          "key": "openbank-eski-santander",
+          "name": "Openbank (eski Santander)",
+          "camp": "yeni",
+          "size": 3.1,
+          "label": "3,1 milyon müşteri",
+          "refs": "[54]",
+          "line": "Eylül 2026'dan beri dokuz Santander ürünü Openbank adıyla satılıyor. 119 şubesi var. [54] [55]",
+          "newcomer": true
+        },
+        {
+          "key": "cr-dit-agricole-deutschland",
+          "name": "Crédit Agricole Deutschland",
+          "camp": "yeni",
+          "size": 1.0,
+          "label": "Yaklaşık 1 milyon, hedef 2028'e kadar 2 milyon",
+          "refs": "[48]",
+          "line": "2028'e kadar Almanya'da 30 milyar euroya varan mevduat potansiyeli hedefliyor. [47]",
+          "newcomer": true,
+          "calc": true,
+          "calcNote": "Banka müşteri sayısını iki katına çıkarıp 2 milyona ulaştırmayı hedefliyor. [48]"
+        },
+        {
+          "key": "bbva",
+          "name": "BBVA",
+          "camp": "yeni",
+          "size": 0.2,
+          "label": "Altı haneli müşteri",
+          "refs": "[50]",
+          "line": "Müşterilerinin yüzde 23'ünün hesabında 100.000 eurodan fazla var. [50]",
+          "newcomer": true
+        },
+        {
+          "key": "chase",
+          "name": "Chase",
+          "camp": "yeni",
+          "size": null,
+          "label": "Sayı açıklanmadı",
+          "refs": "",
+          "line": "Mayıs 2026'da yalnızca vadesiz mevduat hesabıyla ve yüzde 4 faizle açıldı. [44] [45]",
+          "newcomer": true
+        }
+      ],
+      "newButton": "Sadece yeni gelenler",
+      "newLine": "On sekiz ayda beş oyuncu ya kapıdan girdi ya da kimlik değiştirdi. Beşinin de ilk ürünü faiz veren bir hesap.",
+      "columns": {
+        "player": "Oyuncu",
+        "camp": "Kamp",
+        "label": "Sayı",
+        "line": "Not"
+      }
+    },
+    "photo": {
+      "head": {
+        "index": "02",
+        "label": "Pazarın fotoğrafı",
+        "title": "Daha az banka, daha az şube, daha çok para.",
+        "lede": "Almanya hâlâ dünyanın en kalabalık bankacılık pazarlarından biri. Ama on yılda banka sayısı üçte bir azaldı ve şube kapanışı hızlanıyor."
+      },
+      "series": {
+        "banks": "Banka sayısı",
+        "branches": "Şube sayısı"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "refs": "[13]",
+          "banks": 1960,
+          "banksText": "1.960"
+        },
+        {
+          "year": 2020,
+          "refs": "[13]",
+          "banks": 1679,
+          "banksText": "1.679"
+        },
+        {
+          "year": 2023,
+          "refs": "[14]",
+          "branches": 19501,
+          "branchesText": "19.501"
+        },
+        {
+          "year": 2024,
+          "refs": "[13] [14]",
+          "banks": 1368,
+          "banksText": "1.368",
+          "branches": 17870,
+          "branchesText": "17.870"
+        },
+        {
+          "year": 2025,
+          "refs": "[13] [12]",
+          "banks": 1327,
+          "banksText": "1.327",
+          "branches": 16799,
+          "branchesText": "16.799"
+        }
+      ],
+      "chartNote": "Banka sayısına hukuken bağımsız olmayan yapı tasarruf sandıkları da dahil.",
+      "chartRefs": "[13] [12] [14]",
+      "pillars": [
+        {
+          "title": "Sparkassen",
+          "rows": [
+            "342 banka (Haziran 2026'da 339)",
+            "1.247 milyar euro müşteri mevduatı",
+            "53,2 milyon cari hesap"
+          ],
+          "refs": "[17] [16]"
+        },
+        {
+          "title": "Volksbanken Raiffeisenbanken",
+          "rows": [
+            "646 banka",
+            "925 milyar euro müşteri mevduatı",
+            "30 milyon müşteri, 17,5 milyon ortak"
+          ],
+          "refs": "[19] [21]"
+        },
+        {
+          "title": "Özel ve direkt bankalar",
+          "rows": [
+            "Commerzbank 10 milyonun üzerinde bireysel müşteri",
+            "ING Deutschland 159 milyar euro mevduat",
+            "DKB 5,9 milyon müşteri"
+          ],
+          "refs": "[22] [24] [27]"
+        }
+      ],
+      "figures": [
+        {
+          "value": "%37",
+          "to": 37,
+          "decimals": 0,
+          "template": "%{n}",
+          "label": "On yılda kapanan ya da birleşen kooperatif banka oranı: 1.027'den 647'ye. [15]"
+        },
+        {
+          "value": "+63 milyar €",
+          "to": 63,
+          "decimals": 0,
+          "template": "+{n} milyar €",
+          "label": "Hanelerin 2025'in son çeyreğinde nakit ve vadesiz mevduata eklediği para. [2]"
+        },
+        {
+          "value": "%45",
+          "to": 45,
+          "decimals": 0,
+          "template": "%{n}",
+          "label": "Yeni açılan cari hesapların neobanka ya da direkt bankada açılan payı. On yıl önce yüzde 12'ydi. [59]"
+        }
+      ],
+      "reading": "Almanya'da banka azalıyor ama para azalmıyor. Haneler likit kalmayı seviyor: faiz yükselirken bile son çeyrekte vadesiz hesaplara 63 milyar euro daha koydular. Bu, yeni gelenlerin neden kapıyı faizle çaldığını açıklıyor. Masada çok büyük, çok tembel ve çok ucuz bir para yığını var."
+    },
+    "war": {
+      "head": {
+        "index": "03",
+        "label": "Mevduat savaşı",
+        "title": "Herkes aynı parayı istiyor.",
+        "lede": "Faizler 2026'da yeniden yükselmeye başladı. Yeni gelenler bunu fırsat bildi, yerleşik bankalar ise mevcut müşteriye faiz vermemeyi seçti. Aradaki fark, Almanya'nın en büyük ve en sessiz kavgası."
+      },
+      "rates": [
+        {
+          "date": "11 Haziran 2026",
+          "text": "ECB mevduat faizini yüzde 2'den 2,25'e çıkardı.",
+          "refs": "[9]"
+        },
+        {
+          "date": "16 Eylül 2026",
+          "text": "İkinci artış: yüzde 2,50.",
+          "refs": "[10]"
+        },
+        {
+          "date": "29 Ekim 2026",
+          "text": "ECB durdu. Euro bölgesinde enflasyon Eylülde yüzde 3,8.",
+          "refs": "[8] [11]"
+        },
+        {
+          "date": "17 Aralık 2026",
+          "text": "Yılın son kararı.",
+          "refs": ""
+        }
+      ],
+      "bars": {
+        "title": "Vitrin ve vitrin arkası",
+        "button": "Kampanya bitince",
+        "afterLabel": "kampanya sonrası",
+        "refLines": [
+          "ECB yüzde 2,50",
+          "Trade Republic yüzde 2,50",
+          "Piyasa ortalaması yüzde 1,81"
+        ],
+        "rows": [
+          {
+            "bank": "Revolut",
+            "promo": 4.25,
+            "promoText": "%4,25",
+            "after": 2.25,
+            "afterText": "%2,25",
+            "term": "4 ay, 25.000 €'ya kadar",
+            "refs": "[4]",
+            "afterQual": "ilk 5.000 € için",
+            "afterNote": "5.000 € üstü için %1,25",
+            "afterNoteRefs": "[4]"
+          },
+          {
+            "bank": "Bigbank",
+            "promo": 4.05,
+            "promoText": "%4,05",
+            "after": 2.25,
+            "afterText": "%2,25",
+            "term": "4 ay",
+            "refs": "[6]"
+          },
+          {
+            "bank": "Chase",
+            "promo": 4.0,
+            "promoText": "%4,00",
+            "after": 2.0,
+            "afterText": "%2,00",
+            "term": "4 ay",
+            "refs": "[6]"
+          },
+          {
+            "bank": "DKB",
+            "promo": 4.0,
+            "promoText": "%4,00",
+            "after": 1.0,
+            "afterText": "%1,00",
+            "term": "Kasım 2026 ile Şubat 2027 arası, mevcut müşteri dahil",
+            "refs": "[4]"
+          },
+          {
+            "bank": "BBVA",
+            "sub": "cari hesap",
+            "promo": 3.5,
+            "promoText": "%3,50",
+            "after": 2.25,
+            "afterText": "%2,25",
+            "term": "6 ay",
+            "refs": "[6]"
+          },
+          {
+            "bank": "Postbank",
+            "promo": 3.2,
+            "promoText": "%3,20",
+            "after": 0.75,
+            "afterText": "%0,75",
+            "term": "kampanya süresi",
+            "refs": "[6]"
+          }
+        ],
+        "notes": [
+          "Kampanya bittikten sonra faizler yüzde 0,60 ile 2,30 arasına iniyor. [4]",
+          "Rakamlar Temmuz ve Ekim 2026 ilanlarından. Postbank Kasım 2026'da yeni paraya altı ay yüzde 3,75'lik ayrı bir kampanya açtı. [6] [7]"
+        ]
+      },
+      "calc": {
+        "title": "Sadakatin bedeli",
+        "intro": "20.000 euronuz var. Bir yıl boyunca dört farklı davranış, dört farklı sonuç.",
+        "amountLabel": "Tutar",
+        "rows": [
+          {
+            "label": "Cari hesapta bırak",
+            "rate": 0.0,
+            "rateText": "%0,00",
+            "note": "Faiz vermeyen bir cari hesap varsayıldı.",
+            "refs": ""
+          },
+          {
+            "label": "Bankanın ortalama vadesiz mevduatı",
+            "rate": 1.81,
+            "rateText": "%1,81",
+            "note": "Ekim 2026 piyasa ortalaması.",
+            "refs": "[4]"
+          },
+          {
+            "label": "Uygulama bankasına taşı",
+            "rate": 2.5,
+            "rateText": "%2,50",
+            "note": "Trade Republic'in Eylül 2026'dan beri verdiği oran.",
+            "refs": "[31]"
+          },
+          {
+            "label": "Her dört ayda bir kampanya değiştir",
+            "rate": 4.0,
+            "rateText": "%4,00",
+            "note": "Üç ayrı dört aylık kampanya, her biri yüzde 4.",
+            "refs": "[4] [6]"
+          }
+        ],
+        "warn": "Dikkat: kampanyaların çoğu 25.000 euroyla sınırlı. [4] [48]",
+        "notes": [
+          "Vergi, kampanya şartları ve hesap açma zahmeti hariç. Bizim hesabımız.",
+          "20.000 euroda sadakatin yıllık bedeli 800 euroya kadar çıkıyor. Bankalar bu farkın müşterinin üşengeçliğinde kaldığını biliyor."
+        ]
+      },
+      "weaponsTitle": "Kim, hangi silahla",
+      "weapons": [
+        {
+          "title": "Kampanya faizi",
+          "text": "Chase, Revolut, Bigbank, Openbank: dört ay yüzde 4 ve üstü. Crédit Agricole: dört ay yüzde 4,1, 25.000 euroya kadar.",
+          "refs": "[4] [48]"
+        },
+        {
+          "title": "Kalıcı faiz",
+          "text": "Trade Republic ECB faizini aynen veriyor, Scalable bir adım önde: yüzde 2,60. Trade Republic 2023'ten beri müşterisine 2,5 milyar euro faiz ödedi.",
+          "refs": "[10] [30]"
+        },
+        {
+          "title": "Faiz veren cari hesap",
+          "text": "BBVA 15 Eylül 2026'dan beri yeni müşterinin cari hesabına yüzde 3,75 veriyor. Ayrı bir mevduat hesabı yok.",
+          "refs": "[51]"
+        },
+        {
+          "title": "Mevcut müşteriyi de katmak",
+          "text": "DKB Kasım 2026'dan Şubat 2027'ye mevcut müşterileri de yüzde 4'e dahil etti. Şartı başka bankadan para getirmek.",
+          "refs": "[4]"
+        },
+        {
+          "title": "Yeni para",
+          "text": "Postbank yüzde 3,75'i sadece Kasım'da başka yerde duran paraya veriyor. Yerleşik banka da artık kendi müşterisine değil, rakibin parasına teklif yapıyor.",
+          "refs": "[7]"
+        }
+      ],
+      "whyTitle": "Savaş neden sertleşecek",
+      "why": [
+        {
+          "title": "Faiz yukarı döndü.",
+          "text": "ECB 2026'da iki kez artırdı ve enflasyon hedefin üzerinde. Faiz yükseldikçe vitrin ile vitrin arkası arasındaki fark büyüyor ve fark büyüdükçe para yer değiştiriyor.",
+          "refs": "[9] [10] [11]"
+        },
+        {
+          "title": "Yeni gelenlerin bilançosu mevduat istiyor.",
+          "text": "Crédit Agricole 2028'e kadar 30 milyar euroya varan mevduat potansiyeli hedefliyor. Chase 2028'e kadar, BBVA 2027'de tam ürün yelpazesi vaat ediyor. Bu bankalar kâr için değil, ölçek için faiz ödüyor.",
+          "refs": "[47] [46] [52]"
+        },
+        {
+          "title": "Uygulama bankaları faizi kalıcı yaptı.",
+          "text": "Trade Republic ve Scalable kampanya yapmıyor, ECB oranını herkese veriyor. Bu, kampanya bittiğinde paranın gideceği bir liman yaratıyor.",
+          "refs": "[30] [10]"
+        },
+        {
+          "title": "Para depoya akıyor.",
+          "text": "Altersvorsorgedepot 1 Ocak 2027'de başlıyor. Çocuklar için Frühstart-Rente Ekim'de yasalaştı. Yatırım planı kullanan kişi bir yılda 1,7 milyon artıp 5,3 milyona çıktı. Her euro depoya giderken bir bankanın mevduatından çıkıyor.",
+          "refs": "[77] [78] [75]"
+        },
+        {
+          "title": "Büyük bir özel banka el değiştiriyor.",
+          "text": "UniCredit 2027 başında Commerzbank'ın kontrolünü alacak. Commerzbank'ın 10 milyonun üzerinde bireysel müşterisi var. Entegrasyon yılları rakipler için bir pencere.",
+          "refs": "[23] [22]"
+        },
+        {
+          "title": "Kredi tarafı pahalı ve sıkı.",
+          "text": "Tüketici kredisi faizi 23 yılın zirvesinde, konut kredisinde bankaların marjı 2022'nin dibinin altına indi ve 20 Kasım 2026'dan beri \"şimdi al, sonra öde\" de kredi kurallarına tabi. Krediden kolay para kazanılamıyorsa, kavga ucuz mevduat ve komisyon için verilir.",
+          "refs": "[69] [71] [70]"
+        }
+      ],
+      "reading": "Önümüzdeki iki üç yıl Almanya'da mevduat savaşının en sert yılları olacak. Masada 3,5 trilyon euro var ve bunun büyük kısmı yıllardır neredeyse faizsiz duran, kimsenin teklif götürmediği para. Yeni gelenler bu parayı kampanya faiziyle, uygulama bankaları kalıcı faiz ve yatırımla, yerleşik bankalar ise ancak \"yeni para\" kampanyalarıyla istiyor. Ama kampanya parası sıcak paradır: dört ay sonra bir sonraki teklife gider. Bu yüzden asıl savaş faiz oranında değil, dördüncü aydan sonra müşteriyi tutacak şeyde: maaşın yattığı hesap, kart, yatırım planı ve en sonunda kredi. Mevduatı toplayıp krediye çeviremeyen her oyuncu, başkasının bilançosu için para taşıyan bir vitrin olarak kalır. Yerleşik bankaların en büyük riski ise faiz ödemek zorunda kalmak değil, mevcut müşteriye hiç teklif yapmadan beklemek. Sessiz kalan kale, kapısını açık bırakmış olur."
+    },
+    "camps": {
+      "head": {
+        "index": "04",
+        "label": "Kim nerede duruyor",
+        "title": "Herkes hesap açıyor. Kredi basamağına çıkan az.",
+        "lede": "Beş kampı tek tek açtık. Altta bir merdiven var: hesabın ilk basamağından konut kredisinin son basamağına kadar kim nereye çıkabiliyor."
+      },
+      "tabs": [
+        {
+          "key": "kale",
+          "definition": "Şube ağı, yerel güven ve devasa vadesiz mevduat.",
+          "players": [
+            {
+              "name": "Sparkassen",
+              "text": "1.247 milyar euro mevduat, 2025'te 29,3 milyar artış. 53,2 milyon cari hesap. 2005'ten bu yana komisyon geliri yüzde 101 arttı, hesap başına yılda 235 euroyu geçiyor. Uygulama kullanıcısı yaklaşık 20 milyon, yarısının yatırım hesabı yok.",
+              "refs": "[16] [17] [18] [80]"
+            },
+            {
+              "name": "Volksbanken Raiffeisenbanken",
+              "text": "925 milyar euro mevduat, bunun 589 milyarı vadesiz ve vadesiz kısım yüzde 6,4 büyüdü. Mevduat pazar payı yüzde 18,6. 6.813 banka noktası, 17,5 milyon ortak.",
+              "refs": "[19] [20]"
+            }
+          ],
+          "reading": "Kalenin silahı hâlâ çok güçlü: insanlar maaşını, kartını ve büyük birikimini buraya emanet ediyor. Ama kale fiyatı yerelde, tek tek belirliyor. Aynı markanın bir şehirde 0,95, diğerinde 1,95 euroya işlem yaptırdığı bir dünyada, dijital rakiple tek bir fiyatla savaşmak zor. Kalenin en büyük kozu 20 milyon uygulama kullanıcısı. Bu kullanıcılara yatırım ve faiz teklifini ilk yapan kale, kapıyı kapatabilir. [79]"
+        },
+        {
+          "key": "ozel",
+          "definition": "Ulusal markalar. Şube kapatıyorlar, sahiplik değişiyor.",
+          "players": [
+            {
+              "name": "Deutsche Bank ve Postbank",
+              "text": "Deutsche Bank 2025'te 114 klasik şube kapattı. Postbank Kasım 2026'da yalnızca yeni paraya altı ay yüzde 3,75 açtı.",
+              "refs": "[15] [7]"
+            },
+            {
+              "name": "Commerzbank",
+              "text": "10 milyonun üzerinde bireysel müşteri. UniCredit gerekli onayları Kasım sonuna kadar almayı, kontrolü 2027 başında devralmayı planlıyor.",
+              "refs": "[22] [23]"
+            }
+          ],
+          "reading": "Büyük özel bankalar şube kapatırken mevduatı tutmak için \"yeni para\" kampanyasına sığınıyor. Bu, kendi sadık müşterisine değil rakibin müşterisine faiz vermek demek. Commerzbank'ın el değiştirmesi ise bireysel tarafta 10 milyonun üzerinde müşteri için bir belirsizlik dönemi açıyor. Bu dönemde hızlı davranan dijital rakipler kalıcı müşteri kazanabilir."
+        },
+        {
+          "key": "direkt",
+          "definition": "Şubesiz ama yerleşik. Ücretsiz hesapla büyüdüler, şimdi komisyonla büyüyorlar.",
+          "players": [
+            {
+              "name": "ING Deutschland",
+              "text": "9 milyonun üzerinde müşteri, 2,9 milyon mobil ana banka müşterisi. 159 milyar euro mevduat. 2025'te yatırım, konut kredisi ve tüketici kredisinde rekor. Komisyon geliri 504'ten 715 milyon euroya çıktı.",
+              "refs": "[26] [25] [24]"
+            },
+            {
+              "name": "DKB",
+              "text": "5,9 milyon müşteri. Kasım 2026'dan itibaren mevcut müşteriler dahil yüzde 4 faiz, şartı başka bankadan para getirmek. Normal faizi yüzde 1.",
+              "refs": "[27] [4]"
+            },
+            {
+              "name": "comdirect ve Consorsbank",
+              "text": "Yeni müşteriye vadesiz mevduatta yüzde 3,75 ve 3,80.",
+              "refs": "[4]"
+            }
+          ],
+          "reading": "Direkt bankalar, uygulama bankalarının bugün çıkmaya çalıştığı merdiveni çoktan tırmandı: hesap, yatırım, konut kredisi, tüketici kredisi. ING'nin komisyon gelirindeki sıçrama, mevduatın tek başına yetmediğini ve parayı yatırıma çevirebilenin kazandığını gösteriyor. Bu kampın sorunu, artık \"ücretsiz hesap\" mesajının herkeste olması."
+        },
+        {
+          "key": "app",
+          "definition": "Yatırım ya da kartla başladılar, banka lisansı aldılar, şimdi ana hesap olmak istiyorlar.",
+          "players": [
+            {
+              "name": "Trade Republic",
+              "text": "10 milyonun üzerinde müşteri, 150 milyar euro varlık, 12,5 milyar euro değerleme. Müşterilerin yüzde 70'i ilk kez yatırım yapıyor. Cari hesapta yüzde 2,50, ama kredili mevduat hesabı, ortak hesap ve nakit yatırma yok.",
+              "refs": "[28] [29] [31] [32]"
+            },
+            {
+              "name": "Scalable Capital",
+              "text": "Eylül 2025'te tam banka lisansı. Yatırım karşılığı 1.000 ile 100.000 euro arası kredi, yüzde 3,24 ve 4,24. Vadesiz mevduatta yüzde 2,60. Cari hesabı henüz yok.",
+              "refs": "[42] [10] [43]"
+            },
+            {
+              "name": "N26",
+              "text": "2025'te 501,6 milyon euro brüt gelir ve ilk tam kârlı yıl. Yaklaşık 6 milyon gelir getiren müşteri. Almanya'da müşterilerin yüzde 30 ile 40'ı ana banka olarak kullanıyor.",
+              "refs": "[57] [58]"
+            },
+            {
+              "name": "Revolut",
+              "text": "Almanya'da 3 milyonun üzerinde müşteri ve Alman IBAN'ı. Vadesiz mevduat hesabının parası artık Deutsche Bank'ta emanet tutuluyor ve banka bunu Alman mevduat güvencesiyle pazarlıyor.",
+              "refs": "[56]"
+            }
+          ],
+          "reading": "Bu kamp parayı topluyor ama büyük kısmını kendi kredisine çevirmiyor. Trade Republic'in eksik listesi aslında bir yol haritası: kredili mevduat hesabı, ortak hesap, nakit. Bunlar gelene kadar müşteri maaşını büyük ihtimalle kalede tutacak. Revolut'un Alman mevduat güvencesine geçmesi de bir itiraf: Alman müşteri faizden önce güvence soruyor."
+        },
+        {
+          "key": "yeni",
+          "definition": "Büyük grupların dijital bankaları. Kapıyı mevduatla açtılar, arkasından tam bankacılık getireceklerini söylüyorlar.",
+          "players": [
+            {
+              "name": "BBVA",
+              "text": "Haziran 2025'te faiz veren cari hesapla geldi, altı haneli müşteriye ulaştı. Müşterilerinin yüzde 23'ünün hesabında 100.000 eurodan fazla var. 2027'de tam ürün yelpazesi hedefliyor.",
+              "refs": "[53] [50] [52]"
+            },
+            {
+              "name": "Chase",
+              "text": "20 Mayıs 2026'da yalnızca vadesiz mevduatla açıldı, dört ay yüzde 4. İngiltere'de 2021'den beri 3 milyonun üzerinde müşteri topladı. 2028'e kadar kapsamlı ürün yelpazesi.",
+              "refs": "[44] [45] [46]"
+            },
+            {
+              "name": "Crédit Agricole Deutschland",
+              "text": "Nisan 2026'da mevduat platformu, Ekim sonunda cari hesap ve Visa banka kartıyla tam banka. Creditplus'ı içine aldı: yaklaşık 600 çalışan, 20 şube. 2027'den itibaren yatırım ve daha geniş kredi ürünleri.",
+              "refs": "[47] [49] [85]"
+            },
+            {
+              "name": "Openbank",
+              "text": "Santander Consumer Bank Mayıs 2026'da Openbank Deutschland oldu, Eylülde dokuz ürün yeni adla. 3,1 milyon müşteri, 119 şube. Yeni müşteriye dört ay yüzde 4,01.",
+              "refs": "[54] [55] [4]"
+            }
+          ],
+          "reading": "Bu kampın sabrı ve parası var. BBVA'nın müşterilerinin dörtte birine yakınının 100.000 euro üzerinde bakiye tutması, yeni gelenlerin küçük birikimciyi değil varlıklı tasarrufçuyu çektiğini gösteriyor. Crédit Agricole ve Openbank ise \"sadece dijital\" değil, şubeyle karışık bir model kuruyor. Almanya'da güvenin hâlâ fiziki bir adresi olduğunu biliyorlar."
+        }
+      ],
+      "ladder": {
+        "title": "Kim hangi basamağa çıkıyor",
+        "intro": "Bir oyuncu seçin. Yanan basamak kaynakla doğrulanmış bir ürün. Kesik çizgili basamak açıklanmış bir plan.",
+        "rungs": [
+          "Cari hesap",
+          "Faiz",
+          "Kart",
+          "Yatırım",
+          "Tüketici kredisi",
+          "Konut kredisi"
+        ],
+        "players": [
+          {
+            "name": "Sparkasse",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "y"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              "S-Neo",
+              null,
+              null
+            ],
+            "refs": [
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]",
+              "[17] [79]"
+            ]
+          },
+          {
+            "name": "ING Deutschland",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "y"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]",
+              "[25] [4]"
+            ]
+          },
+          {
+            "name": "Trade Republic",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "n",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "[31] [32] [28]",
+              "",
+              ""
+            ]
+          },
+          {
+            "name": "Scalable Capital",
+            "steps": [
+              "n",
+              "y",
+              "n",
+              "y",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              "yatırım karşılığı",
+              null
+            ],
+            "refs": [
+              "",
+              "[43] [10] [42]",
+              "",
+              "[43] [10] [42]",
+              "[43] [10] [42]",
+              ""
+            ]
+          },
+          {
+            "name": "N26",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "y",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[58]",
+              "[83] [84]",
+              "[58]",
+              "[83] [84]",
+              "[83] [84]",
+              ""
+            ]
+          },
+          {
+            "name": "BBVA",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "n",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "refs": [
+              "[51] [53] [52]",
+              "[51] [53] [52]",
+              "[51] [53] [52]",
+              "",
+              "[51] [53] [52]",
+              ""
+            ]
+          },
+          {
+            "name": "Crédit Agricole Deutschland",
+            "steps": [
+              "y",
+              "y",
+              "y",
+              "p",
+              "y",
+              "n"
+            ],
+            "notes": [
+              null,
+              null,
+              null,
+              "2027",
+              "Creditplus",
+              null
+            ],
+            "refs": [
+              "[49] [47] [85]",
+              "[49] [47] [85]",
+              "[49] [47] [85]",
+              "[49]",
+              "[49] [47] [85]",
+              ""
+            ]
+          },
+          {
+            "name": "Chase",
+            "steps": [
+              "p",
+              "y",
+              "p",
+              "p",
+              "p",
+              "n"
+            ],
+            "notes": [
+              "2028'e kadar",
+              null,
+              "2028'e kadar",
+              "2028'e kadar",
+              "2028'e kadar",
+              null
+            ],
+            "refs": [
+              "[46]",
+              "[44]",
+              "[46]",
+              "[46]",
+              "[46]",
+              ""
+            ]
+          }
+        ],
+        "always": "Seçtiğiniz oyuncu ne olursa olsun, yeni gelenlerin neredeyse hiçbiri konut kredisi basamağına çıkmıyor. Hane bilançosunun en büyük kalemi hâlâ eski adreste."
+      }
+    },
+    "products": {
+      "head": {
+        "index": "05",
+        "label": "Ürünler yakından",
+        "title": "Dijital hesabı aldı. Ev kredisi hâlâ insan işi.",
+        "lede": "Altı ürünü tek tek açtık. Her sekmede o ürünün büyüklüğü, dijital ile geleneksel arasındaki çizgi ve bizim notumuz var."
+      },
+      "digitalLabel": "Dijital ne yapıyor",
+      "traditionalLabel": "Geleneksel ne yapıyor",
+      "tabs": [
+        {
+          "label": "Hesap ve kart",
+          "figures": [
+            {
+              "value": "%98",
+              "label": "Banka kartı olanlar. Girocard sahipliği yüzde 90. [65]",
+              "to": 98,
+              "decimals": 0,
+              "template": "%{n}"
+            },
+            {
+              "value": "%55",
+              "label": "2025'te ilk kez alışverişlerin yarısından fazlası nakitsiz ödendi. [66]",
+              "to": 55,
+              "decimals": 0,
+              "template": "%{n}"
+            },
+            {
+              "value": "%22",
+              "label": "Son 12 ayda ücreti artan ana cari hesap oranı. Ankete katılanların yüzde 80'i hesabı için ücret ödüyor. [62]",
+              "to": 22,
+              "decimals": 0,
+              "template": "%{n}"
+            }
+          ],
+          "digital": "Yeni hesapların yüzde 45'i neobanka ya da direkt bankada açılıyor. Maaş hesabını direkt bankada tutanlar yüzde 29,8'e çıktı. Ücretsiz hesap, faiz ve geri ödeme ile kazanıyorlar. [59] [61]",
+          "traditional": "Ücret artırıyor. Sparkasse'lerde komisyon geliri 2005'ten bu yana iki katına çıktı. Ama maaş hâlâ çoğunlukla burada: dijital banka kullananların yüzde 54'ü maaşını klasik bankasına yatırıyor. [18] [60]",
+          "reading": "Cari hesap artık tek başına para kazandıran ürün değil, kapıdaki anahtar. Maaşın yattığı yer kim olursa, kartı, kredisi ve ilk teklifi o yapar. Yerleşik bankalar ücret artırarak bugünü kurtarıyor ama yarının anahtarını elden çıkarıyor."
+        },
+        {
+          "label": "Mevduat",
+          "figures": [
+            {
+              "value": "516 milyar €",
+              "label": "Hanelerin elindeki nakit, 2025 sonu. [1]",
+              "to": 516,
+              "decimals": 0,
+              "template": "{n} milyar €"
+            },
+            {
+              "value": "%1,81",
+              "label": "Vadesiz mevduat ortalaması, Eylül sonu. [4]",
+              "to": 1.81,
+              "decimals": 2,
+              "template": "%{n}"
+            },
+            {
+              "value": "2,5 milyar €",
+              "label": "Trade Republic'in 2023'ten beri müşterilerine ödediği faiz. [30]",
+              "to": 2.5,
+              "decimals": 1,
+              "template": "{n} milyar €"
+            }
+          ],
+          "digital": "ECB oranını herkese veren kalıcı faiz ya da dört aylık yüzde 4 kampanyası. Hesap dakikalar içinde açılıyor. [30] [4]",
+          "traditional": "Mevcut müşteriye artış yok, yalnızca yeni paraya kampanya. Buna rağmen kalenin mevduatı büyümeye devam ediyor: Sparkasse'lerde 2025'te 29,3 milyar euro artış. [5] [7] [16]",
+          "reading": "Mevduat Almanya'da iki hızda yaşıyor: bir yanda yıllardır yerinden oynamayan büyük vadesiz yığın, diğer yanda her dört ayda bir taşınan sıcak para. Bankaların çoğu ikisine aynı ürünle bakıyor. Asıl fırsat, yerinden oynamayan müşteriye haksızlık etmeden, taşınan müşteriyi tutacak ikinci bir ürünü bulmakta."
+        },
+        {
+          "label": "Tüketici kredisi",
+          "figures": [
+            {
+              "value": "90,5 milyar €",
+              "label": "2025'te hanelere verilen yeni tüketici kredisi. [68]",
+              "to": 90.5,
+              "decimals": 1,
+              "template": "{n} milyar €"
+            },
+            {
+              "value": "%8,99",
+              "label": "Ağustos 2026'da yeni tüketici kredilerinin ortalama efektif faizi, yaklaşık 23 yılın en yükseği. [69]",
+              "to": 8.99,
+              "decimals": 2,
+              "template": "%{n}"
+            },
+            {
+              "value": "20.11.2026",
+              "label": "\"Şimdi al, sonra öde\" ve 200 euro altı krediler de tüketici kredisi sayılıyor, tutar ne olursa olsun kredi değerliliği kontrolü şart. [70]"
+            }
+          ],
+          "digital": "Karar platformda veriliyor: Europace'te tüketici kredisi ilk yarıda yüzde 11 büyüdü. Scalable yatırım karşılığı yüzde 3,24'ten kredi veriyor. [73] [42]",
+          "traditional": "Kredili mevduat hesabı ve taksitli kredi hâlâ maaşın yattığı bankada. ING 2025'te tüketici kredisinde rekor kırdı. [25]",
+          "reading": "Yeni kural kredi değerliliği kontrolünü küçük tutarlara kadar indiriyor. Bu, müşterinin harcamasını ve gelirini gerçek zamanlı gören oyuncuya avantaj demek. Mevduatı ve kartı elinde tutan uygulama bankası, kredi basamağına çıkmak için hiç bu kadar iyi bir bahane bulmamıştı."
+        },
+        {
+          "label": "Konut kredisi",
+          "figures": [
+            {
+              "value": "1.671 milyar €",
+              "label": "Konut kredisi stoku, rekor. Üçüncü çeyrekte yeni iş 59 milyar euro, ilk dokuz ayda geçen yılın yüzde 10 altında. [71]",
+              "to": 1671,
+              "decimals": 0,
+              "template": "{n} milyar €"
+            },
+            {
+              "value": "~%4,4",
+              "label": "On yıllık konut kredisi faizi. Bankaların marjı 2022'deki dibin altına indi. [71]",
+              "to": 4.4,
+              "decimals": 1,
+              "template": "~%{n}"
+            },
+            {
+              "value": "~%50",
+              "label": "2026'nın ikinci çeyreğinde yeni işin aracı platformlardan geçen payı. [72]",
+              "to": 50,
+              "decimals": 0,
+              "template": "~%{n}"
+            }
+          ],
+          "digital": "Dijital dediğimiz şey burada uygulama bankası değil, aracı platform: Interhyp, Dr. Klein, Europace. Europace'ten ilk yarıda 38,31 milyar euro kredi geçti. [72] [73]",
+          "traditional": "Krediyi veren ve riski taşıyan hâlâ banka. Ama KPMG'ye göre Volksbank'larda 40 yaş altı müşteriye ulaşım zayıf, ortakların çoğu kredisini zaten almış. [74]",
+          "reading": "Konut kredisi Almanya'da hanenin en büyük kararı ve hâlâ insanla verilen bir karar. Mevduat savaşını kazanan uygulama bankaları burada yok, kazanan aracı platformlar. Mevduatı toplayan ile ev kredisini veren arasındaki bağı kim kuracak? Bugün bu köprünün sahibi yok."
+        },
+        {
+          "label": "Kredi kartı",
+          "figures": [
+            {
+              "value": "%50",
+              "label": "Kredi kartı olanlar. Banka kartında bu oran yüzde 98. [65]",
+              "to": 50,
+              "decimals": 0,
+              "template": "%{n}"
+            },
+            {
+              "value": "%24 → %17",
+              "label": "Kredi kartının ödemelerdeki payı, 2018'den 2024'e. [67]"
+            },
+            {
+              "value": "%10",
+              "label": "Mobil ödemenin tüm ödemelerdeki payı, iki yılda 4 puan arttı. [66]",
+              "to": 10,
+              "decimals": 0,
+              "template": "%{n}"
+            }
+          ],
+          "digital": "Uygulama bankaları kredi kartı değil, banka kartı veriyor ve karta geri ödeme ya da yatırım planına aktarma ekliyor. Ödemenin yeri cüzdan uygulaması. [66]",
+          "traditional": "Girocard en yaygın ve satıcı için en ucuz kart. Kredi kartı çoğunlukla seyahat ve internet için ikinci kart. [67]",
+          "reading": "Almanya'da kredi kartı bir kredi ürünü değil, bir ödeme aracı. Borç taşıma kültürü zayıf ve \"şimdi al, sonra öde\" bu boşluğu dolduruyordu. Yeni kurallarla o boşluk yine açılıyor. Kredili kartı utandırmadan, şeffaf bir taksit ürünü olarak sunan banka, bu boşluğu dolduracak ilk oyuncu olabilir."
+        },
+        {
+          "label": "Yatırım",
+          "figures": [
+            {
+              "value": "14,1 milyon",
+              "label": "2025'te hisse, fon ya da ETF sahibi. Bir yılda 2 milyon artışla rekor. [76]",
+              "to": 14.1,
+              "decimals": 1,
+              "template": "{n} milyon"
+            },
+            {
+              "value": "5,3 milyon",
+              "label": "Düzenli yatırım planı kullananlar. Bir yılda 1,7 milyon arttı. [75]",
+              "to": 5.3,
+              "decimals": 1,
+              "template": "{n} milyon"
+            },
+            {
+              "value": "1.1.2027",
+              "label": "Devlet destekli Altersvorsorgedepot başlıyor. [77]"
+            }
+          ],
+          "digital": "Trade Republic müşterilerinin yüzde 70'i ilk kez yatırım yapıyor. 1 Temmuz 2026'dan beri emir akışı karşılığı ödeme yasak, Trade Republic'in komisyon gelirinin yüzde 20'sinden azını oluşturuyordu. [29] [34]",
+          "traditional": "Sparkasse'ler S-Neo ile yatırımı uygulamanın içine getirdi. İşlem ücreti her Sparkasse'de ayrı, 0,95 ile 1,95 euro arası. ING'nin komisyon geliri, yatırımda rekor kırdığı 2025'te yüzde 40'tan fazla arttı. [79] [24] [25]",
+          "reading": "Mevduat savaşının gizli cephesi burası. Altersvorsorgedepot ile devlet ilk kez milyonlarca kişiyi bankadan depoya yönlendirecek. Bu para mevduat olarak kaybolacak ama yatırım ilişkisi olarak kazanılacak. Mevduatını kaybeden ama depoyu kazanan banka kaybetmiş sayılmaz. İkisini de kaybeden sayılır.",
+          "traditionalCalc": true
+        }
+      ]
+    },
+    "front": {
+      "head": {
+        "index": "06",
+        "label": "Trade Republic cephesi",
+        "title": "Yatırım uygulaması bankaya saldırınca.",
+        "lede": "Trade Republic 2023'te ECB faizini müşteriye aynen vermeye başladığında bir yatırım uygulamasıydı. Bugün kendini \"tüm varlığın evi\" olarak anlatan bir banka. Bu çizelge saldırıyı ve gelen cevapları yan yana koyuyor. Bir filtre seçin."
+      },
+      "filters": {
+        "all": "Hepsi",
+        "move": "Hamle",
+        "response": "Cevap",
+        "rule": "Kural",
+        "rival": "Rakip"
+      },
+      "events": [
+        {
+          "date": "Ocak 2023",
+          "tag": "move",
+          "text": "ECB mevduat faizini müşterilere aynen vermeye başladı.",
+          "refs": "[30]"
+        },
+        {
+          "date": "Eylül 2025",
+          "tag": "rival",
+          "text": "Scalable Capital tam banka lisansı aldı.",
+          "refs": "[42]"
+        },
+        {
+          "date": "Ekim 2025",
+          "tag": "move",
+          "text": "Müşterilere ödenen faiz 2,5 milyar euroyu geçti.",
+          "refs": "[30]"
+        },
+        {
+          "date": "Aralık 2025",
+          "tag": "move",
+          "text": "10 milyon müşteri, 12,5 milyar euro değerleme. Müşterilerin yüzde 70'i ilk kez yatırım yapıyor.",
+          "refs": "[29]"
+        },
+        {
+          "date": "Ocak 2026",
+          "tag": "move",
+          "text": "Kendi işlem platformu için lisans aldı.",
+          "refs": "[33]"
+        },
+        {
+          "date": "Nisan 2026",
+          "tag": "move",
+          "text": "7/24 insanla destek. Hedef: \"müşterilerin tüm varlığı için uzun vadeli ev.\"",
+          "refs": "[35] [36]"
+        },
+        {
+          "date": "Nisan 2026",
+          "tag": "response",
+          "text": "Sparkasse'ler uygulama içi yatırım ürünü S-Neo'yu pilot olarak başlattı.",
+          "refs": "[79]"
+        },
+        {
+          "date": "Mayıs 2026",
+          "tag": "move",
+          "text": "Şirket tarihinin en büyük kampanyası, yüzü Brad Pitt.",
+          "refs": "[37]"
+        },
+        {
+          "date": "Mayıs 2026",
+          "tag": "rival",
+          "text": "Chase dört ay yüzde 4'le Almanya'da açıldı.",
+          "refs": "[44]"
+        },
+        {
+          "date": "Temmuz 2026",
+          "tag": "rule",
+          "text": "Emir akışı karşılığı ödeme yasağı yürürlüğe girdi.",
+          "refs": "[34]"
+        },
+        {
+          "date": "Temmuz 2026",
+          "tag": "response",
+          "text": "S-Neo Sparkasse'lerin yaklaşık yüzde 90'ında açıldı.",
+          "refs": "[79]"
+        },
+        {
+          "date": "Eylül 2026",
+          "tag": "rival",
+          "text": "Scalable faizi yüzde 2,60'a çıkardı ve Trade Republic'in önüne geçti.",
+          "refs": "[10] [82]"
+        },
+        {
+          "date": "Eylül 2026",
+          "tag": "move",
+          "text": "Faiz yüzde 2,50. Tek ortaklı şirketler için yatırım hesabı açıldı.",
+          "refs": "[31] [38]"
+        },
+        {
+          "date": "Ekim 2026",
+          "tag": "rule",
+          "text": "Baden Württemberg tüketici merkezi faiz reklamı ve sözleşme maddeleri nedeniyle uyarı gönderdi.",
+          "refs": "[39]"
+        },
+        {
+          "date": "Kasım 2026",
+          "tag": "response",
+          "text": "Postbank başka bankadan gelen paraya altı ay yüzde 3,75 açtı.",
+          "refs": "[7]"
+        },
+        {
+          "date": "Ocak 2027",
+          "tag": "rule",
+          "text": "Altersvorsorgedepot başlıyor. Trade Republic rakiplerin altında fiyatla girmeye hazırlanıyor.",
+          "refs": "[77] [34]"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Avcıdan av",
+          "text": "Kalıcı faizi icat eden Trade Republic, 2026'da ilk kez bir rakibin, Scalable'ın gerisine düştü.",
+          "refs": "[82] [10]"
+        },
+        {
+          "title": "Ana hesap boşluğu",
+          "text": "Cari hesapta kredili mevduat, ortak hesap ve nakit yatırma yok. Bu yüzden bağımsız tüketici sitesi Finanztip onu ana hesap olarak önermiyor.",
+          "refs": "[32]"
+        },
+        {
+          "title": "Hizmetin bedeli",
+          "text": "Trustpilot'ta 32.900'den fazla yorumla 5 üzerinden 3,3. Olumsuz yorumların yüzde 85'inde ana şikayet ulaşılamayan destek.",
+          "refs": "[40]"
+        }
+      ],
+      "reading": "Trade Republic'in saldırısının hedefi cari hesap değil, hanenin varlığı. Faiz yem, depo asıl iş. Bu yüzden Sparkasse'lerin cevabı faiz değil S-Neo oldu: müşteriyi yatırım için başka uygulamaya göndermemek. İki taraf da aynı soruya farklı uçtan yaklaşıyor. Trade Republic ana hesap olmak için kredili mevduat, ortak hesap ve güvenilir destek eksiğini kapatmak zorunda. Sparkasse ise 20 milyon uygulama kullanıcısına tek, anlaşılır bir fiyatla yatırım satabilmeli. Hangisi eksiğini önce kapatırsa, Altersvorsorgedepot dalgasını o yakalar."
+    },
+    "story": {
+      "head": {
+        "index": "07",
+        "label": "Kullanıcı hikayesi",
+        "title": "Leyla ve Tobias'ın dört yılı.",
+        "lede": "Köln'de kirada oturan, ev almak için birikim yapan bir çift. Almanya'daki mevduat savaşını onların cüzdanından izliyoruz. Bir yıla dokunun."
+      },
+      "walletLabel": "Cüzdan",
+      "years": [
+        {
+          "year": "2023",
+          "title": "Her şey tek yerde",
+          "text": "Leyla'nın hesabı ailesinin Sparkasse'sinde, on altı yaşından beri. Çiftin 18.000 euroluk birikimi cari hesapta duruyor. Yılın sonunda bankadan yeni hesap ücretleri mektubu geliyor.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Sparkasse",
+              "text": "Kontomodelliniz 1 Ocak'tan itibaren değişiyor."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Bu ay da ücret mi kesmişler?"
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "Ayda 4 euro daha. Neyse, taşınması dert."
+            }
+          ],
+          "wallet": [
+            "Sparkasse"
+          ],
+          "question": "Faiz geri gelirken bunu müşteriye ilk kim söyleyecek?"
+        },
+        {
+          "year": "2024",
+          "title": "Birikim yolculuğa çıkıyor",
+          "text": "Tobias bir arkadaşının önerisiyle Trade Republic açıyor. 10.000 euroyu oraya taşıyor, faiz alıyor ve ayda 200 euroluk ETF planı kuruyor. Maaşlar hâlâ Sparkasse'ye yatıyor.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Trade Republic",
+              "text": "Faiz ödemeniz hesabınızda."
+            },
+            {
+              "kind": "system",
+              "from": "Trade Republic",
+              "text": "Yatırım planınız gerçekleşti, 200 €."
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "Paranın yarısı bir uygulamada, emin misin?"
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Güvencesi var, baktım."
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic"
+          ],
+          "question": "Maaş bir yerde, birikim başka yerde. İlişkinin sahibi hangisi?"
+        },
+        {
+          "year": "2025",
+          "title": "Kampanya avcısı",
+          "text": "Leyla kalan birikimi dört aylık yüzde 3,5 kampanyası veren bir direkt bankaya taşıyor. Kampanya bitince bir sonrakine geçmeyi takvimine not alıyor.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Direkt banka",
+              "text": "Hoş geldiniz, kampanya faiziniz aktif."
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "Takvime yazdım, Nisan'da bitiyor."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Biz banka mı değiştiriyoruz, faiz mi topluyoruz?"
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic",
+            "Direkt banka"
+          ],
+          "question": "Dört ayda bir taşınan para kime sadık?"
+        },
+        {
+          "year": "2026",
+          "title": "Ev zamanı",
+          "text": "Mayıs'ta Chase yüzde 4 ilan ediyor, Leyla birikimin bir kısmını oraya geçiriyor. Yaz sonunda bir daire buluyorlar. Kredi için önce Sparkasse'ye gidiyorlar, danışman bütün birikimin dökümünü istiyor. Para dört farklı yerde. Sonunda bir aracı platform üzerinden başvuruyorlar.",
+          "messages": [
+            {
+              "kind": "system",
+              "from": "Chase",
+              "text": "Hesabınız açıldı, faiziniz dört ay boyunca %4."
+            },
+            {
+              "kind": "system",
+              "from": "Sparkasse danışmanı",
+              "text": "Lütfen tüm hesap dökümlerinizi getirin."
+            },
+            {
+              "kind": "them",
+              "from": "Tobias",
+              "text": "Dört bankadan ayrı ayrı mı?"
+            },
+            {
+              "kind": "me",
+              "from": "Leyla",
+              "text": "Aracıya yükledim, hepsini kendisi topluyor."
+            }
+          ],
+          "wallet": [
+            "Sparkasse",
+            "Trade Republic",
+            "Direkt banka",
+            "Chase"
+          ],
+          "question": "Parası dört yere dağılmış bir aileye ev kredisini kim, hangi resme bakarak verecek?",
+          "source": "Chase'in yüzde 4 kampanyası ve konut kredisinde aracıların payı gerçek. [44] [72]"
+        }
+      ],
+      "fiction": "Leyla ve Tobias kurgu. Ama dağınık cüzdanları, bugün Almanya'da birikim yapan pek çok ailenin cüzdanı."
+    },
+    "voice": {
+      "head": {
+        "index": "08",
+        "label": "Müşterinin sesi",
+        "title": "Biri ücretten, diğeri ulaşamamaktan şikayetçi.",
+        "lede": "Şikayetler iki kampta farklı yerden çıkıyor. Anahtarı çevirin, iki tarafın listesini görün."
+      },
+      "figures": [
+        {
+          "value": "46.400",
+          "label": "2025'te BaFin'e gelen şikayet, bir yılda üçte bir artış. 25.700'ü bankalar hakkında. [64]",
+          "to": 46400,
+          "decimals": 0,
+          "template": "{n}"
+        },
+        {
+          "value": "~1/3",
+          "label": "Banka şikayetlerinin neobankalarla ilgili payı. [64]"
+        },
+        {
+          "value": "%52 · %12",
+          "label": "Büyük birikim için klasik bankayı ve dijital bankayı tercih edenler. [60]",
+          "to": 52,
+          "decimals": 0,
+          "template": "%{n} · %12"
+        }
+      ],
+      "switch": {
+        "traditional": "Geleneksel",
+        "digital": "Dijital"
+      },
+      "lists": {
+        "traditional": [
+          {
+            "title": "Ücret artıyor",
+            "data": "Ana cari hesapların yüzde 22'si son bir yılda pahalandı.",
+            "refs": "[62]"
+          },
+          {
+            "title": "Mevcut müşteriye faiz yok",
+            "data": "Örneklemdeki hiçbir Sparkasse ya da kooperatif banka mevcut müşterinin faizini artırmadı.",
+            "refs": "[5]"
+          },
+          {
+            "title": "Şube kapanıyor",
+            "data": "2025'te 1.071 şube kapandı.",
+            "refs": "[12]"
+          },
+          {
+            "title": "Dijitalden uzak olan geride kalıyor",
+            "data": "Yaşlılar, düşük gelirliler ve dijital deneyimi az olanlar ödeme dönüşümüne aynı ölçüde katılamıyor. Bazı bankalar kırılgan kişilere hesap açmayı zorlaştırıyor.",
+            "refs": "[66] [81]"
+          }
+        ],
+        "digital": [
+          {
+            "title": "Ulaşamıyorum",
+            "data": "BaFin'e gelen şikayetlerde en sık konular erişilebilirlik ve müşteri hizmetleri.",
+            "refs": "[64]"
+          },
+          {
+            "title": "Destek bir bot",
+            "data": "Trade Republic hakkında tüketici merkezlerine gelen şikayet 2025'in ilk dokuz ayında bir önceki yılın iki katını geçti.",
+            "refs": "[41]"
+          },
+          {
+            "title": "Taşımak aylar sürüyor",
+            "data": "Yatırım hesabı transferleri birkaç ay sürebiliyor. Depo transferleri BaFin şikayetlerinin de başlıca konuları arasında.",
+            "refs": "[33] [64]"
+          },
+          {
+            "title": "Faizin küçük harfleri",
+            "data": "Baden Württemberg tüketici merkezi Ekim 2026'da yanıltıcı faiz reklamı gerekçesiyle Trade Republic'e uyarı gönderdi.",
+            "refs": "[39]"
+          }
+        ]
+      },
+      "reading": "İki kampın şikayeti birbirinin aynası. Geleneksel müşteri \"bana değer vermiyorsun\" diyor, dijital müşteri \"bana ulaşamıyorum\" diyor. Oliver Wyman'ın bulgusu da tam buraya oturuyor: büyük birikim için insanlar hâlâ klasik bankaya güveniyor ama parayı faiz veren yere taşıyor. Güveni ve faizi aynı yerde sunan oyuncu, bu savaşta en değerli şeyi elinde tutar: dördüncü aydan sonra kalan müşteri."
+    },
+    "open": {
+      "head": {
+        "index": "09",
+        "label": "Açık kalan alanlar",
+        "title": "Kimsenin tam doldurmadığı beş boşluk.",
+        "lede": "Taradığımız kaynaklarda hiçbir oyuncunun uçtan uca sahiplenmediği beş alan. Bir boşluğa dokunun."
+      },
+      "labels": {
+        "today": "Bugün",
+        "gap": "Boşluk",
+        "edge": "Avantajı kimin elinde"
+      },
+      "items": [
+        {
+          "title": "Sadakat faizi",
+          "today": "Yüksek faiz yalnızca yeni müşteriye ve yeni paraya. Kampanya bitince faiz yüzde 0,60 ile 2,30 arasına iniyor.",
+          "gap": "Kalan müşteriyi ödüllendiren, yıllar geçtikçe artan bir faiz ya da bağlılık ürünü yaygın değil.",
+          "edge": "kale",
+          "refs": "[4] [5]"
+        },
+        {
+          "title": "Dağınık cüzdanı gören kredi",
+          "today": "Dijital banka kullananların yüzde 59'u parasını dijital bankada biriktiriyor, yüzde 54'ü maaşını klasik bankaya yatırıyor. Konut kredisinin yarısı aracılardan geçiyor.",
+          "gap": "Müşterinin farklı bankalardaki birikimini ve gelirini tek resimde görüp kredi kararını buna göre veren bir banka ürünü dar.",
+          "edge": "direkt",
+          "refs": "[60] [72]"
+        },
+        {
+          "title": "Uygulama bankasında ana hesap",
+          "today": "Trade Republic'te kredili mevduat, ortak hesap ve nakit yok. N26'da müşterilerin yüzde 30 ile 40'ı onu ana banka olarak kullanıyor.",
+          "gap": "Faiz ve yatırımı, maaş hesabının bütün günlük işlevleriyle birleştiren bir uygulama bankası henüz pazarın genelinde yok.",
+          "edge": "app",
+          "refs": "[32] [58]"
+        },
+        {
+          "title": "Mevduattan depoya köprü",
+          "today": "Sparkasse uygulamasını kullanan yaklaşık 20 milyon kişinin yarısının yatırım hesabı yok. Altersvorsorgedepot 1 Ocak 2027'de başlıyor.",
+          "gap": "Temkinli tasarrufçuyu mevduattan yatırıma adım adım, anlaşılır fiyatla ve insan desteğiyle taşıyan bir yol henüz yok.",
+          "edge": "kale",
+          "refs": "[80] [77]"
+        },
+        {
+          "title": "Dijitalden uzak kalan müşteri",
+          "today": "2025'te 1.071 şube kapandı. Yaşlılar ve düşük gelirliler dijital ödeme dönüşümüne aynı ölçüde katılamıyor.",
+          "gap": "Şubesi azalan bölgelerde dijitali öğreten, gerektiğinde insanla destek veren karma bir model dar. Crédit Agricole ve Openbank şubeli karma modelle geliyor.",
+          "edge": "yeni",
+          "refs": "[12] [66] [49] [55]"
+        }
+      ],
+      "reading": "Beş boşluğun hepsi aynı cümleye çıkıyor: müşteri parasını parça parça dağıtıyor, bankalar da onu parça parça görüyor. Mevduat savaşında kampanya faizi bir dönem kazandırır. Kalıcı olarak kazandıran, parçaları yeniden tek bir ilişkide toplayan olur."
+    },
+    "note": {
+      "head": {
+        "index": "10",
+        "label": "fspark9 notu",
+        "title": "Dışarıdan bakınca sorduğumuz dört soru.",
+        "lede": "Bu harita tamamen kamuya açık kaynaklarla, pazarı dışarıdan okuyan bir gözle hazırlandı. Bankaların iç planlarını bilmiyoruz. O yüzden yargıdan çok soru bırakıyoruz."
+      },
+      "questions": [
+        "Sparkasse'ler ve Volksbank'lar mevcut müşterisine faiz teklifini ne zaman yapacak: kampanyalar onları buna zorlamadan önce mi, sonra mı?",
+        "Dört ay yüzde 4'le gelen yabancı bankalar, beşinci ayda müşteriyi neyle tutacak?",
+        "Mevduatı toplayan uygulama bankalarından hangisi kredi basamağına ilk çıkacak, yoksa krediyi başkasına mı bırakacaklar?",
+        "Altersvorsorgedepot dalgası geldiğinde mevduatını kaybeden banka, o parayı depoda tekrar kazanabilecek mi?"
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "close": {
+      "title": "Almanya'da mevduat toplamaya mı geliyorsunuz?",
+      "text": "Kampanya faizinin ötesinde, dördüncü aydan sonra müşteriyi tutacak ürünü, kanalı ve ortakları birlikte kuralım. fspark9, Almanya, İngiltere ve Türkiye'de dijital bankacılık ve fintech alanında bağımsız danışmanlık yapıyor.",
+      "bookLabel": "Book a call",
+      "serviceLabel": "Expansion & GTM hizmetine bakın",
+      "serviceSlug": "expansion-gtm",
+      "storyLabel": "Leyla ve Tobias'ın hikayesine dönün"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Kaynaklar",
+        "title": "Kaynaklar"
+      },
+      "intro": "Bu rapor yalnızca kamuya açık kaynaklarla hazırlandı. \"Bizim hesabımız\" etiketli rakamlar kaynak verilerden türetildi. \"Bizim okumamız\" kutuları fspark9'a aittir.",
+      "sourceTemplate": "Kaynak {n}",
+      "items": [
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Finanzierungsrechnung, Private Haushalte: Geldvermögen und Verbindlichkeiten, 1 Haziran 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/809204/db358ada59efa2209f3ce8ed34563fce/472B63F073F071307366337C94F8C870/fr1d0902-data.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im vierten Quartal 2025.",
+              "href": "https://www.bundesbank.de/de/presse/pressenotizen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im zweiten Quartal 2026.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-zweiten-quartal-2026-1012260"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "inside digital, Tagesgeld-Vergleich: Wo es jetzt die meisten Zinsen gibt, Ekim 2026.",
+              "href": "https://www.inside-digital.de/news/tagesgeld-bei-der-naechste-bank-gibt-es-3-prozent-zinsen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Tagesgeld und Festgeld: Zinserhöhungen.",
+              "href": "https://www.biallo.de/geldanlage/news/tagesgeld-festgeld-zinserhoehungen/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent, Temmuz 2026.",
+              "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-lockt-mit-3-5-prozent/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Postbank: 3,75 Prozent für Neugeld, Kasım 2026.",
+              "href": "https://www.biallo.de/tagesgeld/news/postbank-tagesgeld-3-75-prozent-fuer-neugeld/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Geldpolitische Beschlüsse, 29 Ekim 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/959126/5e186f26f006772bbfb1bb528ff8b547/472B63F073F071307366337C94F8C870/2026-10-29-beschluesse-download.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börse Online, Ab sofort mehr Zinsen bei Trade Republic, Haziran 2026.",
+              "href": "https://www.boerse-online.de/nachrichten/aktien/ab-sofort-mehr-zinsen-bei-trade-republic-doch-lohnt-sich-das-angebot-noch-20402749.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Cash Online, EZB-Leitzinsen steigen: Diese Banken zahlen jetzt die besten Zinsen, Eylül 2026.",
+              "href": "https://www.cash-online.de/a/ezb-leitzinsen-steigen-diese-banken-zahlen-jetzt-die-besten-zinsen-725614/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, EZB pausiert trotz hohem Inflationsdruck, Ekim 2026.",
+              "href": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/ezb-pausiert-trotz-hohem-inflationsdruck"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenentwicklung im Jahr 2025.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2025-951792"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenbericht 2025.",
+              "href": "https://www.bundesbank.de/de/aufgaben/finanzaufsicht/dokumentation/bankstellenbericht-2025-1013590"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Bankstellenentwicklung im Jahr 2024.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/bankstellenentwicklung-im-jahr-2024-945292"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, 41 Banken und Hunderte Filialen weniger.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/41-banken-weniger"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, Sparkassen treiben Digitalisierung voran, 18 Mart 2026.",
+              "href": "https://www.it-finanzmagazin.de/sparkassen-treiben-digitalisierung-und-wertpapieroffensive-voran-milliarden-fuer-zukunftsinvestitionen-241512/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "DSGV, Sparkassen-Finanzgruppe in Zahlen 2025.",
+              "href": "https://finanzbericht.dsgv.de/downloads/SFG_in_Zahlen_2025.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "inside digital, Sparkasse erhöht Kontogebühren (Barkow Consulting verisi).",
+              "href": "https://www.inside-digital.de/news/sparkasse-erhoeht-kontogebuehren-kunden-bezahlen-mehr-oder-verlieren-ihr-konto"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Jahresbericht 2025.",
+              "href": "https://www.bvr.de/p.nsf/0/22809976BD355FADC1258DE800461F99/%24FILE/260423_BVR_JB25_RZ_barr_Gesamt.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler açıklaması, 10 Mart 2026.",
+              "href": "https://www.bvr.de/p.nsf/0/8E7A97E8FD9C0539C1258DB50036E41E/$file/Final%20BVR%20PK%20M%C3%BCller-Ziegler%20Statement_10.03.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BVR, Cooperative banks generate a profit of €9.5 billion in 2025.",
+              "href": "https://www.bvr.de/Press/Press_releases/Cooperative_banks_generate_a_profit_of_Euro9_5_billion_in_2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Commerzbank, Fragen und Antworten zum Übernahmeangebot der UniCredit.",
+              "href": "https://www.commerzbank.de/konzern/was-uns-bewegt/commerzbank-als-unternehmen/2026-unicredit-position-faq.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Cash Online, Unicredit will ab 2027 die Kontrolle übernehmen, Kasım 2026.",
+              "href": "https://www.cash-online.de/a/commerzbank-aktie-unicredit-will-ab-2027-die-kontrolle-uebernehmen-729808/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ING Deutschland, Geschäftsbericht 2025.",
+              "href": "https://www.ing.de/dokumente/ueber-uns-publikationen/berichte/geschaeftsbericht-2025/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "ING Deutschland, Geschäftsjahr 2025 basın bülteni, 29 Ocak 2026.",
+              "href": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/geschaeftsjahr_2025/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "dpa-AFX / Börse Online, Digitalbank Revolut will in Deutschland als Hausbank punkten.",
+              "href": "https://www.boerse-online.de/dpa-afx/digitalbank-revolut-will-in-deutschland-als-hausbank-punkten-400037.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "DKB, Zahlen und Fakten.",
+              "href": "https://www.dkb.de/ueber-uns/zahlen-fakten"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Trade Republic hat jetzt über 10 Millionen Kunden.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/trade-republic-ueberschreitet-marke-von-10-millionen-kunden"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, Secondary basın bülteni, 17 Aralık 2025.",
+              "href": "https://assets.traderepublic.com/assets/files/251217_Secondary_PressRelease_DE_DE2.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, 2,5 Milliarden Euro Zinsen ausgeschüttet, Ekim 2025.",
+              "href": "https://assets.traderepublic.com/assets/files/251015_TradeRepublic_PressRelease_Fixed_Income_DE_DE.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capitalo, Trade Republic erhöht Zinsen auf 2,50 % ab 16. September 2026.",
+              "href": "https://www.capitalo.de/anbieter/traderepublic/news/trade-republic-tagesgeld-zinsen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Neue Banken, Trade Republic Girokonto 2026.",
+              "href": "https://www.neuebanken.de/trade-republic-girokonto-2026-lohnt-sich-das-konto-der-neobank/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Neue Banken, Trade Republic im Test 2026.",
+              "href": "https://www.neuebanken.de/trade-republic/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Trade Republic unterbietet Rivalen beim Altersvorsorgedepot.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/trade-republic-unterbietet-rivalen-beim-altersvorsorgedepot"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Der Standard, Trade Republic führt Kundensupport ein, Nisan 2026.",
+              "href": "https://www.derstandard.at/story/3000000316708/trade-republic-fuehrt-kundensupport-ein"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Trade Republic reagiert auf Kritik: Neuer 24/7-Support, 21 Nisan 2026.",
+              "href": "https://www.biallo.de/depot/news/trade-republic-reagiert-auf-kritik-neuer-24-7-support-mit-echten-menschen/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Trade Republic, Brad Pitt kampanyası basın bülteni, 12 Mayıs 2026.",
+              "href": "https://assets.traderepublic.com/assets/files/PressRelease_Brad_Pitt_DE_DE.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Trade Republic startet Firmendepot, Eylül 2026.",
+              "href": "https://finanzwissen.de/news/trade-republic-startet-firmendepot-25-prozent-zinsen-ohne-limit-fuer-gmbhs-und-ugs/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "FundResearch, Trade Republic erneut abgemahnt, 15 Ekim 2026.",
+              "href": "https://www.fundresearch.de/banken/trade-republic-erneut-abgemahnt.php"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "financer, Trade Republic Bewertung.",
+              "href": "https://financer.de/bewertung/trade-republic/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Menschen statt Chatbots: Trade Republic investiert Millionen in Kundenservice.",
+              "href": "https://t3n.de/news/?p=1738356"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Private Banking Magazin, Scalable Capital wird zur Bank.",
+              "href": "https://www.private-banking-magazin.de/nachricht-28878/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Scalable Capital: Vom Neobroker zur Bank.",
+              "href": "https://www.biallo.de/geldanlage/news/scalable-capital-vollbank-bedeutung-anleger/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Chase, Chase launches in Germany with top rate savings account, 20 Mayıs 2026.",
+              "href": "https://media.chase.com/news/chase-launches-in-germany-with-top-rate-savings-account"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, JP Morgan Chase startet in Deutschland.",
+              "href": "https://t3n.de/news/?p=1743523"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, J.P. Morgan Chase startet Attacke im deutschen Retailbankenmarkt.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/jpmorgan-chase-startet-attacke-im-deutschen-retailbankenmarkt"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 Nisan 2026.",
+              "href": "https://credit-agricole.de/en/newsroom/the-channels/group-channel/credit-agricole-savings-a-new-simple-secure-and-comprehensive-digital-savings-platform-in-germany"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Crédit Agricole wird Vollsortimenter in Deutschland.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/credit-agricole-startet-deutsche-universalbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IBS Intelligence, Crédit Agricole expands in Germany with digital bank launch and IKB acquisition.",
+              "href": "https://ibsintelligence.com/?p=576623"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "BBVA, BBVA with six figure customer base in Germany with 23% of customers holding over €100,000.",
+              "href": "https://www.bbva.com/en/innovation/bbva-reaches-six-figure-customer-base-in-germany-with-23-of-customers-holding-over-100000-e/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, BBVA-Girokonto: Zinserhöhung auf 3,75 Prozent.",
+              "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-zinserhoehung/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, BBVA baut Angebot in Deutschland aus.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/bbva-baut-angebot-in-deutschland-aus"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, BBVA Deutschland, 16 Nisan 2026.",
+              "href": "https://www.it-finanzmagazin.de/?p=242836"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Santander wird Openbank.",
+              "href": "https://finanzwissen.de/news/santander-wird-openbank-was-die-umstellung-jetzt-fuer-sparer-und-anleger-bedeutet/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "finanzwissen, Openbank.",
+              "href": "https://finanzwissen.de/anbieter/openbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Revolut arbeitet bei Tagesgeldkonten mit Deutscher Bank zusammen.",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/revolut-arbeitet-bei-tagesgeldkonten-mit-deutscher-bank-zusammen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "N26, 2025 sonuçları basın bülteni, 25 Haziran 2026.",
+              "href": "https://n26.com/de-de/presse/pressemitteilung/n26-erzielt-2025-bruttoertraege-von-ueber-500m-euro-einen-rohertrag-von-350m-euro-und-erreicht-erstmals-profitabilitaet-auf-gesamtjahresbasis"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "mobiFlip, N26 will für deutlich mehr Kunden zur Hausbank werden.",
+              "href": "https://www.mobiflip.de/?p=496154"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "McKinsey, Privatkundengeschäft: Digitalbanken verschärfen den Wettbewerb, 30 Eylül 2025.",
+              "href": "https://www.mckinsey.com/de/news/presse/2025-09-30-german-retail-banking-report-2025"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Gehalt zur Hausbank, Erspartes zur Digitalbank (Oliver Wyman, Retail Distribution 2026).",
+              "href": "https://www.boersen-zeitung.de/banken-finanzen/gehalt-zur-hausbank-erspartes-zur-digitalbank"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "IT Finanzmagazin, Direktbanken auf dem Vormarsch (norisbank ve Innofact anketi), 27 Mart 2026.",
+              "href": "https://www.it-finanzmagazin.de/direktbanken-auf-dem-vormarsch-digitales-banking-wird-fuer-viele-deutsche-zur-ersten-wahl-242037/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Verivox, Steigende Kontogebühren: Jedes fünfte Girokonto wurde im letzten Jahr teurer.",
+              "href": "https://www.verivox.de/girokonto/nachrichten/steigende-kontogebuehren-jedes-fuenfte-girokonto-wurde-im-letzten-jahr-teurer-1121126/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "biallo, Girokonto-Gebühren steigen: diese Banken bleiben kostenlos, 23 Şubat 2026.",
+              "href": "https://www.biallo.de/konten-karten/news/girokonto-onlinebanking-preisunterschiede-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "mobiFlip, Bafin meldet deutlich mehr Beschwerden über Banken und Versicherer.",
+              "href": "https://www.mobiflip.de/bafin-meldet-deutlich-mehr-beschwerden-ueber-banken-und-versicherer/amp/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, sunum, 17 Haziran 2026.",
+              "href": "https://www.bundesbank.de/resource/blob/997850/d8e8acb1cf03ecba7adadb0d6031f369/472B63F073F071307366337C94F8C870/2026-06-17-zahlungsverhalten-praesentation-data.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, basın bülteni.",
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Bundesbank, Zahlungsverkehr im Wandel: kontaktloses Zahlen und Echtzeitüberweisungen auf dem Vormarsch.",
+              "href": "https://www.bundesbank.de/de/aufgaben/themen/-zahlungsverkehr-im-wandel-kontaktloses-zahlen-und-echtzeitueberweisungen-auf-dem-vormarsch--973602"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "financer, Privatkredit Statistiken Deutschland 2026 (Bundesbank MFI faiz istatistiği).",
+              "href": "https://financer.de/kredite/privatkredit-statistiken-deutschland/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Capitalo, Ratenkredit-Zinsen: 8,99 % und höchster Stand seit 23 Jahren (smava, Bundesbank verisi).",
+              "href": "https://www.capitalo.de/anbieter/capitalo/news/studie-ratenkredit-zinsen-23-jahres-hoch"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Stiftung Warentest, Verbraucherkreditrichtlinie.",
+              "href": "https://www.test.de/Verbraucherkreditrichtlinie-6337900-0/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "PwC, Baufinanzierungsstudie Q3 2026, 23 Kasım 2026.",
+              "href": "https://www.pwc.de/de/pressemitteilungen/2026/pwc-baufinanzierungsstudie-q3-2026-markt-bewegt-sich-zwischen-stabilisierung-und-neuorientierung.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Volksstimme, Schneller zum Kredit? Wie Bau-Kreditvermittler arbeiten.",
+              "href": "https://www.volksstimme.de/leben/finanzen/schneller-zum-kredit-wie-bau-kreditvermittler-arbeiten-4315738"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Dr. Web, Immobilienfinanzierung: Europace im ersten Halbjahr 2026.",
+              "href": "https://www.drweb.de/immobilienfinanzierung-europace-vorzieheffekt-2026/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "KPMG, Baufinanzierung im Umbruch: Welche Anbieter 2030 überleben.",
+              "href": "https://kpmg.com/de/de/themen/business-performance-und-resilienz/baufinanzierung-im-umbruch-welche-anbieter-2030-ueberleben.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Sparkasse.de, Rekord bei der Aktienanlage 2025 (DAI verisi).",
+              "href": "https://www.sparkasse.de/aktuelles/rekord-aktienanlage-2025.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Börsen-Zeitung, Jüngere Anleger treiben Aktionärszahlen auf Rekordhöhe.",
+              "href": "https://www.boersen-zeitung.de/konjunktur-politik/dai-aktionaerszahlen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "extraETF, Altersvorsorgedepot.",
+              "href": "https://extraetf.com/de/wissen/altersvorsorgedepot"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Deutsche Rentenversicherung, Frühstart-Rente im Bundestag beschlossen, 19 Ekim 2026.",
+              "href": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261019_fruehstartrente_faq.html"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "reisetopia, S-Neo Depot.",
+              "href": "https://reisetopia.de/geldanlage/depot/s-neo/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Sparkassen starten Brokerage-App S-Neo.",
+              "href": "https://t3n.de/news/s-neo-broker-sparkassen-1753733/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "vzbv, Verbraucherreport 2025: Finanzen.",
+              "href": "https://www.vzbv.de/verbraucherreport/2025/finanzen"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "Nordkurier, Kampf um Sparer: Trade Republic wird vom Jäger zum Gejagten.",
+              "href": "https://www.nordkurier.de/wirtschaft/kampf-um-sparer-trade-republic-wird-vom-jaeger-zum-gejagten-4481101"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "t3n, Angriff auf Neobroker: So wollen die Sparkassen ihre 20 Millionen App-Nutzer zu Anlegern machen.",
+              "href": "https://t3n.de/news/sparkassen-s-neo-neobroker-trade-republic-scalable-capital-konkurrenz-1734739/"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "N26 SE, Zusammengefasster Lagebericht und Konzernabschluss 2025.",
+              "href": "https://www.lobbyregister.bundestag.de/media/a2/fe/811259/N26_Financial-Report_.pdf"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "label": "The Paypers, Crédit Agricole Deutschland taps Enfuce for Visa debit card issuing.",
+              "href": "https://thepaypers.com/fintech/news/credit-agricole-deutschland-taps-enfuce-for-visa-debit-card-issuing"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

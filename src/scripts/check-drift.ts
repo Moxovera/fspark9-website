@@ -8,7 +8,7 @@
  * homePage, servicesPage, servicePage ×4, workPage, caseStudy ×2,
  * aboutPage, sparkSection, sparkFormat ×2, legalPage ×4 (metin ve SEO),
  * yayındaki Spark bölümlerinin hikâyesi (Bó, Fidor), karar blokları (Nuri),
- * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json).
+ * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json).
  * Ayrıca canlıdaki bölümlerin (LIVE_EPISODE_IDS) Sanity'de hâlâ `published` olduğu.
  *
  * Sadece Sanity'de olanlar karşılaştırılmaz: görseller (vaka ekranları,
@@ -35,6 +35,7 @@ import { psd3 } from "../content/spark-psd3";
 import { kyc } from "../content/spark-kyc";
 import { sme } from "../content/spark-sme";
 import { katilim } from "../content/spark-katilim";
+import { retail } from "../content/spark-retail";
 import { legalSeo } from "../content/seo";
 import * as impressum from "../content/legal/impressum";
 import * as privacy from "../content/legal/privacy";
@@ -64,6 +65,7 @@ const LIVE_EPISODE_IDS = [
   "sparkEpisode-sector-reports-kyc-kyb",
   "sparkEpisode-sector-reports-de-sme",
   "sparkEpisode-sector-reports-katilim-haritasi",
+  "sparkEpisode-sector-reports-almanya-bireysel-bankacilik",
 ];
 const diffs: string[] = [];
 
@@ -174,6 +176,9 @@ async function main() {
     // Sektör raporu Nº 07 Türkiye katılım bankacılığı haritası (layout "katilim").
     const katilimS = episodesS[l].find((e) => e.layout === "katilim");
     compare(`episode.katilim-haritasi.${l}`, katilimS?.story, katilim[l]);
+    // Sektör raporu Nº 08 Almanya bireysel bankacılık (layout "retail").
+    const retailS = episodesS[l].find((e) => e.layout === "retail");
+    compare(`episode.almanya-bireysel-bankacilik.${l}`, retailS?.story, retail[l]);
   }
 
   // Yayın durumu: yerelde önizleme bayrağı açık olduğu için taslak bölüm de

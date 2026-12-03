@@ -17,6 +17,7 @@ import Psd3Episode from "@/components/spark/report/psd3/Psd3Episode";
 import KycEpisode from "@/components/spark/report/kyc/KycEpisode";
 import SmeEpisode from "@/components/spark/report/sme/SmeEpisode";
 import KatilimEpisode from "@/components/spark/report/katilim/KatilimEpisode";
+import RetailEpisode from "@/components/spark/report/retail/RetailEpisode";
 import { getChrome, getHome, getSparkEpisodes, getSparkHub } from "@/sanity/lib/content";
 import { articleJsonLd, breadcrumbJsonLd, personInfo } from "@/lib/jsonLd";
 import { slugFromOtherLocale } from "@/lib/spark";
@@ -46,6 +47,8 @@ import type { Locale, SparkEpisodeEntry } from "@/types/content";
 // yedi durak, kayan şerit, harita, hesaplayıcı, Kaan'ın 30 ayı (SmeEpisode).
 // katilim (Sektör raporları Nº 07, metin Spark/sector reports/katilim-haritasi/):
 // açılış, kabarcık haritası, dokuz bölüm, Ink kapanış, kaynaklar (KatilimEpisode).
+// retail (Sektör raporları Nº 08, metin Spark/sector reports/almanya-bireysel/):
+// açılış, cephe hattı, on bölüm, Ink kapanış, kaynaklar (RetailEpisode).
 // report (Sektör raporları Nº 01, prototip Spark/sector reports/
 // fspark9-sektor-raporu-bauspar.html): geri link, Ink açılış, yapışkan
 // bölüm şeridi, simülatör, grafik, tablo (ReportEpisode). Kendi kapanışı var.
@@ -213,6 +216,22 @@ export default async function SparkEpisodePage({ params }: { params: Params }) {
           <BackLink href={{ pathname: "/spark/[formatSlug]", params: { formatSlug } }} label={format.name} ground="ink" />
         </div>
         <KatilimEpisode report={entry.story} locale={locale} gate={entry.gated ? { newsletter: hub.newsletter } : undefined} portraitSrc={portraitSrc} portraitAlt={portraitAlt} />
+      </main>
+    );
+  }
+
+  if (entry.layout === "retail") {
+    // fspark9 notunun portresi About'takiyle aynı (home.opening).
+    const { portraitSrc, portraitAlt } = home[locale].opening;
+    return (
+      <main className="pt-16 min-[900px]:pt-[84px]">
+        <JsonLd data={jsonLd} />
+        <SparkAltSlugRegistrar formatSlug={entry.altFormatSlug} episodeSlug={entry.altSlug} />
+        <SparkSubnav sparkLabel={hub.sparkLabel} formats={hub.formats} currentSlug={formatSlug} />
+        <div className="on-ink bg-ink px-5 pt-4 min-[900px]:px-8 min-[1280px]:px-16">
+          <BackLink href={{ pathname: "/spark/[formatSlug]", params: { formatSlug } }} label={format.name} ground="ink" />
+        </div>
+        <RetailEpisode report={entry.story} locale={locale} gate={entry.gated ? { newsletter: hub.newsletter } : undefined} portraitSrc={portraitSrc} portraitAlt={portraitAlt} />
       </main>
     );
   }
