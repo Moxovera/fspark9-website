@@ -4063,8 +4063,8 @@ export interface LeadStat {
 }
 
 export interface LeadGalleryItem {
-  /** Görsel anahtarı: /reports/lp-{locale}-{key}.png */
-  key: "ldr" | "map" | "board" | "matrix";
+  /** Görsel anahtarı: /reports/lp-{assetPrefix-}{locale}-{key}.png */
+  key: string;
   number: string;
   tag: string;
   heading: string;
@@ -4130,6 +4130,12 @@ export interface LeadPageContent {
   sticky: string;
   /** /reports altındaki PDF dosyasının adı. */
   pdf: string;
+  /** Görsel adlarının öneki: "katilim" ise /reports/lp-katilim-{locale}-{key}. Boşsa UK'nin eski adları. */
+  assetPrefix?: string;
+  /** Kit'e giden `fields[source]` ve analitik olaylarındaki sayfa adı. Boşsa LEAD_SOURCE (UK). */
+  source?: string;
+  /** PDF ve görseller değişince artar. Boşsa LEAD_ASSET_VERSION. */
+  assetVersion?: string;
 }
 
 export type LeadFormPlacement = "hero" | "bottom";
@@ -4138,6 +4144,8 @@ export interface LeadFormProps {
   copy: LeadFormCopy;
   placement: LeadFormPlacement;
   locale: Locale;
+  source?: string;
+  assetVersion?: string;
   pdf: string;
   /** Kart ya da kapanış bloğu: renk ve yerleşim. */
   ground: "paper" | "ink";

@@ -14,16 +14,17 @@ const INK_BUTTON = `inline-flex min-h-[52px] items-center justify-center gap-[10
 const H2 = "m-0 font-display text-[clamp(32px,4.2vw,50px)] leading-[1.04] font-extrabold tracking-[-0.025em] text-ink";
 
 /**
- * Lead sayfası (İngiltere KOBİ raporu PDF'i). Tek hedef: e-posta bırak,
+ * Lead sayfası (İngiltere KOBİ ve Türkiye katılım raporlarının PDF'i). Tek hedef: e-posta bırak,
  * PDF insin. Düzen referans HTML'den (hero, sarı şerit, raporun içinden,
  * üç tespit, yazar ve kimin için, kapanış formu); bileşen dili sitenin:
  * kare köşe, kesik düğme, mono etiket.
  */
 export default function LeadPageView({ page, locale, brandName, homeLabel }: LeadPageViewProps) {
-  const img = (key: string, ext: "png" | "jpg") => `/reports/lp-${locale}-${key}.${ext}`;
+  const prefix = page.assetPrefix ? `${page.assetPrefix}-` : "";
+  const img = (key: string, ext: "png" | "jpg") => `/reports/lp-${prefix}${locale}-${key}.${ext}`;
 
   return (
-    <LeadProvider locale={locale}>
+    <LeadProvider locale={locale} source={page.source}>
       <LeadHeader homeLabel={homeLabel} brandName={brandName} navCta={page.navCta} locale={locale} />
 
       <main>
@@ -89,7 +90,7 @@ export default function LeadPageView({ page, locale, brandName, homeLabel }: Lea
                 {page.cardTitle}
               </h2>
               <p className="m-0 mb-[18px] text-center text-[15.5px] leading-[1.5] text-stone">{page.cardText}</p>
-              <LeadForm copy={page.form} placement="hero" locale={locale} pdf={page.pdf} ground="paper" />
+              <LeadForm copy={page.form} placement="hero" locale={locale} pdf={page.pdf} ground="paper" source={page.source} assetVersion={page.assetVersion} />
               <ul className="m-0 mt-[14px] flex list-none flex-wrap justify-center gap-x-4 gap-y-[6px] p-0 font-mono text-[11px] font-medium tracking-[0.05em] text-stone uppercase">
                 {page.trust.map((note) => (
                   <li key={note} className="flex items-center gap-[6px]">
@@ -224,7 +225,7 @@ export default function LeadPageView({ page, locale, brandName, homeLabel }: Lea
                 </h2>
                 <p className="mt-[14px] mb-0 text-[17px] leading-[1.6] text-paper/80">{page.finalText}</p>
               </div>
-              <LeadForm copy={page.form} placement="bottom" locale={locale} pdf={page.pdf} ground="ink" />
+              <LeadForm copy={page.form} placement="bottom" locale={locale} pdf={page.pdf} ground="ink" source={page.source} assetVersion={page.assetVersion} />
             </div>
           </div>
         </section>

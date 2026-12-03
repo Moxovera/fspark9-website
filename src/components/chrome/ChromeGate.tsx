@@ -5,7 +5,7 @@ import { usePathname } from "@/i18n/navigation";
 
 // Tek hedefli kampanya sayfaları: kendi header'ları var, site menüsü,
 // mobil randevu çubuğu ve Spark bülten kutusu gösterilmez. Footer kalır.
-const BARE_ROUTES = new Set<string>(["/uk-sme"]);
+const BARE_ROUTES = new Set<string>(["/uk-sme", "/katilim-haritasi"]);
 
 /** Sitenin çerçeve parçalarını yalın sayfalarda çizmez. */
 export default function ChromeGate({ children }: { children: ReactNode }) {

@@ -33,6 +33,8 @@ export const routing = defineRouting({
     '/newsletter-thank-you': { en: '/newsletter-thank-you', tr: '/bulten-tesekkurler' },
     // Lead sayfası: İngiltere KOBİ raporu PDF'i (iki dilde aynı yol).
     '/uk-sme': '/uk-sme',
+    // Lead sayfası: Türkiye katılım bankacılığı raporu PDF'i (iki dilde aynı yol).
+    '/katilim-haritasi': '/katilim-haritasi',
     '/impressum': '/impressum',
     '/terms': { en: '/terms', tr: '/kullanim-sartlari' },
     '/privacy': { en: '/privacy', tr: '/gizlilik' },

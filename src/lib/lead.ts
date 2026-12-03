@@ -26,7 +26,7 @@ export interface LeadPayload extends LeadUtm {
   email: string;
   lang: Locale;
   consent: boolean;
-  source: typeof LEAD_SOURCE;
+  source: string;
   form: LeadFormPlacement;
 }
 

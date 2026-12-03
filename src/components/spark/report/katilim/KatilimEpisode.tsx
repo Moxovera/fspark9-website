@@ -18,6 +18,7 @@ import KatilimReading from "@/components/spark/report/katilim/KatilimReading";
 import KatilimStory from "@/components/spark/report/katilim/KatilimStory";
 import KatilimTimeline from "@/components/spark/report/katilim/KatilimTimeline";
 import Psd3Text from "@/components/spark/report/psd3/Psd3Text";
+import { pdfLinkLabel } from "@/content/katilim-haritasi-lead";
 import { monoText } from "@/components/spark/decisions/styles";
 import type { KatilimEpisodeProps, ReportHead } from "@/types/content";
 
@@ -103,6 +104,9 @@ export default function KatilimEpisode({ report, locale, gate, portraitSrc, port
             ))}
           </ol>
           <KatilimReading label={readingLabel} text={short.reading} template={t} />
+          <div className="mt-5">
+            <TextLink href="/katilim-haritasi" label={pdfLinkLabel[locale]} />
+          </div>
           <div className="mt-[clamp(40px,6vw,64px)]">
             <KatilimMap map={map} locale={locale} calcLabel={calcLabel} template={t} />
           </div>

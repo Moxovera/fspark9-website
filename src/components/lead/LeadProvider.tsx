@@ -27,13 +27,13 @@ export function useLeadState() {
  * döner, sabit mobil düğme gönderimden sonra kaybolur ve hero kartını
  * izler. Sayfa görüntüleme olayı burada bir kez atılır.
  */
-export default function LeadProvider({ locale, children }: { locale: Locale; children: ReactNode }) {
+export default function LeadProvider({ locale, source, children }: { locale: Locale; source?: string; children: ReactNode }) {
   const [doneBy, setDoneBy] = useState<LeadFormPlacement | null>(null);
   const [heroCard, setHeroCard] = useState<HTMLElement | null>(null);
 
   useEffect(() => {
-    trackLead("lead_page_view", locale);
-  }, [locale]);
+    trackLead("lead_page_view", locale, source ? { source } : undefined);
+  }, [locale, source]);
 
   const markDone = useCallback((placement: LeadFormPlacement) => {
     setDoneBy((current) => current ?? placement);

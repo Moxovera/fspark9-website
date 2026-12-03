@@ -22,6 +22,7 @@ const STATIC_HREFS = [
   "/about",
   "/spark",
   "/uk-sme",
+  "/katilim-haritasi",
   "/impressum",
   "/terms",
   "/privacy",

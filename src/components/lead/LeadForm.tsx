@@ -16,14 +16,14 @@ const CUT = "[clip-path:polygon(0_0,100%_0,calc(100%-18px)_100%,0_100%)]";
  * kayıt arka planda gider (lib/lead.ts). Gizli `company` alanı bal tuzağı:
  * doluysa hiçbir şey gönderilmez.
  */
-export default function LeadForm({ copy, placement, locale, pdf, ground }: LeadFormProps) {
+export default function LeadForm({ copy, placement, locale, pdf, ground, source = LEAD_SOURCE, assetVersion = LEAD_ASSET_VERSION }: LeadFormProps) {
   const inputId = useId();
   const consentId = useId();
   const { doneBy, markDone } = useLeadState();
   const [error, setError] = useState("");
   const [consent, setConsent] = useState(true);
   const downloadRef = useRef<HTMLAnchorElement>(null);
-  const href = `/reports/${pdf}?v=${LEAD_ASSET_VERSION}`;
+  const href = `/reports/${pdf}?v=${assetVersion}`;
   const ink = ground === "ink";
 
   // Gönderen formun kutusu açılınca indirme kendiliğinden başlar.
@@ -43,8 +43,8 @@ export default function LeadForm({ copy, placement, locale, pdf, ground }: LeadF
       return;
     }
     setError("");
-    trackLead("lead_submit", locale, { form: placement });
-    submitLead({ email, lang: locale, consent, source: LEAD_SOURCE, form: placement, ...readUtm() });
+    trackLead("lead_submit", locale, { form: placement, source });
+    submitLead({ email, lang: locale, consent, source, form: placement, ...readUtm() });
     markPending(email);
     markDone(placement);
   }
@@ -65,7 +65,7 @@ export default function LeadForm({ copy, placement, locale, pdf, ground }: LeadF
           ref={downloadRef}
           href={href}
           download
-          onClick={() => trackLead("lead_pdf_download", locale, { form: placement })}
+          onClick={() => trackLead("lead_pdf_download", locale, { form: placement, source })}
           className={`inline-flex min-h-[52px] items-center justify-center gap-[10px] pr-[38px] pl-[22px] font-sans text-[16px] leading-none font-bold no-underline ${CUT} ${ink ? "bg-flare text-ink" : "w-full bg-ink text-paper"}`}
         >
           {copy.download}
