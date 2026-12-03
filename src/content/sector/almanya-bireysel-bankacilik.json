@@ -74,7 +74,7 @@
         },
         {
           "title": "Four foreign banks at the door.",
-          "text": "BBVA arrived in 2025, Chase in May 2026, Crédit Agricole in April and October 2026. Santander rebranded everything in Germany as Openbank. All of them open the door with deposits. [53] [44] [47] [49] [54]"
+          "text": "BBVA arrived in 2025, Chase in May 2026, Crédit Agricole in October 2026. Santander rebranded everything in Germany as Openbank. All of them open the door with deposits. [53] [44] [49] [54]"
         },
         {
           "title": "The investing app became a bank.",
@@ -86,7 +86,7 @@
         },
         {
           "title": "The war will get harder.",
-          "text": "The Altersvorsorgedepot starts on 1 January 2027, UniCredit takes control of Commerzbank in early 2027, and the newcomers are chasing billions in deposits by 2028. The years ahead will be the hardest of Germany's deposit war. [77] [23] [47]"
+          "text": "The Altersvorsorgedepot starts on 1 January 2027 and UniCredit takes control of Commerzbank in early 2027. The years ahead will be the hardest of Germany's deposit war. [77] [23]"
         }
       ],
       "reading": "German retail banking is no longer a product race, it is a deposit race. Everyone walks in through the same door: an account opened with a high rate. The winner will not be whoever collects the most money in the first four months, but whoever can keep it after month four."
@@ -138,7 +138,7 @@
           "size": 30.0,
           "label": "30m customers",
           "refs": "[21]",
-          "line": "18.6 percent market share in deposits, holding steady. Growth came from instant access accounts. [20]"
+          "line": "Growth came from instant access accounts. [19]"
         },
         {
           "key": "commerzbank",
@@ -230,7 +230,7 @@
           "size": 1.0,
           "label": "About 1m, targeting 2m by 2028",
           "refs": "[48]",
-          "line": "Targets deposit potential of up to 30 billion euros in Germany by 2028. [47]",
+          "line": "Since early summer Crédit Agricole Savings has paid 4.1 percent for four months, up to 25,000 euros. [48]",
           "newcomer": true,
           "calc": true,
           "calcNote": "The bank aims to double its customer base to 2 million. [48]"
@@ -549,8 +549,8 @@
         },
         {
           "title": "The newcomers' balance sheets want deposits.",
-          "text": "Crédit Agricole targets deposit potential of up to 30 billion euros by 2028. Chase promises a full product range by 2028, BBVA by 2027. These banks pay for scale, not for profit.",
-          "refs": "[47] [46] [52]"
+          "text": "Chase promises a full product range by 2028, BBVA by 2027. These banks pay for scale, not for profit.",
+          "refs": "[44] [46] [52]"
         },
         {
           "title": "App banks made interest permanent.",
@@ -594,8 +594,8 @@
             },
             {
               "name": "Volksbanken Raiffeisenbanken",
-              "text": "925 billion euros in deposits, 589 billion of it instant access, which grew 6.4 percent. 18.6 percent deposit market share. 6,813 branches and outlets, 17.5 million members.",
-              "refs": "[19] [20]"
+              "text": "925 billion euros in deposits, 589 billion of it instant access, which grew 6.4 percent. 6,813 branches and outlets, 17.5 million members.",
+              "refs": "[19]"
             }
           ],
           "reading": "The fortress still has a very strong weapon: people trust it with their salary, their card and their big savings. But it sets prices locally, one bank at a time. In a world where the same brand charges 0.95 euros per trade in one city and 1.95 in another, it is hard to fight a digital rival with a single price. The fortress's best card is its 20 million app users. The first fortress to put an investing and interest offer in front of them can close the gate. [79]"
@@ -682,8 +682,8 @@
             },
             {
               "name": "Crédit Agricole Deutschland",
-              "text": "A savings platform in April 2026, then a full bank with current account and Visa debit card at the end of October. It absorbed Creditplus: about 600 staff and 20 branches. Investing and broader lending from 2027.",
-              "refs": "[47] [49] [85]"
+              "text": "A full bank with current account and Visa debit card at the end of October. It absorbed Creditplus: about 600 staff and 20 branches. Investing and broader lending from 2027.",
+              "refs": "[48] [49] [85]"
             },
             {
               "name": "Openbank",
@@ -887,11 +887,11 @@
               null
             ],
             "refs": [
-              "[49] [47] [85]",
-              "[49] [47] [85]",
-              "[49] [47] [85]",
+              "[49] [85]",
+              "[49] [85]",
+              "[49] [85]",
               "[49]",
-              "[49] [47] [85]",
+              "[49] [85]",
               ""
             ]
           },
@@ -1542,7 +1542,7 @@
           "parts": [
             {
               "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im vierten Quartal 2025.",
-              "href": "https://www.bundesbank.de/de/presse/pressenotizen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
             }
           ]
         },
@@ -1685,8 +1685,7 @@
         {
           "parts": [
             {
-              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler statement, 10 March 2026.",
-              "href": "https://www.bvr.de/p.nsf/0/8E7A97E8FD9C0539C1258DB50036E41E/$file/Final%20BVR%20PK%20M%C3%BCller-Ziegler%20Statement_10.03.pdf"
+              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler statement, 10 March 2026."
             }
           ]
         },
@@ -1901,8 +1900,7 @@
         {
           "parts": [
             {
-              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 April 2026.",
-              "href": "https://credit-agricole.de/en/newsroom/the-channels/group-channel/credit-agricole-savings-a-new-simple-secure-and-comprehensive-digital-savings-platform-in-germany"
+              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 April 2026."
             }
           ]
         },
@@ -2288,7 +2286,7 @@
         },
         {
           "title": "Dört yabancı banka kapıda.",
-          "text": "BBVA 2025'te, Chase Mayıs 2026'da, Crédit Agricole Nisan ve Ekim 2026'da geldi. Santander tüm Alman markalarını Openbank'a çevirdi. Hepsi kapıyı mevduatla açıyor. [53] [44] [47] [49] [54]"
+          "text": "BBVA 2025'te, Chase Mayıs 2026'da, Crédit Agricole Ekim 2026'da geldi. Santander tüm Alman markalarını Openbank'a çevirdi. Hepsi kapıyı mevduatla açıyor. [53] [44] [49] [54]"
         },
         {
           "title": "Yatırım uygulaması banka oldu.",
@@ -2300,7 +2298,7 @@
         },
         {
           "title": "Savaş sertleşecek.",
-          "text": "Altersvorsorgedepot 1 Ocak 2027'de başlıyor, UniCredit 2027 başında Commerzbank'ın kontrolünü alıyor, yeni gelenler 2028'e kadar milyarlarca euro mevduat hedefliyor. Önümüzdeki yıllar Almanya'da mevduat savaşının en sert yılları olacak. [77] [23] [47]"
+          "text": "Altersvorsorgedepot 1 Ocak 2027'de başlıyor ve UniCredit 2027 başında Commerzbank'ın kontrolünü alıyor. Önümüzdeki yıllar Almanya'da mevduat savaşının en sert yılları olacak. [77] [23]"
         }
       ],
       "reading": "Almanya'da bireysel bankacılık artık bir ürün yarışı değil, bir mevduat yarışı. Herkes aynı kapıdan giriyor: yüksek faizle açılan bir hesap. Kazanan ilk dört ayda en çok parayı toplayan değil, dördüncü aydan sonra o parayı tutabilen olacak."
@@ -2352,7 +2350,7 @@
           "size": 30.0,
           "label": "30 milyon müşteri",
           "refs": "[21]",
-          "line": "Mevduatta pazar payı yüzde 18,6 ve sabit. Büyümeyi vadesiz hesaplar taşıdı. [20]"
+          "line": "Büyümeyi vadesiz hesaplar taşıdı. [19]"
         },
         {
           "key": "commerzbank",
@@ -2444,7 +2442,7 @@
           "size": 1.0,
           "label": "Yaklaşık 1 milyon, hedef 2028'e kadar 2 milyon",
           "refs": "[48]",
-          "line": "2028'e kadar Almanya'da 30 milyar euroya varan mevduat potansiyeli hedefliyor. [47]",
+          "line": "Yaz başından beri Crédit Agricole Savings dört ay yüzde 4,1 veriyor, 25.000 euroya kadar. [48]",
           "newcomer": true,
           "calc": true,
           "calcNote": "Banka müşteri sayısını iki katına çıkarıp 2 milyona ulaştırmayı hedefliyor. [48]"
@@ -2763,8 +2761,8 @@
         },
         {
           "title": "Yeni gelenlerin bilançosu mevduat istiyor.",
-          "text": "Crédit Agricole 2028'e kadar 30 milyar euroya varan mevduat potansiyeli hedefliyor. Chase 2028'e kadar, BBVA 2027'de tam ürün yelpazesi vaat ediyor. Bu bankalar kâr için değil, ölçek için faiz ödüyor.",
-          "refs": "[47] [46] [52]"
+          "text": "Chase 2028'e kadar, BBVA 2027'de tam ürün yelpazesi vaat ediyor. Bu bankalar kâr için değil, ölçek için faiz ödüyor.",
+          "refs": "[44] [46] [52]"
         },
         {
           "title": "Uygulama bankaları faizi kalıcı yaptı.",
@@ -2808,8 +2806,8 @@
             },
             {
               "name": "Volksbanken Raiffeisenbanken",
-              "text": "925 milyar euro mevduat, bunun 589 milyarı vadesiz ve vadesiz kısım yüzde 6,4 büyüdü. Mevduat pazar payı yüzde 18,6. 6.813 banka noktası, 17,5 milyon ortak.",
-              "refs": "[19] [20]"
+              "text": "925 milyar euro mevduat, bunun 589 milyarı vadesiz ve vadesiz kısım yüzde 6,4 büyüdü. 6.813 banka noktası, 17,5 milyon ortak.",
+              "refs": "[19]"
             }
           ],
           "reading": "Kalenin silahı hâlâ çok güçlü: insanlar maaşını, kartını ve büyük birikimini buraya emanet ediyor. Ama kale fiyatı yerelde, tek tek belirliyor. Aynı markanın bir şehirde 0,95, diğerinde 1,95 euroya işlem yaptırdığı bir dünyada, dijital rakiple tek bir fiyatla savaşmak zor. Kalenin en büyük kozu 20 milyon uygulama kullanıcısı. Bu kullanıcılara yatırım ve faiz teklifini ilk yapan kale, kapıyı kapatabilir. [79]"
@@ -2896,8 +2894,8 @@
             },
             {
               "name": "Crédit Agricole Deutschland",
-              "text": "Nisan 2026'da mevduat platformu, Ekim sonunda cari hesap ve Visa banka kartıyla tam banka. Creditplus'ı içine aldı: yaklaşık 600 çalışan, 20 şube. 2027'den itibaren yatırım ve daha geniş kredi ürünleri.",
-              "refs": "[47] [49] [85]"
+              "text": "Ekim sonunda cari hesap ve Visa banka kartıyla tam banka. Creditplus'ı içine aldı: yaklaşık 600 çalışan, 20 şube. 2027'den itibaren yatırım ve daha geniş kredi ürünleri.",
+              "refs": "[48] [49] [85]"
             },
             {
               "name": "Openbank",
@@ -3101,11 +3099,11 @@
               null
             ],
             "refs": [
-              "[49] [47] [85]",
-              "[49] [47] [85]",
-              "[49] [47] [85]",
+              "[49] [85]",
+              "[49] [85]",
+              "[49] [85]",
               "[49]",
-              "[49] [47] [85]",
+              "[49] [85]",
               ""
             ]
           },
@@ -3756,7 +3754,7 @@
           "parts": [
             {
               "label": "Deutsche Bundesbank, Geldvermögensbildung und Außenfinanzierung in Deutschland im vierten Quartal 2025.",
-              "href": "https://www.bundesbank.de/de/presse/pressenotizen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
+              "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/geldvermoegensbildung-und-aussenfinanzierung-in-deutschland-im-vierten-quartal-2025-993572"
             }
           ]
         },
@@ -3899,8 +3897,7 @@
         {
           "parts": [
             {
-              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler açıklaması, 10 Mart 2026.",
-              "href": "https://www.bvr.de/p.nsf/0/8E7A97E8FD9C0539C1258DB50036E41E/$file/Final%20BVR%20PK%20M%C3%BCller-Ziegler%20Statement_10.03.pdf"
+              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler açıklaması, 10 Mart 2026."
             }
           ]
         },
@@ -4115,8 +4112,7 @@
         {
           "parts": [
             {
-              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 Nisan 2026.",
-              "href": "https://credit-agricole.de/en/newsroom/the-channels/group-channel/credit-agricole-savings-a-new-simple-secure-and-comprehensive-digital-savings-platform-in-germany"
+              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 Nisan 2026."
             }
           ]
         },
