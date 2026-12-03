@@ -426,7 +426,8 @@
             "after": 2.25,
             "afterText": "2.25%",
             "term": "4 months",
-            "refs": "[6]"
+            "refs": "[6]",
+            "sub": "Estonian bank"
           },
           {
             "bank": "Chase",
@@ -435,7 +436,7 @@
             "after": 2.0,
             "afterText": "2.00%",
             "term": "4 months",
-            "refs": "[6]"
+            "refs": "[6] [44]"
           },
           {
             "bank": "DKB",
@@ -1532,7 +1533,7 @@
         {
           "parts": [
             {
-              "label": "Deutsche Bundesbank, Finanzierungsrechnung, Private Haushalte: Geldvermögen und Verbindlichkeiten, 1 Haziran 2026.",
+              "label": "Deutsche Bundesbank, Finanzierungsrechnung, Private Haushalte: Geldvermögen und Verbindlichkeiten, 1 June 2026.",
               "href": "https://www.bundesbank.de/resource/blob/809204/db358ada59efa2209f3ce8ed34563fce/472B63F073F071307366337C94F8C870/fr1d0902-data.pdf"
             }
           ]
@@ -1556,7 +1557,7 @@
         {
           "parts": [
             {
-              "label": "inside digital, Tagesgeld-Vergleich: Wo es jetzt die meisten Zinsen gibt, Ekim 2026.",
+              "label": "inside digital, Tagesgeld-Vergleich: Wo es jetzt die meisten Zinsen gibt, October 2026.",
               "href": "https://www.inside-digital.de/news/tagesgeld-bei-der-naechste-bank-gibt-es-3-prozent-zinsen"
             }
           ]
@@ -1572,7 +1573,7 @@
         {
           "parts": [
             {
-              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent, Temmuz 2026.",
+              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent (rate table: Bigbank, Chase, BBVA, Postbank), July 2026.",
               "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-lockt-mit-3-5-prozent/"
             }
           ]
@@ -1580,7 +1581,7 @@
         {
           "parts": [
             {
-              "label": "biallo, Postbank: 3,75 Prozent für Neugeld, Kasım 2026.",
+              "label": "biallo, Postbank: 3,75 Prozent für Neugeld, November 2026.",
               "href": "https://www.biallo.de/tagesgeld/news/postbank-tagesgeld-3-75-prozent-fuer-neugeld/"
             }
           ]
@@ -1588,7 +1589,7 @@
         {
           "parts": [
             {
-              "label": "Deutsche Bundesbank, Geldpolitische Beschlüsse, 29 Ekim 2026.",
+              "label": "Deutsche Bundesbank, Geldpolitische Beschlüsse, 29 October 2026.",
               "href": "https://www.bundesbank.de/resource/blob/959126/5e186f26f006772bbfb1bb528ff8b547/472B63F073F071307366337C94F8C870/2026-10-29-beschluesse-download.pdf"
             }
           ]
@@ -1596,7 +1597,7 @@
         {
           "parts": [
             {
-              "label": "Börse Online, Ab sofort mehr Zinsen bei Trade Republic, Haziran 2026.",
+              "label": "Börse Online, Ab sofort mehr Zinsen bei Trade Republic, June 2026.",
               "href": "https://www.boerse-online.de/nachrichten/aktien/ab-sofort-mehr-zinsen-bei-trade-republic-doch-lohnt-sich-das-angebot-noch-20402749.html"
             }
           ]
@@ -1604,7 +1605,7 @@
         {
           "parts": [
             {
-              "label": "Cash Online, EZB-Leitzinsen steigen: Diese Banken zahlen jetzt die besten Zinsen, Eylül 2026.",
+              "label": "Cash Online, EZB-Leitzinsen steigen: Diese Banken zahlen jetzt die besten Zinsen, September 2026.",
               "href": "https://www.cash-online.de/a/ezb-leitzinsen-steigen-diese-banken-zahlen-jetzt-die-besten-zinsen-725614/"
             }
           ]
@@ -1612,7 +1613,7 @@
         {
           "parts": [
             {
-              "label": "Börsen-Zeitung, EZB pausiert trotz hohem Inflationsdruck, Ekim 2026.",
+              "label": "Börsen-Zeitung, EZB pausiert trotz hohem Inflationsdruck, October 2026.",
               "href": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/ezb-pausiert-trotz-hohem-inflationsdruck"
             }
           ]
@@ -1652,7 +1653,7 @@
         {
           "parts": [
             {
-              "label": "IT Finanzmagazin, Sparkassen treiben Digitalisierung voran, 18 Mart 2026.",
+              "label": "IT Finanzmagazin, Sparkassen treiben Digitalisierung voran, 18 March 2026.",
               "href": "https://www.it-finanzmagazin.de/sparkassen-treiben-digitalisierung-und-wertpapieroffensive-voran-milliarden-fuer-zukunftsinvestitionen-241512/"
             }
           ]
@@ -1668,7 +1669,7 @@
         {
           "parts": [
             {
-              "label": "inside digital, Sparkasse erhöht Kontogebühren (Barkow Consulting verisi).",
+              "label": "inside digital, Sparkasse erhöht Kontogebühren (Barkow Consulting data).",
               "href": "https://www.inside-digital.de/news/sparkasse-erhoeht-kontogebuehren-kunden-bezahlen-mehr-oder-verlieren-ihr-konto"
             }
           ]
@@ -1684,7 +1685,7 @@
         {
           "parts": [
             {
-              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler açıklaması, 10 Mart 2026.",
+              "label": "BVR, Jahrespressekonferenz, Müller-Ziegler statement, 10 March 2026.",
               "href": "https://www.bvr.de/p.nsf/0/8E7A97E8FD9C0539C1258DB50036E41E/$file/Final%20BVR%20PK%20M%C3%BCller-Ziegler%20Statement_10.03.pdf"
             }
           ]
@@ -1708,7 +1709,7 @@
         {
           "parts": [
             {
-              "label": "Cash Online, Unicredit will ab 2027 die Kontrolle übernehmen, Kasım 2026.",
+              "label": "Cash Online, Unicredit will ab 2027 die Kontrolle übernehmen, November 2026.",
               "href": "https://www.cash-online.de/a/commerzbank-aktie-unicredit-will-ab-2027-die-kontrolle-uebernehmen-729808/"
             }
           ]
@@ -1724,7 +1725,7 @@
         {
           "parts": [
             {
-              "label": "ING Deutschland, Geschäftsjahr 2025 basın bülteni, 29 Ocak 2026.",
+              "label": "ING Deutschland, Geschäftsjahr 2025 press release, 29 January 2026.",
               "href": "https://www.ing.de/ueber-uns/presse/pressemitteilungen/geschaeftsjahr_2025/"
             }
           ]
@@ -1756,7 +1757,7 @@
         {
           "parts": [
             {
-              "label": "Trade Republic, Secondary basın bülteni, 17 Aralık 2025.",
+              "label": "Trade Republic, Secondary press release, 17 December 2025.",
               "href": "https://assets.traderepublic.com/assets/files/251217_Secondary_PressRelease_DE_DE2.pdf"
             }
           ]
@@ -1764,7 +1765,7 @@
         {
           "parts": [
             {
-              "label": "Trade Republic, 2,5 Milliarden Euro Zinsen ausgeschüttet, Ekim 2025.",
+              "label": "Trade Republic, 2,5 Milliarden Euro Zinsen ausgeschüttet, October 2025.",
               "href": "https://assets.traderepublic.com/assets/files/251015_TradeRepublic_PressRelease_Fixed_Income_DE_DE.pdf"
             }
           ]
@@ -1804,7 +1805,7 @@
         {
           "parts": [
             {
-              "label": "Der Standard, Trade Republic führt Kundensupport ein, Nisan 2026.",
+              "label": "Der Standard, Trade Republic führt Kundensupport ein, April 2026.",
               "href": "https://www.derstandard.at/story/3000000316708/trade-republic-fuehrt-kundensupport-ein"
             }
           ]
@@ -1812,7 +1813,7 @@
         {
           "parts": [
             {
-              "label": "biallo, Trade Republic reagiert auf Kritik: Neuer 24/7-Support, 21 Nisan 2026.",
+              "label": "biallo, Trade Republic reagiert auf Kritik: Neuer 24/7-Support, 21 April 2026.",
               "href": "https://www.biallo.de/depot/news/trade-republic-reagiert-auf-kritik-neuer-24-7-support-mit-echten-menschen/"
             }
           ]
@@ -1820,7 +1821,7 @@
         {
           "parts": [
             {
-              "label": "Trade Republic, Brad Pitt kampanyası basın bülteni, 12 Mayıs 2026.",
+              "label": "Trade Republic, Brad Pitt campaign press release, 12 May 2026.",
               "href": "https://assets.traderepublic.com/assets/files/PressRelease_Brad_Pitt_DE_DE.pdf"
             }
           ]
@@ -1828,7 +1829,7 @@
         {
           "parts": [
             {
-              "label": "finanzwissen, Trade Republic startet Firmendepot, Eylül 2026.",
+              "label": "finanzwissen, Trade Republic startet Firmendepot, September 2026.",
               "href": "https://finanzwissen.de/news/trade-republic-startet-firmendepot-25-prozent-zinsen-ohne-limit-fuer-gmbhs-und-ugs/"
             }
           ]
@@ -1836,7 +1837,7 @@
         {
           "parts": [
             {
-              "label": "FundResearch, Trade Republic erneut abgemahnt, 15 Ekim 2026.",
+              "label": "FundResearch, Trade Republic erneut abgemahnt, 15 October 2026.",
               "href": "https://www.fundresearch.de/banken/trade-republic-erneut-abgemahnt.php"
             }
           ]
@@ -1876,7 +1877,7 @@
         {
           "parts": [
             {
-              "label": "Chase, Chase launches in Germany with top rate savings account, 20 Mayıs 2026.",
+              "label": "Chase, Chase launches in Germany with top rate savings account, 20 May 2026.",
               "href": "https://media.chase.com/news/chase-launches-in-germany-with-top-rate-savings-account"
             }
           ]
@@ -1900,7 +1901,7 @@
         {
           "parts": [
             {
-              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 Nisan 2026.",
+              "label": "Crédit Agricole, Crédit Agricole Savings: a new digital savings platform in Germany, 15 April 2026.",
               "href": "https://credit-agricole.de/en/newsroom/the-channels/group-channel/credit-agricole-savings-a-new-simple-secure-and-comprehensive-digital-savings-platform-in-germany"
             }
           ]
@@ -1948,7 +1949,7 @@
         {
           "parts": [
             {
-              "label": "IT Finanzmagazin, BBVA Deutschland, 16 Nisan 2026.",
+              "label": "IT Finanzmagazin, BBVA Deutschland, 16 April 2026.",
               "href": "https://www.it-finanzmagazin.de/?p=242836"
             }
           ]
@@ -1980,7 +1981,7 @@
         {
           "parts": [
             {
-              "label": "N26, 2025 sonuçları basın bülteni, 25 Haziran 2026.",
+              "label": "N26, 2025 results press release, 25 June 2026.",
               "href": "https://n26.com/de-de/presse/pressemitteilung/n26-erzielt-2025-bruttoertraege-von-ueber-500m-euro-einen-rohertrag-von-350m-euro-und-erreicht-erstmals-profitabilitaet-auf-gesamtjahresbasis"
             }
           ]
@@ -1996,7 +1997,7 @@
         {
           "parts": [
             {
-              "label": "McKinsey, Privatkundengeschäft: Digitalbanken verschärfen den Wettbewerb, 30 Eylül 2025.",
+              "label": "McKinsey, Privatkundengeschäft: Digitalbanken verschärfen den Wettbewerb, 30 September 2025.",
               "href": "https://www.mckinsey.com/de/news/presse/2025-09-30-german-retail-banking-report-2025"
             }
           ]
@@ -2012,7 +2013,7 @@
         {
           "parts": [
             {
-              "label": "IT Finanzmagazin, Direktbanken auf dem Vormarsch (norisbank ve Innofact anketi), 27 Mart 2026.",
+              "label": "IT Finanzmagazin, Direktbanken auf dem Vormarsch (norisbank and Innofact survey), 27 March 2026.",
               "href": "https://www.it-finanzmagazin.de/direktbanken-auf-dem-vormarsch-digitales-banking-wird-fuer-viele-deutsche-zur-ersten-wahl-242037/"
             }
           ]
@@ -2028,7 +2029,7 @@
         {
           "parts": [
             {
-              "label": "biallo, Girokonto-Gebühren steigen: diese Banken bleiben kostenlos, 23 Şubat 2026.",
+              "label": "biallo, Girokonto-Gebühren steigen: diese Banken bleiben kostenlos, 23 February 2026.",
               "href": "https://www.biallo.de/konten-karten/news/girokonto-onlinebanking-preisunterschiede-2026/"
             }
           ]
@@ -2044,7 +2045,7 @@
         {
           "parts": [
             {
-              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, sunum, 17 Haziran 2026.",
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, presentation, 17 June 2026.",
               "href": "https://www.bundesbank.de/resource/blob/997850/d8e8acb1cf03ecba7adadb0d6031f369/472B63F073F071307366337C94F8C870/2026-06-17-zahlungsverhalten-praesentation-data.pdf"
             }
           ]
@@ -2052,7 +2053,7 @@
         {
           "parts": [
             {
-              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, basın bülteni.",
+              "label": "Deutsche Bundesbank, Zahlungsverhalten in Deutschland 2025, press release.",
               "href": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
             }
           ]
@@ -2068,7 +2069,7 @@
         {
           "parts": [
             {
-              "label": "financer, Privatkredit Statistiken Deutschland 2026 (Bundesbank MFI faiz istatistiği).",
+              "label": "financer, Privatkredit Statistiken Deutschland 2026 (Bundesbank MFI interest rate statistics).",
               "href": "https://financer.de/kredite/privatkredit-statistiken-deutschland/"
             }
           ]
@@ -2076,7 +2077,7 @@
         {
           "parts": [
             {
-              "label": "Capitalo, Ratenkredit-Zinsen: 8,99 % und höchster Stand seit 23 Jahren (smava, Bundesbank verisi).",
+              "label": "Capitalo, Ratenkredit-Zinsen: 8,99 % und höchster Stand seit 23 Jahren (smava, Bundesbank data).",
               "href": "https://www.capitalo.de/anbieter/capitalo/news/studie-ratenkredit-zinsen-23-jahres-hoch"
             }
           ]
@@ -2092,7 +2093,7 @@
         {
           "parts": [
             {
-              "label": "PwC, Baufinanzierungsstudie Q3 2026, 23 Kasım 2026.",
+              "label": "PwC, Baufinanzierungsstudie Q3 2026, 23 November 2026.",
               "href": "https://www.pwc.de/de/pressemitteilungen/2026/pwc-baufinanzierungsstudie-q3-2026-markt-bewegt-sich-zwischen-stabilisierung-und-neuorientierung.html"
             }
           ]
@@ -2124,7 +2125,7 @@
         {
           "parts": [
             {
-              "label": "Sparkasse.de, Rekord bei der Aktienanlage 2025 (DAI verisi).",
+              "label": "Sparkasse.de, Rekord bei der Aktienanlage 2025 (DAI data).",
               "href": "https://www.sparkasse.de/aktuelles/rekord-aktienanlage-2025.html"
             }
           ]
@@ -2148,7 +2149,7 @@
         {
           "parts": [
             {
-              "label": "Deutsche Rentenversicherung, Frühstart-Rente im Bundestag beschlossen, 19 Ekim 2026.",
+              "label": "Deutsche Rentenversicherung, Frühstart-Rente im Bundestag beschlossen, 19 October 2026.",
               "href": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261019_fruehstartrente_faq.html"
             }
           ]
@@ -2639,7 +2640,8 @@
             "after": 2.25,
             "afterText": "%2,25",
             "term": "4 ay",
-            "refs": "[6]"
+            "refs": "[6]",
+            "sub": "Estonya bankası"
           },
           {
             "bank": "Chase",
@@ -2648,7 +2650,7 @@
             "after": 2.0,
             "afterText": "%2,00",
             "term": "4 ay",
-            "refs": "[6]"
+            "refs": "[6] [44]"
           },
           {
             "bank": "DKB",
@@ -3785,7 +3787,7 @@
         {
           "parts": [
             {
-              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent, Temmuz 2026.",
+              "label": "biallo, BBVA-Girokonto lockt mit 3,5 Prozent (faiz tablosu: Bigbank, Chase, BBVA, Postbank), Temmuz 2026.",
               "href": "https://www.biallo.de/konten-karten/news/bbva-girokonto-lockt-mit-3-5-prozent/"
             }
           ]
