@@ -269,11 +269,13 @@ export default function RetailEpisode({ report, locale, gate, portraitSrc, portr
               {sources.items.map((s, i) => (
                 <li key={i} id={`source-${i + 1}`} className="mb-2 scroll-mt-[150px] [break-inside:avoid] target:bg-flare target:text-ink">
                   {s.parts.map((p) => (
-                    <span key={p.href}>
+                    <span key={p.label}>
                       {p.label}{" "}
-                      <a href={p.href} target="_blank" rel="noopener" className="[overflow-wrap:anywhere]">
-                        {p.href}
-                      </a>
+                      {p.href && (
+                        <a href={p.href} target="_blank" rel="noopener" className="[overflow-wrap:anywhere]">
+                          {p.href}
+                        </a>
+                      )}
                     </span>
                   ))}
                 </li>
