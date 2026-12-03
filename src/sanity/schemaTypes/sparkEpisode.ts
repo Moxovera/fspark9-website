@@ -1,6 +1,5 @@
 import { defineArrayMember, defineField, defineType, type ConditionalPropertyCallback, type SanityDocument } from "sanity";
 import { decisionFields } from "./sparkEpisodeDecisions";
-import { radarFields } from "./sparkEpisodeRadar";
 import { reportFields } from "./sparkEpisodeReport";
 import { storyFields } from "./sparkEpisodeStory";
 import { ls, lt, str } from "./fields";
@@ -21,9 +20,6 @@ import { ls, lt, str } from "./fields";
 // Sektör raporları Nº 01 (Bauspar, 2026-10-05): üçüncü şablon, `report`
 // (sparkEpisodeReport.ts). Her şablonun sekmesi sadece kendi layout'unda
 // görünür.
-//
-// On the Radar Nº 01 (finmid, 2026-10-11): dördüncü şablon, `radar`
-// (sparkEpisodeRadar.ts), gövdesi tek JSON.
 const layoutOf = (document: SanityDocument | undefined) => document?.layout ?? "story";
 const hideUnlessStory: ConditionalPropertyCallback = ({ document }) => layoutOf(document) !== "story";
 const hideUnlessDecisions: ConditionalPropertyCallback = ({ document }) => layoutOf(document) !== "decisions";
@@ -38,7 +34,6 @@ const hideUnlessDecisions: ConditionalPropertyCallback = ({ document }) => layou
 // Sektör raporları Nº 07 (Türkiye katılım bankacılığı haritası, 2026-12-02):
 // dokuzuncu şablon, `katilim`. Gövde yine reportBody (şekli SparkKatilimReport).
 const hideUnlessReport: ConditionalPropertyCallback = ({ document }) => !["report", "dora", "psd3", "kyc", "sme", "katilim"].includes(String(layoutOf(document)));
-const hideUnlessRadar: ConditionalPropertyCallback = ({ document }) => layoutOf(document) !== "radar";
 // Hazır görseller (2026-10-27): fotoğraf ve uygulama ekranları, hikâye ve
 // karar bloklarında. Bölüm alanlarının dışında ayrı dizi: seed chapters'ı
 // baştan yazıyor, görseller orada olsaydı her seed'de silinirdi.
@@ -53,7 +48,6 @@ export default defineType({
     { name: "story", title: "Story" },
     { name: "decisions", title: "Decisions" },
     { name: "report", title: "Report" },
-    { name: "radar", title: "Radar" },
   ],
   fields: [
     defineField({
@@ -79,8 +73,8 @@ export default defineType({
       title: "Page layout",
       type: "string",
       group: "meta",
-      description: "story: Bó gibi hikâye ve kart · decisions: Nuri gibi karar blokları · report: sektör raporu · dora: sektör raporu Nº 02 (Domino, Elif) · psd3: sektör raporu Nº 03 (PSD3, PSR ve FiDA) · kyc: sektör raporu Nº 04 (KYC ve KYB) · sme: sektör raporu Nº 05 (Almanya KOBİ bankacılığı) · katilim: sektör raporu Nº 07 (Türkiye katılım bankacılığı haritası) · radar: On the Radar",
-      options: { list: ["story", "decisions", "report", "dora", "psd3", "kyc", "sme", "katilim", "radar"], layout: "radio" },
+      description: "story: Bó gibi hikâye ve kart · decisions: Nuri gibi karar blokları · report: sektör raporu · dora: sektör raporu Nº 02 (Domino, Elif) · psd3: sektör raporu Nº 03 (PSD3, PSR ve FiDA) · kyc: sektör raporu Nº 04 (KYC ve KYB) · sme: sektör raporu Nº 05 (Almanya KOBİ bankacılığı) · katilim: sektör raporu Nº 07 (Türkiye katılım bankacılığı haritası)",
+      options: { list: ["story", "decisions", "report", "dora", "psd3", "kyc", "sme", "katilim"], layout: "radio" },
       initialValue: "story",
     }),
     defineField({ name: "city", title: "City", type: "string", group: "meta" }),
@@ -141,9 +135,6 @@ export default defineType({
       title: "Published at",
       type: "date",
       group: "meta",
-      description: "On the Radar'da bu gün \"radara girdiği gün\" olarak sayıda ve listede görünür; her radar sayısında zorunlu.",
-      validation: (r) =>
-        r.custom((value, context) => (context.document?.layout === "radar" && !value ? "Radar sayısında radara giriş tarihi zorunlu." : true)),
     }),
     defineField({ name: "lastCheckedAt", title: "Last checked at", type: "date", group: "meta" }),
     defineField({
@@ -191,7 +182,6 @@ export default defineType({
     }),
     ...decisionFields.map((field) => ({ ...field, group: "decisions", hidden: hideUnlessDecisions })),
     ...reportFields.map((field) => ({ ...field, group: "report", hidden: hideUnlessReport })),
-    ...radarFields.map((field) => ({ ...field, group: "radar", hidden: hideUnlessRadar })),
   ],
   preview: {
     select: { title: "subject.en", subtitle: "format.name.en" },

@@ -4,7 +4,6 @@ import { defineQuery } from "next-sanity";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { formatShortDate } from "@/lib/format";
 import { PREVIEW_EPISODES } from "@/sanity/lib/preview";
-import { toRadarEpisode } from "@/lib/radar";
 import type {
   ABOUT_PAGE_QUERYResult,
   CASES_QUERYResult,
@@ -34,8 +33,6 @@ import type {
   SparkStoryCard,
   SparkDecisionEpisode,
   SparkEpisodeEntry,
-  RadarBody,
-  SparkRadarEpisode,
   SparkReport,
   SparkReportBody,
   SparkDoraReport,
@@ -413,7 +410,7 @@ export const SPARK_HUB_QUERY = defineQuery(`{
     sparkFilm, newsletter,
     episode{ yourPickTemplate, roadTemplate, otherRoadsLabel, noteLabel, dayTemplate, nextTemplate, footnoteTemplate, sourceJoiner }
   },
-  "formats": *[_type == "sparkFormat"] | order(orderRank asc){
+  "formats": *[_type == "sparkFormat" && status != "archived"] | order(orderRank asc){
     number, name, slug, status, seo{ title, description }, description, openLabel, preparingLine,
     comingLabel, allIssuesLabel, daysUnit, line, startLabel, howLabel, howHeading,
     "howSteps": coalesce(howSteps[]{ title, body }, []), episodesLabel, closeHeading,
@@ -529,7 +526,7 @@ export async function getSparkHub(): Promise<Record<Locale, SparkHubContent>> {
 export const SPARK_EPISODES_QUERY = defineQuery(`*[_type == "sparkEpisode"
   && (status == "published" || ($preview && status in ["coming", "draft"] && previewLive == true))
   && defined(slug.en.current) && defined(slug.tr.current)] | order(number asc){
-    number, subject, hook, seo{ title, description }, publishedAt, lastCheckedAt, _createdAt, _updatedAt, layout,
+    number, subject, hook, seo{ title, description }, publishedAt, lastCheckedAt, _updatedAt, layout,
     launchDate, closureDate, durationLabel, gated,
     "slug": slug, "formatSlug": format->slug,
     hero, dayClock, interlude, lastDay, finalQuestion, next, sourcesLabel, correctionLine, closeHeading,
@@ -537,7 +534,7 @@ export const SPARK_EPISODES_QUERY = defineQuery(`*[_type == "sparkEpisode"
     "chapters": coalesce(chapters[]{ id, label, title, lead, "paragraphs": coalesce(paragraphs, []), card, decision }, []),
     "lessons": coalesce(lessons[]{ heading, body }, []),
     "sources": coalesce(sources[]{ n, "links": coalesce(links[]{ label, href }, []) }, []),
-    opening, standfirst, provenance, clock, intro, labels, view, service, reportBody, radarBody, country, cardLinkLabel,
+    opening, standfirst, provenance, clock, intro, labels, view, service, reportBody, cardLinkLabel,
     "ruler": ruler{ after, "ticks": coalesce(ticks[]{ date, label, caption }, []) },
     "images": coalesce(images[defined(image.asset)]{
       at, alt, caption, credit, href,
@@ -569,7 +566,7 @@ export async function getSparkEpisodes(): Promise<Record<Locale, SparkEpisodeEnt
   return perLocale((locale) =>
     raw.flatMap((doc): SparkEpisodeEntry[] => {
       const other: Locale = locale === "tr" ? "en" : "tr";
-      const { slug, formatSlug, publishedAt, lastCheckedAt, _createdAt, _updatedAt, launchDate, closureDate, durationLabel, images, ...rest } = doc;
+      const { slug, formatSlug, publishedAt, lastCheckedAt, _updatedAt, launchDate, closureDate, durationLabel, images, ...rest } = doc;
       if (!formatSlug || !slug) return [];
       const base = {
         slug: slug[locale].current,
@@ -619,10 +616,6 @@ export async function getSparkEpisodes(): Promise<Record<Locale, SparkEpisodeEnt
         const katilim = toKatilim(rest, locale);
         return katilim ? [{ ...base, layout: "katilim", story: katilim }] : [];
       }
-      if (rest.layout === "radar") {
-        const radar = toRadar(rest, locale, publishedAt ?? _createdAt.slice(0, 10));
-        return radar ? [{ ...base, layout: "radar", story: radar }] : [];
-      }
       return [{ ...base, layout: "story", story: toStory(rest, locale) }];
     }),
   );
@@ -630,7 +623,7 @@ export async function getSparkEpisodes(): Promise<Record<Locale, SparkEpisodeEnt
 
 type EpisodeDoc = Omit<
   SPARK_EPISODES_QUERYResult[number],
-  "slug" | "formatSlug" | "publishedAt" | "lastCheckedAt" | "_createdAt" | "_updatedAt" | "launchDate" | "closureDate" | "durationLabel" | "images"
+  "slug" | "formatSlug" | "publishedAt" | "lastCheckedAt" | "_updatedAt" | "launchDate" | "closureDate" | "durationLabel" | "images"
 >;
 
 /** Bó'da olmayan isteğe bağlı alanlar (Fidor) sonuçta hiç yer almasın, null da değil. */
@@ -762,16 +755,6 @@ function toDora(doc: EpisodeDoc, locale: Locale): SparkDoraReport | null {
   if (!raw) return null;
   const { number, subject, hook, seo } = localize(doc, locale);
   return { number, subject, hook, seo, ...(JSON.parse(raw) as SparkDoraReportBody) };
-}
-
-/**
- * On the Radar: ortak ve iki dilli gövde tek JSON; sayı, şirket adı, kanca, SEO ve ülke belgenin alanlarından.
- * `addedAt` radara girdiği gün (publishedAt); Studio'da boş kalırsa belgenin oluşturulduğu gün, yani siteye eklendiği gün.
- */
-function toRadar(doc: EpisodeDoc, locale: Locale, addedAt: string): SparkRadarEpisode | null {
-  if (!doc.radarBody) return null;
-  const { number, subject, hook, seo, country } = localize(doc, locale);
-  return toRadarEpisode(JSON.parse(doc.radarBody) as RadarBody, locale, { number, subject, hook, seo, country: country ?? "", addedAt });
 }
 
 function toCardMode(mode: string): SparkCardMode {

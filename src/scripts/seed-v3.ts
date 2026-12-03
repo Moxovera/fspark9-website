@@ -47,15 +47,6 @@
  *   --only=bauspar     sadece Bauspar belgesi yazılır; diğerlerine dokunulmaz.
  *   --publish-bauspar  status published, previewLive kalkar, eski "sırada" belgesi silinir.
  *
- * On the Radar (format 03) ve Nº 01 finmid ayrı iki adımda yazılır; ikisi de
- * sadece kendi belgesine dokunur (başka belgeye, başka bölümün bayrağına değil):
- *   --only=on-the-radar     sadece sparkFormat-on-the-radar.
- *   --only=radar-finmid     sadece sparkEpisode-on-the-radar-01 (yoksa draft +
- *                           previewLive ile oluşturulur). Gövde
- *                           src/content/radar/finmid.json'un kendisidir.
- *   --publish-radar-finmid  status published, previewLive kalkar
- *                           (--only=radar-finmid ile birlikte).
- *
  * Sektör raporları Nº 02 (DORA, layout "dora") Bauspar ile aynı: belge yoksa
  * draft + previewLive ile oluşturulur, durum sadece --publish-dora ile yazılır.
  *   --only=dora     sadece DORA belgesi yazılır; diğerlerine dokunulmaz.
@@ -110,7 +101,6 @@ import { fidor } from "../content/spark-fidor";
 import { yolt } from "../content/spark-yolt";
 import { xinja } from "../content/spark-xinja";
 import { bauspar } from "../content/spark-bauspar";
-import { radarBodies, radarDocFields } from "../content/spark-radar";
 import { legalSeo } from "../content/seo";
 import { en as enPrivacy, tr as trPrivacy } from "../content/legal/privacy";
 import { en as enCookies, tr as trCookies } from "../content/legal/cookies";
@@ -163,11 +153,6 @@ if (publishSme && !onlySme) throw new Error("--publish-de-sme needs --only=de-sm
 const onlyKatilim = process.argv.includes("--only=katilim-haritasi");
 const publishKatilim = process.argv.includes("--publish-katilim-haritasi");
 if (publishKatilim && !onlyKatilim) throw new Error("--publish-katilim-haritasi needs --only=katilim-haritasi.");
-const onlyOnTheRadar = process.argv.includes("--only=on-the-radar");
-const onlyRadarFinmid = process.argv.includes("--only=radar-finmid");
-const publishRadarFinmid = process.argv.includes("--publish-radar-finmid");
-if (publishRadarFinmid && !onlyRadarFinmid) throw new Error("--publish-radar-finmid needs --only=radar-finmid.");
-const radarOnly = onlyOnTheRadar || onlyRadarFinmid;
 /** Sadece ana sayfa açılışının video ve kanıt satırı alanları (YouTube kimliklerine dokunmaz). */
 const onlyHomeHero = process.argv.includes("--only=home-hero");
 /** Sadece ana sayfa Four services halkasındaki videonun metinleri (YouTube kimliklerine dokunmaz). */
@@ -661,8 +646,8 @@ function sparkSectionPatch() {
   };
 }
 
-const FORMAT_IDS = ["sparkFormat-the-last-day", "sparkFormat-sector-reports", "sparkFormat-on-the-radar"];
-const SINGULAR = [ls("The Last Day", "Son Gün"), ls("Sector report", "Sektör raporu"), ls("On the Radar", "On the Radar")];
+const FORMAT_IDS = ["sparkFormat-the-last-day", "sparkFormat-sector-reports"];
+const SINGULAR = [ls("The Last Day", "Son Gün"), ls("Sector report", "Sektör raporu")];
 
 function formatSets() {
   return spark[EN].formats.map((e, i) => {
@@ -1348,51 +1333,6 @@ function katilimPatch() {
   };
 }
 
-/**
- * On the Radar Nº 01 finmid. Gövde src/content/radar/finmid.json'un kendisi
- * (tek kaynak); sayı, şirket adı, kanca, SEO ve ülke de ondan. Durum sadece
- * --publish-radar-finmid ile yazılır: sonraki bir --only=spark yayındaki
- * bölümü geri çekmez. Belge yoksa draft + previewLive ile oluşturulur.
- */
-const RADAR_FINMID_ID = "sparkEpisode-on-the-radar-01";
-
-function radarFinmidStub(): SanityDocumentStub & { _id: string } {
-  return {
-    _id: RADAR_FINMID_ID,
-    _type: "sparkEpisode",
-    format: { _type: "reference", _ref: FORMAT_IDS[2] },
-    number: 1,
-    layout: "radar",
-    status: "draft",
-    previewLive: true,
-  };
-}
-
-function radarFinmidPatch() {
-  const body = radarBodies.finmid;
-  const e = radarDocFields(body, "en");
-  const t = radarDocFields(body, "tr");
-  return {
-    id: RADAR_FINMID_ID,
-    set: {
-      layout: "radar",
-      number: e.number,
-      subject: ls(e.subject, t.subject),
-      hook: lt(e.hook, t.hook),
-      seo: seo(e.seo, t.seo),
-      radarBody: JSON.stringify(body),
-      ...(publishRadarFinmid ? { status: "published" } : {}),
-      slug: { _type: "localeSlug", en: { _type: "slug", current: body.slug }, tr: { _type: "slug", current: body.slug } },
-      city: body.city,
-      country: body.country,
-      publishedAt: body.publishDate,
-      lastCheckedAt: body.publishDate,
-      ...cardLineSet("Nº 01", "On the Radar", "On the Radar"),
-    },
-    unset: publishRadarFinmid ? ["previewLive"] : [],
-  };
-}
-
 // Sektör raporları formatı Bauspar ile canlı oluyor (preparing yerine live, açma linki); --only=bauspar bunu da yazar.
 
 // Legal: src/content/legal/*.ts → legalBlock* (yalnızca Privacy ve Cookies,
@@ -1505,8 +1445,8 @@ async function guardPublished(
 }
 
 async function main() {
-  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), radarFinmidPatch()];
-  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || radarOnly || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
+  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch()];
+  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
   const creates = only
     ? []
     : onlySpark
@@ -1528,8 +1468,6 @@ async function main() {
         ...(onlyKyc ? [kycPatch()] : []),
         ...(onlySme ? [smePatch()] : []),
         ...(onlyKatilim ? [katilimPatch()] : []),
-        ...(onlyOnTheRadar ? [formatSets()[2]] : []),
-        ...(onlyRadarFinmid ? [radarFinmidPatch()] : []),
       ]
     : onlySpark
     ? sparkPatches
@@ -1541,9 +1479,8 @@ async function main() {
       ];
 
   // Formatlar yoksa önce boş olarak oluşturuluyor, sonra patch'le dolduruluyor.
-  // On the Radar bayrakları sadece kendi belgesini oluşturabilir.
   const existingFormats = await client.fetch<string[]>(`*[_type == "sparkFormat"]._id`);
-  const formatIdsToCreate = (onlyOnTheRadar ? [FORMAT_IDS[2]] : radarOnly || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
+  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
 
   await guardPublished(creates, patches);
 
@@ -1571,8 +1508,6 @@ async function main() {
   const tx = client.transaction();
   if (onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter) {
     // Sadece tek belge patch'i; bölüm taslakları oluşturulmaz.
-  } else if (radarOnly) {
-    if (onlyRadarFinmid) tx.createIfNotExists(radarFinmidStub());
   } else if (onlyDora) {
     tx.createIfNotExists(doraStub());
   } else if (onlyPsd3) {
@@ -1589,7 +1524,6 @@ async function main() {
     tx.createIfNotExists(yoltStub());
     tx.createIfNotExists(xinjaStub());
     tx.createIfNotExists({ _id: BAUSPAR_ID, _type: "sparkEpisode", format: { _type: "reference", _ref: FORMAT_IDS[1] }, number: 1, status: "draft", previewLive: true });
-    tx.createIfNotExists(radarFinmidStub());
     tx.createIfNotExists(doraStub());
     tx.createIfNotExists(psd3Stub());
     tx.createIfNotExists(kycStub());

@@ -19,7 +19,7 @@ export const lastDayFormatCopy: Record<Locale, { latest: string }> = {
 export const spark: Record<Locale, SparkHubContent> = {
   en: {
     seo: {
-      title: "Spark: fintech postmortems, sector reports and on the radar | fspark9",
+      title: "Spark: fintech postmortems and sector reports | fspark9",
       description:
         "Short, sharp formats that get companies moving. The Last Day and sector reports, numbered and dated.",
     },
@@ -163,24 +163,6 @@ export const spark: Record<Locale, SparkHubContent> = {
         allIssuesLabel: "All {n} issues",
         daysUnit: "days",
         line: "Market reads with our own notes and a clear view at the end.",
-        howSteps: [],
-        episodesLabel: "Issues",
-      },
-      {
-        number: "03",
-        name: "On the Radar",
-        slug: "on-the-radar",
-        status: "live",
-        seo: {
-          title: "On the Radar · Spark · fspark9",
-          description: "Companies with a well built business model, taken apart box by box on a business model canvas.",
-        },
-        description: "Companies with a well built business model, taken apart box by box.",
-        openLabel: "Open On the Radar",
-        comingIssues: [],
-        allIssuesLabel: "All issues",
-        daysUnit: "days",
-        line: "Companies with a well built business model, taken apart box by box.",
         howSteps: [],
         episodesLabel: "Issues",
       },
@@ -332,24 +314,6 @@ export const spark: Record<Locale, SparkHubContent> = {
         allIssuesLabel: "{n} sayının tümü",
         daysUnit: "gün",
         line: "Kendi notlarımızla pazar okumaları, sonunda net bir görüş.",
-        howSteps: [],
-        episodesLabel: "Sayılar",
-      },
-      {
-        number: "03",
-        name: "On the Radar",
-        slug: "on-the-radar",
-        status: "live",
-        seo: {
-          title: "On the Radar · Spark · fspark9",
-          description: "İyi kurulmuş iş modellerini iş modeli tuvalinde kutu kutu masaya yatırıyoruz.",
-        },
-        description: "İyi kurulmuş iş modellerini kutu kutu masaya yatırıyoruz.",
-        openLabel: "On the Radar'ı açın",
-        comingIssues: [],
-        allIssuesLabel: "Tüm sayılar",
-        daysUnit: "gün",
-        line: "İyi kurulmuş iş modellerini kutu kutu masaya yatırıyoruz.",
         howSteps: [],
         episodesLabel: "Sayılar",
       },

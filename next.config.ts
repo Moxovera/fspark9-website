@@ -59,6 +59,9 @@ const nextConfig: NextConfig = {
       // Xinja 2026-10-27'de Son Gün Nº 07'den Nº 05'e geçti; eski adres paylaşılmış olabilir.
       { source: "/spark/the-last-day/07-xinja", destination: "/spark/the-last-day/05-xinja", statusCode: 301 },
       { source: "/tr/spark/son-gun/07-xinja", destination: "/tr/spark/son-gun/05-xinja", statusCode: 301 },
+      // On the Radar 2026-12-03'te şimdilik kaldırıldı; format ve bölüm adresleri Spark girişine (geçici).
+      { source: "/spark/on-the-radar/:path*", destination: "/spark", permanent: false },
+      { source: "/tr/spark/on-the-radar/:path*", destination: "/tr/spark", permanent: false },
     ];
   },
 };

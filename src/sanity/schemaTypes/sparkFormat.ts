@@ -24,7 +24,8 @@ export default defineType({
       name: "status",
       title: "Status",
       type: "string",
-      options: { list: ["live", "preparing"] },
+      description: "archived: format sitede hiç görünmez (Spark girişi, alt menü, sayfası); belge ve bölümleri Studio'da kalır. On the Radar 2026-12-03'te arşivlendi.",
+      options: { list: ["live", "preparing", "archived"] },
       validation: (r) => r.required(),
     }),
     defineField({
