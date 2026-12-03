@@ -135,18 +135,6 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sector report",
-          number: "Nº 09",
-          title: "UK SME banking",
-          line: "The account now opens in an app. Credit, cards and the books still sit behind other doors.",
-          date: "3 Dec 2026",
-          linkLabel: "Read the report",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sector-reports", episodeSlug: "uk-sme" },
-          },
-        },
-        {
-          format: "Sector report",
           number: "Nº 08",
           title: "German retail banking",
           line: "3.5 trillion euros in deposits, two rate hikes, four new foreign banks. A map of Germany's deposit war.",
@@ -155,6 +143,18 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sector-reports", episodeSlug: "almanya-bireysel-bankacilik" },
+          },
+        },
+        {
+          format: "Sector report",
+          number: "Nº 09",
+          title: "UK SME banking",
+          line: "The account now opens in an app. Credit, cards and the books still sit behind other doors.",
+          date: "3 Dec 2026",
+          linkLabel: "Read the report",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sector-reports", episodeSlug: "uk-sme" },
           },
         },
         {
@@ -301,18 +301,6 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sektör raporu",
-          number: "Nº 09",
-          title: "İngiltere KOBİ bankacılığı",
-          line: "Hesap artık bir uygulamada açılıyor. Kredi, kart ve defter hâlâ ayrı kapılarda.",
-          date: "3 Ara 2026",
-          linkLabel: "Raporu okuyun",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sektor-raporlari", episodeSlug: "uk-sme" },
-          },
-        },
-        {
-          format: "Sektör raporu",
           number: "Nº 08",
           title: "Almanya bireysel bankacılık",
           line: "3,5 trilyon euro mevduat, iki faiz artışı, dört yeni yabancı banka. Almanya'da mevduat savaşının haritası.",
@@ -321,6 +309,18 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sektor-raporlari", episodeSlug: "almanya-bireysel-bankacilik" },
+          },
+        },
+        {
+          format: "Sektör raporu",
+          number: "Nº 09",
+          title: "İngiltere KOBİ bankacılığı",
+          line: "Hesap artık bir uygulamada açılıyor. Kredi, kart ve defter hâlâ ayrı kapılarda.",
+          date: "3 Ara 2026",
+          linkLabel: "Raporu okuyun",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sektor-raporlari", episodeSlug: "uk-sme" },
           },
         },
         {
