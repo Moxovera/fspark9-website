@@ -1904,11 +1904,11 @@
       "linksLabel": "Bu sorular üzerinde çalışıyorsanız",
       "links": [
         {
-          "label": "Embedded Finance",
+          "label": "Röntgen",
           "slug": "embedded-finance"
         },
         {
-          "label": "Expansion & GTM",
+          "label": "Expansion",
           "slug": "expansion-gtm"
         }
       ],
@@ -4680,11 +4680,11 @@
       "linksLabel": "If you're working on these questions",
       "links": [
         {
-          "label": "Embedded Finance",
+          "label": "Röntgen",
           "slug": "embedded-finance"
         },
         {
-          "label": "Expansion & GTM",
+          "label": "Expansion",
           "slug": "expansion-gtm"
         }
       ],

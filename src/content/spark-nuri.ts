@@ -463,10 +463,10 @@ export const nuri: Record<Locale, SparkDecisionEpisode> = {
       ]
     },
     service: {
-      label: "Service · Product & Strategy",
+      label: "Package · Advisory",
       heading: "Your own licence: when, with which partner, on which revenue model?",
-      body: "The decisions on Nuri's table sit on many fintech tables today. In Product & Strategy we settle them with your team and a clear recommendation: when to move to your own licence, which bank partner to choose, and whether the revenue model can carry both.",
-      ctaLabel: "See Product & Strategy",
+      body: "The decisions on Nuri's table sit on many fintech tables today. In Advisory we settle them with you and a clear recommendation: when to move to your own licence, which bank partner to choose, and whether the revenue model can carry both.",
+      ctaLabel: "See Advisory",
       service: "product-strategy" as const
     }
   },
@@ -923,10 +923,10 @@ export const nuri: Record<Locale, SparkDecisionEpisode> = {
       ]
     },
     service: {
-      label: "Hizmet · Ürün ve Strateji",
+      label: "Paket · Advisory",
       heading: "Kendi lisansın ne zaman, hangi ortakla, hangi gelir modeliyle?",
-      body: "Nuri'nin masasındaki kararlar bugün birçok fintech'in masasında duruyor. Kendi lisansına geçme zamanını, banka ortağı seçimini ve gelir modelinin bunları taşıyıp taşımadığını Ürün ve Strateji'de ekibinle birlikte, net bir öneriyle bağlıyoruz.",
-      ctaLabel: "Ürün ve Strateji'ye göz at",
+      body: "Nuri'nin masasındaki kararlar bugün birçok fintech'in masasında duruyor. Kendi lisansına geçme zamanını, banka ortağı seçimini ve gelir modelinin bunları taşıyıp taşımadığını Advisory'de seninle birlikte, net bir öneriyle bağlıyoruz.",
+      ctaLabel: "Advisory'ye göz at",
       service: "product-strategy" as const
     }
   }

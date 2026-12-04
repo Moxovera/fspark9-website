@@ -16,12 +16,16 @@
  * Son Gün Nº 01 (Bó) son sorusunun Zero to Live kartı metni ("ekibinizle
  * lansmana kadar" sözü kalktı, talimat §5). Gizlilik sayfasının Ön Kontrol
  * paragrafı ayrı: npm run seed:v3 -- --only=newsletter.
+ * Spark bölümleri ve raporlarındaki eski hizmet adları paketlere bağlanır
+ * (paketler-spark-renames.json: aynada yapılan değişikliklerin eski/yeni
+ * çiftleri). Sadece eski metne birebir eşit alanlar değişir.
  * switch, add'i de içerir.
  */
 import { createClient } from "next-sanity";
 
 import { apiVersion, dataset, projectId } from "../sanity/env";
 import { sparkEpisodes } from "../content/spark";
+import renames from "./paketler-spark-renames.json";
 import {
   caseSlicePatches,
   homeAddFields,
@@ -62,6 +66,51 @@ async function main() {
       id: "sparkEpisode-01-bo",
       set: { [`finalQuestion.options[_key=="${target._key}"].body`]: { _type: "localeText", en: en.body, tr: tr.body } },
     });
+  }
+
+  if (doSwitch) {
+    const map = new Map<string, string>(renames as [string, string][]);
+    const docs = await client.fetch<Record<string, unknown>[]>(
+      `*[_type in ["sparkEpisode", "sparkSection", "sparkFormat"] && !(_id in path("drafts.**"))]`,
+    );
+    for (const doc of docs) {
+      const set: Record<string, string> = {};
+      const walk = (value: unknown, path: string) => {
+        if (typeof value === "string") {
+          const next = map.get(value);
+          if (next !== undefined && path) set[path] = next;
+          // Sektör raporlarının gövdesi JSON metni (seed-v3 reportBodyJson): içindeki metinler değişir, sıra korunur.
+          if (/^reportBody\.(en|tr)$/.test(path) && value.startsWith("{")) {
+            let changed = false;
+            const swap = (node: unknown): unknown => {
+              if (typeof node === "string") {
+                const hit = map.get(node);
+                if (hit === undefined) return node;
+                changed = true;
+                return hit;
+              }
+              if (Array.isArray(node)) return node.map(swap);
+              if (node && typeof node === "object") return Object.fromEntries(Object.entries(node).map(([k, v]) => [k, swap(v)]));
+              return node;
+            };
+            const body = swap(JSON.parse(value));
+            if (changed) set[path] = JSON.stringify(body);
+          }
+        } else if (Array.isArray(value)) {
+          value.forEach((item, i) => {
+            const k = item && typeof item === "object" && "_key" in item ? (item as { _key: string })._key : null;
+            walk(item, k ? `${path}[_key=="${k}"]` : `${path}[${i}]`);
+          });
+        } else if (value && typeof value === "object") {
+          for (const [k, v] of Object.entries(value)) {
+            if (k.startsWith("_")) continue;
+            walk(v, path ? `${path}.${k}` : k);
+          }
+        }
+      };
+      walk(doc, "");
+      if (Object.keys(set).length) patches.push({ id: doc._id as string, set });
+    }
   }
 
   // Aynı tipte sabit _id dışında belge varsa (Studio'dan elle açılmış) uyar: kopya olmasın.

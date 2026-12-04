@@ -1108,11 +1108,11 @@
       "linksLabel": "Bu sorular üzerinde çalışıyorsanız",
       "links": [
         {
-          "label": "Embedded Finance",
+          "label": "Röntgen",
           "slug": "embedded-finance"
         },
         {
-          "label": "Product & Strategy",
+          "label": "Advisory",
           "slug": "product-strategy"
         }
       ]
@@ -2564,11 +2564,11 @@
       "linksLabel": "If you're working on these questions",
       "links": [
         {
-          "label": "Embedded Finance",
+          "label": "Röntgen",
           "slug": "embedded-finance"
         },
         {
-          "label": "Product & Strategy",
+          "label": "Advisory",
           "slug": "product-strategy"
         }
       ]
