@@ -741,57 +741,6 @@ export type WorkPage = {
   nextCaseLabel?: LocaleString;
 };
 
-export type ServicePage = {
-  _id: string;
-  _type: "servicePage";
-  _createdAt: string;
-  _updatedAt: string;
-  _rev: string;
-  slug: string;
-  order: number;
-  name: LocaleString;
-  shortLine?: LocaleText;
-  audience?: LocaleString;
-  slices?: Array<number>;
-  seo?: Seo;
-  opening?: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
-  };
-  steps?: Array<{
-    title?: LocaleString;
-    line?: LocaleText;
-    slices?: Array<number>;
-    _type: "serviceStep";
-    _key: string;
-  }>;
-  keep?: LocaleText;
-};
-
-export type ServicesPage = {
-  _id: string;
-  _type: "servicesPage";
-  _createdAt: string;
-  _updatedAt: string;
-  _rev: string;
-  title?: string;
-  seo?: Seo;
-  backLabel?: LocaleString;
-  opening?: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
-  };
-  servicePageLabels?: {
-    backLabel?: LocaleString;
-    stepsLabel?: LocaleString;
-    otherServicesLabel?: LocaleString;
-    keepLabel?: LocaleString;
-    ctaLabel?: LocaleString;
-  };
-};
-
 export type HomePage = {
   _id: string;
   _type: "homePage";
@@ -807,10 +756,7 @@ export type HomePage = {
     headlineSentences?: Array<{
       _key: string;
     } & LocaleString>;
-    cutWord?: LocaleString;
     intro?: LocaleText;
-    ctaLabel?: LocaleString;
-    secondaryLinkLabel?: LocaleString;
     portraitAlt?: LocaleString;
     portrait?: {
       asset?: {
@@ -855,30 +801,6 @@ export type HomePage = {
     title?: LocaleString;
     caption?: LocaleString;
     closeLabel?: LocaleString;
-  };
-  startWhereYouAre?: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    text?: LocaleText;
-    items?: Array<{
-      title?: LocaleString;
-      text?: LocaleText;
-      _type: "titleText";
-      _key: string;
-    }>;
-  };
-  fourServices?: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
-  };
-  servicesVideo?: {
-    youtubeIdTr?: string;
-    youtubeIdEn?: string;
-    durationLabel?: string;
-    buttonLabel?: LocaleString;
-    ariaLabel?: LocaleString;
-    title?: LocaleString;
   };
   work?: {
     label?: LocaleString;
@@ -962,13 +884,6 @@ export type CaseStudy = {
   name: LocaleString;
   subtitle?: LocaleText;
   market?: LocaleString;
-  services?: Array<{
-    _ref: string;
-    _type: "reference";
-    _weak?: boolean;
-    _key: string;
-    [internalGroqTypeReferenceTo]?: "servicePage";
-  }>;
   slices?: Array<number>;
   tags?: LocaleString;
   problem?: {
@@ -1039,17 +954,12 @@ export type SiteSettings = {
   brandName?: string;
   homeLabel?: LocaleString;
   packagesLabel?: LocaleString;
-  servicesLabel?: LocaleString;
   nav?: Array<{
     label?: LocaleString;
     href?: "/work" | "/about" | "/spark" | "/impressum" | "/privacy" | "/cookies" | "/terms";
     _type: "navLink";
     _key: string;
   }>;
-  servicesMenu?: {
-    label?: LocaleString;
-    heading?: LocaleString;
-  };
   bookLabel?: LocaleString;
   menuLabel?: LocaleString;
   menuOpenLabel?: LocaleString;
@@ -1265,7 +1175,7 @@ export type Geopoint = {
   alt?: number;
 };
 
-export type AllSanitySchemaTypes = SparkRecordBlock | SparkChoiceDecision | SparkRulerTick | SparkChoiceOption | SparkSource | SparkFinalOption | SparkChapter | SparkDecision | SparkDecisionOption | SparkServiceTag | SparkStoryCard | SparkEpisode | LocaleString | LocaleText | SanityImageCrop | SanityImageHotspot | Seo | LocaleSlug | SparkFormat | SparkSection | LegalPage | PageHero | AboutPage | QuickCheck | Package | WorkPage | ServicePage | ServicesPage | HomePage | CaseStudy | SiteSettings | LegalBlockTable | LegalBlockList | LegalBlockField | LegalBlockBold | LegalBlockSubheading | LegalBlockHeading | LegalBlockDiv | NoteHighlight | StatHighlight | Slug | SanityImagePaletteSwatch | SanityImagePalette | SanityImageDimensions | SanityImageMetadata | SanityFileAsset | SanityAssetSourceData | SanityImageAsset | Geopoint;
+export type AllSanitySchemaTypes = SparkRecordBlock | SparkChoiceDecision | SparkRulerTick | SparkChoiceOption | SparkSource | SparkFinalOption | SparkChapter | SparkDecision | SparkDecisionOption | SparkServiceTag | SparkStoryCard | SparkEpisode | LocaleString | LocaleText | SanityImageCrop | SanityImageHotspot | Seo | LocaleSlug | SparkFormat | SparkSection | LegalPage | PageHero | AboutPage | QuickCheck | Package | WorkPage | HomePage | CaseStudy | SiteSettings | LegalBlockTable | LegalBlockList | LegalBlockField | LegalBlockBold | LegalBlockSubheading | LegalBlockHeading | LegalBlockDiv | NoteHighlight | StatHighlight | Slug | SanityImagePaletteSwatch | SanityImagePalette | SanityImageDimensions | SanityImageMetadata | SanityFileAsset | SanityAssetSourceData | SanityImageAsset | Geopoint;
 export declare const internalGroqTypeReferenceTo: unique symbol;
 // Source: ./src/sanity/lib/content.ts
 // Variable: SITE_CHROME_QUERY

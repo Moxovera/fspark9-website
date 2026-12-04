@@ -21,13 +21,6 @@ export default defineType({
     ls("name", "Name", { group: "summary", required: true }),
     lt("subtitle", "One line", { group: "summary" }),
     ls("market", "Market", { group: "summary" }),
-    defineField({
-      name: "services",
-      title: "Services",
-      type: "array",
-      group: "summary",
-      of: [defineArrayMember({ type: "reference", to: [{ type: "servicePage" }] })],
-    }),
     { ...slicesField(), group: "summary" },
     ls("tags", "Tags line", { group: "summary", description: "Satırda görünen hizmet adları." }),
     group("problem", "Where they were stuck", [ls("label", "Label"), lt("lead", "Lead"), lt("body", "Body")], { group: "story" }),

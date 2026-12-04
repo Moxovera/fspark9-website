@@ -16,8 +16,6 @@ import legalBlockList from "./objects/legalBlockList";
 import legalBlockTable from "./objects/legalBlockTable";
 import siteSettings from "./siteSettings";
 import homePage from "./homePage";
-import servicesPage from "./servicesPage";
-import servicePage from "./servicePage";
 import workPage from "./workPage";
 import caseStudy from "./caseStudy";
 import packageDoc from "./package";
@@ -31,7 +29,7 @@ import { sparkEpisodeStoryTypes } from "./sparkEpisodeStory";
 import { sparkEpisodeDecisionTypes } from "./sparkEpisodeDecisions";
 
 /** Tek belgeli tipler: Studio'da liste değil doğrudan belge açılır, yeni oluşturulamaz. */
-export const SINGLETONS = ["siteSettings", "homePage", "servicesPage", "workPage", "aboutPage", "sparkSection", "quickCheck"] as const;
+export const SINGLETONS = ["siteSettings", "homePage", "workPage", "aboutPage", "sparkSection", "quickCheck"] as const;
 
 export const schema: { types: SchemaTypeDefinition[] } = {
   types: [
@@ -51,8 +49,6 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     legalBlockTable,
     siteSettings,
     homePage,
-    servicesPage,
-    servicePage,
     workPage,
     caseStudy,
     packageDoc,

@@ -1,9 +1,8 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { group, ls, lsList, str } from "./fields";
 
-// Site çerçevesi: header, Services menüsü, footer, randevu penceresi,
+// Site çerçevesi: header, footer, randevu penceresi,
 // yasal sayfa sekmeleri ve her sayfanın sonundaki "Next step" bloğu.
-// Dört hizmetin adı ve satırı servicePage belgelerinden geliyor.
 
 const PATHS = ["/work", "/about", "/spark", "/impressum", "/privacy", "/cookies", "/terms"];
 
@@ -40,9 +39,7 @@ export default defineType({
     str("brandName", "Brand name (screen readers)", { group: "header" }),
     ls("homeLabel", "Logo link label (screen readers)", { group: "header" }),
     ls("packagesLabel", "Packages link (first menu item)", { group: "header", description: "Ana sayfanın Paketler bölümüne gider." }),
-    ls("servicesLabel", "Services menu button (unused)", { group: "header", hidden: true }),
     defineField({ name: "nav", title: "Links after Packages", type: "array", of: [navLink], group: "header" }),
-    group("servicesMenu", "Services menu panel (unused)", [ls("label", "Label"), ls("heading", "Heading")], { group: "header", hidden: true }),
     ls("bookLabel", "Book button", { group: "header" }),
     ls("menuLabel", "Mobile menu name (screen readers)", { group: "header" }),
     ls("menuOpenLabel", "Open menu (screen readers)", { group: "header" }),

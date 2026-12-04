@@ -19,19 +19,6 @@ export const structure: StructureResolver = (S) =>
         .child(S.documentTypeList("package").title("Packages").defaultOrdering([{ field: "order", direction: "asc" }])),
       singleton(S, "quickCheck", "Ön Kontrol (Quick Check)"),
       S.listItem()
-        .title("Services")
-        .child(
-          S.list()
-            .title("Services")
-            .items([
-              singleton(S, "servicesPage", "Services page"),
-              S.listItem()
-                .title("The four services")
-                .schemaType("servicePage")
-                .child(S.documentTypeList("servicePage").title("The four services").defaultOrdering([{ field: "order", direction: "asc" }])),
-            ]),
-        ),
-      S.listItem()
         .title("Work")
         .child(
           S.list()

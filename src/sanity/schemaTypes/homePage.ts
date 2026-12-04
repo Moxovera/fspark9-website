@@ -1,7 +1,7 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { figureList, group, introFilmFields, ls, lsList, lt, singletonTitle, str, titleTextList, portraitField } from "./fields";
 
-// Ana sayfa. Dört hizmet servicePage belgelerinden, Spark kartları
+// Ana sayfa. Paket kartları package belgelerinden, Spark kartları
 // bölümlerden (sparkEpisode) geliyor; burada sadece bölüm metinleri.
 
 export default defineType({
@@ -11,8 +11,6 @@ export default defineType({
   groups: [
     { name: "opening", title: "Opening", default: true },
     { name: "packages", title: "01 Packages" },
-    { name: "start", title: "Old: Start where you are" },
-    { name: "services", title: "Old: Four services" },
     { name: "work", title: "02 Work" },
     { name: "withMe", title: "03 With me" },
     { name: "spark", title: "Spark" },
@@ -27,10 +25,7 @@ export default defineType({
       [
         lsList("eyebrowParts", "Eyebrow parts", { description: "Mobilde sadece ilki ve sonuncusu görünür." }),
         lsList("headlineSentences", "Headline, one sentence per line"),
-        ls("cutWord", "Flare cut (end of the last sentence)"),
         lt("intro", "Intro"),
-        ls("ctaLabel", "Button"),
-        ls("secondaryLinkLabel", "Second link"),
         ls("portraitAlt", "Portrait alt text"),
         portraitField,
         lt("heroTextMobile", "Intro, phone only", { description: "Telefonda Intro yerine bu kısa metin görünür. Boşsa Intro." }),
@@ -72,36 +67,6 @@ export default defineType({
       "Hero video",
       introFilmFields(),
       { group: "opening", description: "Açılıştaki fspark9 imaj filmi. About sayfasının kendi filmi var (About → Intro video)." },
-    ),
-    group(
-      "startWhereYouAre",
-      "Start where you are",
-      [ls("label", "Label"), ls("heading", "Heading"), lt("text", "Text"), titleTextList("items", "Cards")],
-      { group: "start" },
-    ),
-    group("fourServices", "Four services", [ls("label", "Label"), ls("heading", "Heading"), lt("intro", "Intro")], {
-      group: "services",
-      description: "Hizmet satırları Services belgelerinden, sıralarına göre.",
-    }),
-    group(
-      "servicesVideo",
-      "Services video",
-      [
-        str("youtubeIdTr", "YouTube ID (Turkish video)", {
-          description: "Sadece kimlik, ör. youtube.com/watch?v=XXXXXXXXXXX ya da youtube.com/shorts/XXXXXXXXXXX adresindeki XXXXXXXXXXX. Boşsa TR sayfada halkanın ortası boş kalır.",
-        }),
-        str("youtubeIdEn", "YouTube ID (English video)", {
-          description: "Sadece kimlik. Boşsa EN sayfada halkanın ortası boş kalır.",
-        }),
-        str("durationLabel", "Duration", { description: "Düğmedeki ve penceredeki süre, ör. 0:30. Video değişirse bu da değişir." }),
-        ls("buttonLabel", "Button"),
-        ls("ariaLabel", "Button label for screen readers", { description: "Süreyi içerir, ör. Hizmetler videosunu izle, 30 saniye." }),
-        ls("title", "Window title", { description: "Bölüm başlığıyla aynı." }),
-      ],
-      {
-        group: "services",
-        description: "Four services halkasının ortasındaki dikey (4:5) video. Önizleme klibi ve poster repoda (public/video), burada değil.",
-      },
     ),
     group(
       "work",

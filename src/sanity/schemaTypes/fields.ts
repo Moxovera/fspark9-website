@@ -83,7 +83,7 @@ export const slicesField = (name = "slices", title = "Slices (1 to 8)") =>
       }),
   });
 
-/** Belge içinde tekil bir slug (caseStudy, servicePage). */
+/** Belge içinde tekil bir slug (caseStudy). */
 export const uniqueSlug = (type: string) =>
   defineField({
     name: "slug",

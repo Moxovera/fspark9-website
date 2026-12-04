@@ -1,6 +1,6 @@
 import { defineField, defineType } from "sanity";
 
-// content.ts: PageSeo — homePage/siteSettings/workPage/servicesPage/
+// content.ts: PageSeo — homePage/siteSettings/workPage/
 // storyPage/legalPage'e opsiyonel bir alan olarak eklenir. ogImage
 // şimdilik boş bırakılıyor (bkz. seed-content.ts), şema hazır.
 export default defineType({
