@@ -22,21 +22,6 @@ export function aboutPreviewSources(locale: string): HeroPreviewSources {
 }
 
 /**
- * Four services halkasının ortasındaki hizmetler videosunun önizlemesi ve
- * posteri (videonun açılış başlığı, kare kırpılmış). Üretim:
- * docs/services-video-check/build-clips.py.
- */
-export function servicesPreviewSources(locale: string): HeroPreviewSources {
-  const lang = locale === "tr" ? "tr" : "en";
-  return {
-    mp4: `/video/services-preview-${lang}.mp4`,
-    webm: `/video/services-preview-${lang}.webm`,
-    poster: `/video/services-poster-${lang}.webp`,
-    posterAvif: `/video/services-poster-${lang}.avif`,
-  };
-}
-
-/**
  * Spark sayfası açılışındaki film kartının önizlemesi ve posteri (filmin
  * "No more boring blogs." anı, 4:5, tam kare). Üretim:
  * docs/spark-film-check/build-clips.py.

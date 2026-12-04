@@ -1,4 +1,5 @@
 import ReportGate from "@/components/spark/gate/ReportGate";
+import { PACKAGES_HREF } from "@/lib/packages";
 import CutWord from "@/components/brand/CutWord";
 import TextLink from "@/components/brand/TextLink";
 import SparkTicker from "@/components/spark/hub/SparkTicker";
@@ -273,7 +274,7 @@ export default function SmeEpisode({ report, locale, gate }: SmeEpisodeProps) {
               <span className={`${small} text-dust`}>{note.linksLabel}</span>
               <div className="flex flex-wrap gap-x-8">
                 {note.links.map((l) => (
-                  <TextLink key={l.slug} href={{ pathname: "/services/[slug]", params: { slug: l.slug } }} label={l.label} ground="ink" />
+                  <TextLink key={l.slug} href={PACKAGES_HREF} label={l.label} ground="ink" />
                 ))}
               </div>
             </div>

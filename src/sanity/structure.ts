@@ -14,6 +14,11 @@ export const structure: StructureResolver = (S) =>
       S.divider(),
       singleton(S, "homePage", "Home"),
       S.listItem()
+        .title("Packages")
+        .schemaType("package")
+        .child(S.documentTypeList("package").title("Packages").defaultOrdering([{ field: "order", direction: "asc" }])),
+      singleton(S, "quickCheck", "Ön Kontrol (Quick Check)"),
+      S.listItem()
         .title("Services")
         .child(
           S.list()

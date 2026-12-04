@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
+import { PACKAGES_HREF } from "@/lib/packages";
 import { Link } from "@/i18n/navigation";
 import FootnoteText from "@/components/spark/episode/FootnoteText";
 import { fill } from "@/lib/format";
@@ -134,7 +135,7 @@ export default function DecisionTable({ decision, labels }: DecisionTableProps) 
                 <span key={tag.name} className="inline-flex items-center gap-2">
                   {i > 0 && <span aria-hidden="true">·</span>}
                   <Link
-                    href={{ pathname: "/services/[slug]", params: { slug: tag.service } }}
+                    href={PACKAGES_HREF}
                     className="inline-flex min-h-11 items-center text-dust underline-offset-4 hover:text-paper hover:underline"
                   >
                     {tag.name}

@@ -23,7 +23,7 @@ const SPARK_EPISODE_PATTERN = "/spark/[formatSlug]/[episodeSlug]";
  * yerinde yeniden render oluyor — gerçek bir "aynı sayfada kal" kavramı
  * yok, çünkü zaten route değişmiyor. Next.js'te gerçek route'lar
  * olduğu için burada path-preserving olması gerekiyor: kullanıcı
- * /services'teyken dile geçince /tr/services'e gitmeli, ana sayfaya
+ * /about'tayken dile geçince /tr/about'a gitmeli, ana sayfaya
  * değil. `usePathname()` next-intl'in locale önekini zaten
  * çıkarıyor, `Link`'in `locale` prop'u hedef dile göre doğru URL'i
  * kuruyor — bu yüzden client sınırı sadece bu okuma için gerekiyor,

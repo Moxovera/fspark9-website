@@ -1,4 +1,5 @@
 import ReportGate from "@/components/spark/gate/ReportGate";
+import { PACKAGES_HREF } from "@/lib/packages";
 import CutButton from "@/components/brand/CutButton";
 import CutWord from "@/components/brand/CutWord";
 import Portrait from "@/components/brand/Portrait";
@@ -307,7 +308,7 @@ export default function KatilimEpisode({ report, locale, gate, portraitSrc, port
             <p className="mt-[18px] mb-0 max-w-[58ch] text-dust">{close.text}</p>
             <div className="mt-[30px] flex flex-wrap items-center gap-x-[26px] gap-y-3">
               <CutButton label={close.bookLabel} />{" "}
-              <TextLink href={{ pathname: "/services/[slug]", params: { slug: close.serviceSlug } }} label={close.serviceLabel} ground="ink" />{" "}
+              <TextLink href={PACKAGES_HREF} label={close.serviceLabel} ground="ink" />{" "}
               <a href="#story" className="inline-flex min-h-11 items-center text-[15.5px] text-paper">
                 {close.storyLabel}
               </a>

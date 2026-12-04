@@ -54,7 +54,7 @@ export const cases: Record<Locale, CaseContent[]> = {
       subtitle: "Europe’s first interest free, digital only bank.",
       market: "Germany",
       tags: "Zero to Live",
-      services: ["zero-to-live"],
+      slices: [1, 2, 3, 4, 5, 6, 7, 8],
       problem: {
         label: "Where they were stuck",
         lead: "Albaraka Türk wanted to serve Europe’s Muslim community.",
@@ -92,7 +92,7 @@ export const cases: Record<Locale, CaseContent[]> = {
       subtitle: "From a money transfer app to a digital bank, now live in the UK.",
       market: "Germany, Austria, UK",
       tags: "Zero to Live, Expansion & GTM",
-      services: ["zero-to-live", "expansion-gtm"],
+      slices: [1, 2, 3, 4, 5, 6, 7, 8],
       problem: {
         label: "Where they were stuck",
         lead: "RUUT was a single purpose transfer app for Turks in Germany and Austria.",
@@ -128,7 +128,7 @@ export const cases: Record<Locale, CaseContent[]> = {
       subtitle: "Avrupa’nın ilk faizsiz ve sadece dijital bankası.",
       market: "Almanya",
       tags: "Sıfırdan Canlıya",
-      services: ["zero-to-live"],
+      slices: [1, 2, 3, 4, 5, 6, 7, 8],
       problem: {
         label: "Nerede tıkanmışlardı",
         lead: "Albaraka Türk, Avrupa’daki Müslüman topluluğa ulaşmak istiyordu.",
@@ -166,7 +166,7 @@ export const cases: Record<Locale, CaseContent[]> = {
       subtitle: "Para transferi uygulamasından dijital bankaya, şimdi İngiltere’de canlıda.",
       market: "Almanya, Avusturya, İngiltere",
       tags: "Sıfırdan Canlıya, Açılım ve Pazara Çıkış",
-      services: ["zero-to-live", "expansion-gtm"],
+      slices: [1, 2, 3, 4, 5, 6, 7, 8],
       problem: {
         label: "Nerede tıkanmışlardı",
         lead: "RUUT, Almanya ve Avusturya’daki Türkler için tek işlevli bir transfer uygulamasıydı.",

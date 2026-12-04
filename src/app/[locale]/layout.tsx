@@ -15,12 +15,14 @@ import ChromeGate from "@/components/chrome/ChromeGate";
 import MobileBookingBar from "@/components/chrome/MobileBookingBar";
 import BookingProvider from "@/components/booking/BookingProvider";
 import BookingOverlay from "@/components/booking/BookingOverlay";
+import QuickCheckProvider from "@/components/quick-check/QuickCheckProvider";
+import QuickCheckModal from "@/components/quick-check/QuickCheckModal";
 import { SparkAltSlugProvider } from "@/components/chrome/SparkAltSlugContext";
 import { MobileMenuProvider } from "@/components/chrome/MobileMenuContext";
 import NewsletterBox from "@/components/spark/newsletter/NewsletterBox";
 import { VideoOpenProvider } from "@/components/ui/VideoOpenContext";
 import JsClass from "@/components/ui/JsClass";
-import { getChrome, getSparkHub } from "@/sanity/lib/content";
+import { getChrome, getQuickCheck, getSparkHub } from "@/sanity/lib/content";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { SITE_SEO_QUERY, SITE_LOGO_QUERY, toSiteSeo, toSiteLogo } from "@/sanity/lib/queries";
 import type { SITE_SEO_QUERYResult, SITE_LOGO_QUERYResult } from "@/sanity/types";
@@ -69,17 +71,19 @@ export default async function LocaleLayout({
   // Statik render için (next-intl): locale headers()'tan değil buradan.
   setRequestLocale(locale);
 
-  // Çerçeve (header, menü, footer, randevu penceresi) siteSettings ve
-  // servicePage belgelerinden.
-  const [site, sparkHub, logoResult] = await Promise.all([
+  // Çerçeve (header, menü, footer, randevu penceresi) siteSettings'ten, Ön
+  // Kontrol penceresi quickCheck belgesinden.
+  const [site, sparkHub, quickCheckAll, logoResult] = await Promise.all([
     getChrome(),
     getSparkHub(),
+    getQuickCheck(),
     sanityFetch<SITE_LOGO_QUERYResult>({
       query: SITE_LOGO_QUERY,
       tags: ["siteSettings"],
     }),
   ]);
-  const { chrome, services, calLink } = site[locale];
+  const { chrome, calLink } = site[locale];
+  const quickCheck = quickCheckAll[locale];
   const newsletter = sparkHub[locale].newsletter;
   const logo = toSiteLogo(logoResult);
 
@@ -121,20 +125,26 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <SparkAltSlugProvider>
             <BookingProvider>
-              <MobileMenuProvider>
-                <VideoOpenProvider>
-                  <ChromeGate>
-                    <Header chrome={chrome} newsletter={newsletter} services={services} locale={locale} />
-                  </ChromeGate>
-                  {children}
-                  <Footer chrome={chrome} newsletter={newsletter} locale={locale} />
-                  <ChromeGate>
-                    <MobileBookingBar label={chrome.bookLabel} />
-                    <NewsletterBox content={newsletter} locale={locale} />
-                  </ChromeGate>
-                  <BookingOverlay calLink={calLink} labels={chrome.booking} />
-                </VideoOpenProvider>
-              </MobileMenuProvider>
+              <QuickCheckProvider>
+                <MobileMenuProvider>
+                  <VideoOpenProvider>
+                    <ChromeGate>
+                      <Header chrome={chrome} newsletter={newsletter} locale={locale} />
+                    </ChromeGate>
+                    {children}
+                    <Footer chrome={chrome} newsletter={newsletter} locale={locale} />
+                    <ChromeGate>
+                      <MobileBookingBar
+                        label={quickCheck ? quickCheck.ui.triggerLabel : chrome.bookLabel}
+                        quickCheck={quickCheck !== null}
+                      />
+                      <NewsletterBox content={newsletter} locale={locale} />
+                    </ChromeGate>
+                    <BookingOverlay calLink={calLink} labels={chrome.booking} />
+                    {quickCheck && <QuickCheckModal content={quickCheck} locale={locale} />}
+                  </VideoOpenProvider>
+                </MobileMenuProvider>
+              </QuickCheckProvider>
             </BookingProvider>
           </SparkAltSlugProvider>
         </NextIntlClientProvider>

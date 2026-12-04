@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { getPathname } from "@/i18n/navigation";
-import { getCases, getServicePages, getSparkHub } from "@/sanity/lib/content";
+import { getCases, getSparkHub } from "@/sanity/lib/content";
 import { staticAltSlug } from "@/lib/spark";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { PREVIEW_EPISODES } from "@/sanity/lib/preview";
@@ -10,14 +10,13 @@ import type { SPARK_EPISODE_SLUGS_QUERYResult } from "@/sanity/types";
 
 // Sitemap (brief v4 §11). Rota listesi routing.ts'teki pathnames
 // haritasıyla aynı kaynaktan (getPathname), TR çevirileri ayrıca
-// yazılmıyor. Hizmetler, vakalar, formatlar ve bölümler Sanity'den;
+// yazılmıyor. Vakalar, formatlar ve bölümler Sanity'den;
 // bölümlerden yalnızca yayındakiler.
 // /thank-you kasıtlı dışarıda (dönüşüm sonrası sayfa), /(locked) ve
 // /studio da. lastModified sadece gerçek bir tarihi olan bölümlerde:
 // statik sayfalara uydurma tarih yazılmıyor.
 const STATIC_HREFS = [
   "/",
-  "/services",
   "/work",
   "/about",
   "/spark",
@@ -38,13 +37,12 @@ function entry(en: string, tr: string, lastModified?: string | null): MetadataRo
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [episodeSlugs, servicePages, cases, spark] = await Promise.all([
+  const [episodeSlugs, cases, spark] = await Promise.all([
     sanityFetch<SPARK_EPISODE_SLUGS_QUERYResult>({
       query: SPARK_EPISODE_SLUGS_QUERY,
       params: { preview: PREVIEW_EPISODES },
       tags: ["sparkEpisode"],
     }),
-    getServicePages(),
     getCases(),
     getSparkHub(),
   ]);
@@ -52,11 +50,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticEntries = STATIC_HREFS.map((href) =>
     entry(getPathname({ href, locale: "en" }), getPathname({ href, locale: "tr" })),
   );
-
-  const serviceEntries = servicePages.en.map(({ slug }) => {
-    const href = { pathname: "/services/[slug]" as const, params: { slug } };
-    return entry(getPathname({ href, locale: "en" }), getPathname({ href, locale: "tr" }));
-  });
 
   const caseEntries = cases.en.map(({ slug }) => {
     const href = { pathname: "/work/[slug]" as const, params: { slug } };
@@ -96,5 +89,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ),
     );
 
-  return [...staticEntries, ...serviceEntries, ...caseEntries, ...formatEntries, ...episodeEntries];
+  return [...staticEntries, ...caseEntries, ...formatEntries, ...episodeEntries];
 }

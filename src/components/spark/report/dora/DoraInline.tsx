@@ -1,13 +1,14 @@
 import { Fragment } from "react";
 import { Link } from "@/i18n/navigation";
-import type { DoraInlineProps, ServiceSlug } from "@/types/content";
+import { PACKAGES_HREF } from "@/lib/packages";
+import type { DoraInlineProps } from "@/types/content";
 
-const SERVICES: ServiceSlug[] = ["zero-to-live", "product-strategy", "embedded-finance", "expansion-gtm"];
 const TOKEN = /(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\(service:[a-z-]+\))/;
 
 /**
  * DORA raporunun satır içi işaretleri: **kalın**, *italik* ve
- * [metin](service:slug) hizmet sayfası linki. Metin kaynak dosyadaki
+ * [metin](service:slug) linki. Hizmet sayfaları 2026-12-04'te kalktı; link
+ * ana sayfanın Paketler bölümüne gider. Metin kaynak dosyadaki
  * işaretleriyle birebir duruyor; burada sadece biçime dönüşüyor.
  */
 export default function DoraInline({ text, locale }: DoraInlineProps) {
@@ -16,9 +17,9 @@ export default function DoraInline({ text, locale }: DoraInlineProps) {
       {text.split(TOKEN).map((part, i) => {
         if (part.startsWith("**") && part.endsWith("**")) return <strong key={i} className="font-bold">{part.slice(2, -2)}</strong>;
         const link = part.match(/^\[([^\]]+)\]\(service:([a-z-]+)\)$/);
-        if (link && SERVICES.includes(link[2] as ServiceSlug)) {
+        if (link) {
           return (
-            <Link key={i} href={{ pathname: "/services/[slug]", params: { slug: link[2] } }} locale={locale}>
+            <Link key={i} href={PACKAGES_HREF} locale={locale}>
               {link[1]}
             </Link>
           );

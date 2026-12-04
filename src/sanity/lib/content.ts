@@ -6,10 +6,10 @@ import { formatShortDate } from "@/lib/format";
 import { PREVIEW_EPISODES } from "@/sanity/lib/preview";
 import type {
   ABOUT_PAGE_QUERYResult,
+  PACKAGES_QUERYResult,
   CASES_QUERYResult,
   HOME_PAGE_QUERYResult,
-  SERVICE_PAGES_QUERYResult,
-  SERVICES_PAGE_QUERYResult,
+  QUICK_CHECK_QUERYResult,
   SITE_CHROME_QUERYResult,
   SPARK_CARDS_QUERYResult,
   SPARK_EPISODES_QUERYResult,
@@ -23,10 +23,12 @@ import type {
   Locale,
   NavHref,
   NextStepContent,
-  ServicePageContent,
+  PackageContent,
+  PackageIcon,
+  PackageTheme,
+  QuickCheckContent,
+  QuickCheckKindKey,
   ServiceSlug,
-  ServiceSummary,
-  ServicesIndexContent,
   SiteChrome,
   SparkCardContent,
   SparkCardMode,
@@ -108,39 +110,32 @@ const pad = (n: number) => `Nº ${String(n).padStart(2, "0")}`;
 
 export const SITE_CHROME_QUERY = defineQuery(`{
   "site": *[_type == "siteSettings" && _id == "siteSettings"][0]{
-    brandName, homeLabel, servicesLabel, nav, servicesMenu, bookLabel,
+    brandName, homeLabel, packagesLabel, nav, bookLabel,
     menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal
-  },
-  "services": *[_type == "servicePage"] | order(order asc){ slug, name, shortLine, audience, slices }
+  }
 }`);
 
 export interface ChromeContent {
   chrome: SiteChrome;
-  services: ServiceSummary[];
   nextStep: NextStepContent;
   calLink: string;
-}
-
-function toServiceSummary(raw: Localized<SITE_CHROME_QUERYResult["services"][number]>): ServiceSummary {
-  return { ...raw, slug: raw.slug as ServiceSlug, slices: raw.slices ?? [] };
 }
 
 export async function getChrome(): Promise<Record<Locale, ChromeContent>> {
   const raw = await sanityFetch<SITE_CHROME_QUERYResult>({
     query: SITE_CHROME_QUERY,
-    tags: ["siteSettings", "servicePage"],
+    tags: ["siteSettings"],
   });
   return perLocale((locale) => {
-    const { site, services } = localize(raw, locale);
+    const { site } = localize(raw, locale);
     const links = (items: { label: string; href: string }[]) =>
       items.map((item) => ({ label: item.label, href: item.href as NavHref }));
     return {
       chrome: {
         brandName: site.brandName,
         homeLabel: site.homeLabel,
-        servicesLabel: site.servicesLabel,
+        packagesLabel: site.packagesLabel,
         nav: links(site.nav),
-        servicesMenu: site.servicesMenu,
         bookLabel: site.bookLabel,
         menuLabel: site.menuLabel,
         menuOpenLabel: site.menuOpenLabel,
@@ -154,7 +149,6 @@ export async function getChrome(): Promise<Record<Locale, ChromeContent>> {
         },
         legal: { ...site.legal, tabs: links(site.legal.tabs) },
       },
-      services: services.map(toServiceSummary),
       nextStep: site.nextStep,
       calLink: site.booking.calLink,
     };
@@ -166,15 +160,14 @@ export async function getChrome(): Promise<Record<Locale, ChromeContent>> {
 export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "homePage"][0]{
   seo{ title, description },
   opening{
-    eyebrowParts, headlineSentences, cutWord, intro, ctaLabel, secondaryLinkLabel, portraitAlt,
+    eyebrowParts, headlineSentences, intro, portraitAlt,
     heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,
     "portraitUrl": portrait.asset->url,
     "proofFigures": proofCase->figures
   },
+  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,
+  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,
   heroVideo,
-  servicesVideo,
-  startWhereYouAre,
-  fourServices,
   work{
     label, heading, allLinkLabel, alsoLabel, also,
     featured{
@@ -186,6 +179,11 @@ export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "hom
   },
   withMe{ ..., "portraitUrl": portrait.asset->url },
   spark
+}`);
+
+// Ana sayfa 01 · Paketler kartları (sıraya göre).
+export const PACKAGES_QUERY = defineQuery(`*[_type == "package"] | order(order asc){
+  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon
 }`);
 
 // Ana sayfa Spark kartları: bütün yayınlar (format fark etmez) yayın tarihine
@@ -213,7 +211,7 @@ export const SPARK_CARDS_QUERY = defineQuery(`*[_type == "sparkEpisode"
 const HERO_VIDEO_PREVIEW_ID = PREVIEW_EPISODES && !process.env.HERO_VIDEO_PREVIEW_OFF ? "aqz-KE-bpKQ" : "";
 
 export async function getHome(): Promise<Record<Locale, HomeContent>> {
-  const [raw, cards, spark] = await Promise.all([
+  const [raw, cards, spark, packageDocs] = await Promise.all([
     sanityFetch<HOME_PAGE_QUERYResult>({ query: HOME_PAGE_QUERY, tags: ["homePage", "caseStudy"] }),
     sanityFetch<SPARK_CARDS_QUERYResult>({
       query: SPARK_CARDS_QUERY,
@@ -221,9 +219,24 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
       tags: ["sparkEpisode", "sparkFormat"],
     }),
     getSparkHub(),
+    sanityFetch<PACKAGES_QUERYResult>({ query: PACKAGES_QUERY, tags: ["package"] }),
   ]);
   return perLocale((locale) => {
     const page = localize(raw, locale);
+    const packageItems: PackageContent[] = localize(packageDocs, locale).map((p) => ({
+      order: p.order ?? 0,
+      slug: p.slug ?? "",
+      label: p.label ?? "",
+      name: p.name ?? "",
+      promise: p.promise ?? "",
+      audience: p.audience ?? "",
+      items: (p.items ?? []).map((item) => ({ ...(item.boldPart ? { boldPart: item.boldPart } : {}), text: item.text ?? "" })),
+      ...(p.extraNote ? { extraNote: p.extraNote } : {}),
+      outcome: p.outcome ?? "",
+      ctaLabel: p.ctaLabel ?? "",
+      theme: (p.theme ?? "light") as PackageTheme,
+      icon: (p.icon ?? "scan") as PackageIcon,
+    }));
     const sparkCards: SparkCardContent[] = cards.map((card) => {
       const c = localize(card, locale);
       const base = {
@@ -266,11 +279,22 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
           ]
         : undefined;
     const hv = page.heroVideo;
-    const sv = page.servicesVideo;
     const { portraitUrl: withMePortrait, ...withMe } = page.withMe;
     return {
       seo: page.seo,
-      opening: { ...opening, portraitSrc: openingPortrait || undefined, heroTextMobile: heroTextMobile || opening.intro, proof },
+      opening: {
+        eyebrowParts: opening.eyebrowParts,
+        headlineSentences: opening.headlineSentences,
+        highlightWord: page.heroHighlightWord ?? "",
+        intro: opening.intro,
+        primaryCtaLabel: page.heroPrimaryCta ?? "",
+        secondaryCtaLabel: page.heroSecondaryCta ?? "",
+        microLine: page.heroMicroLine ?? "",
+        portraitAlt: opening.portraitAlt,
+        portraitSrc: openingPortrait || undefined,
+        heroTextMobile: heroTextMobile || opening.intro,
+        proof,
+      },
       heroVideo: {
         youtubeId: ((locale === "tr" ? raw?.heroVideo?.youtubeIdTr : raw?.heroVideo?.youtubeIdEn) ?? "").trim() || HERO_VIDEO_PREVIEW_ID,
         durationLabel: hv?.durationLabel ?? "",
@@ -280,15 +304,14 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
         caption: hv?.caption ?? "",
         closeLabel: hv?.closeLabel ?? "",
       },
-      servicesVideo: {
-        youtubeId: ((locale === "tr" ? raw?.servicesVideo?.youtubeIdTr : raw?.servicesVideo?.youtubeIdEn) ?? "").trim() || HERO_VIDEO_PREVIEW_ID,
-        durationLabel: sv?.durationLabel ?? "",
-        buttonLabel: sv?.buttonLabel ?? "",
-        ariaLabel: sv?.ariaLabel ?? "",
-        title: sv?.title ?? "",
+      packages: {
+        label: page.packagesLabel ?? "",
+        title: page.packagesTitle ?? "",
+        note: page.packagesNote ?? "",
+        audienceLabel: page.packagesAudienceLabel ?? "",
+        outcomeLabel: page.packagesOutcomeLabel ?? "",
+        items: packageItems,
       },
-      startWhereYouAre: page.startWhereYouAre,
-      fourServices: page.fourServices,
       work: {
         ...page.work,
         featured: {
@@ -304,46 +327,6 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
   });
 }
 
-// ─── Hizmetler ─────────────────────────────────────────────────────
-
-export const SERVICES_PAGE_QUERY = defineQuery(`*[_type == "servicesPage" && _id == "servicesPage"][0]{
-  seo{ title, description }, backLabel, opening, servicePageLabels
-}`);
-
-export const SERVICE_PAGES_QUERY = defineQuery(`*[_type == "servicePage"] | order(order asc){
-  slug, seo{ title, description }, opening, steps[]{ title, line, slices }, keep
-}`);
-
-export async function getServicesIndex(): Promise<Record<Locale, ServicesIndexContent>> {
-  const raw = await sanityFetch<SERVICES_PAGE_QUERYResult>({ query: SERVICES_PAGE_QUERY, tags: ["servicesPage"] });
-  return perLocale((locale) => {
-    const { seo, backLabel, opening } = localize(raw, locale);
-    return { seo, backLabel, opening };
-  });
-}
-
-export async function getServicePages(): Promise<Record<Locale, ServicePageContent[]>> {
-  const [index, pages] = await Promise.all([
-    sanityFetch<SERVICES_PAGE_QUERYResult>({ query: SERVICES_PAGE_QUERY, tags: ["servicesPage"] }),
-    sanityFetch<SERVICE_PAGES_QUERYResult>({ query: SERVICE_PAGES_QUERY, tags: ["servicePage"] }),
-  ]);
-  return perLocale((locale) => {
-    const labels = localize(index, locale).servicePageLabels;
-    return localize(pages, locale).map((page) => ({
-      ...labels,
-      slug: page.slug as ServiceSlug,
-      seo: page.seo,
-      opening: page.opening,
-      steps: page.steps.map((step) => ({
-        ...(step.title ? { title: step.title } : {}),
-        line: step.line,
-        slices: step.slices ?? [],
-      })),
-      keep: page.keep,
-    }));
-  });
-}
-
 // ─── İşler ─────────────────────────────────────────────────────────
 
 export const WORK_PAGE_QUERY = defineQuery(`*[_type == "workPage" && _id == "workPage"][0]{
@@ -354,7 +337,7 @@ export const WORK_PAGE_QUERY = defineQuery(`*[_type == "workPage" && _id == "wor
 export const CASES_QUERY = defineQuery(`*[_type == "caseStudy"] | order(order asc){
   slug, seo{ title, description }, name, subtitle, market, tags,
   "publishedAt": _createdAt, "modifiedAt": _updatedAt,
-  "services": services[]->slug,
+  slices,
   problem, actions, delivered, figures, proof, sources,
   "screens": screens[0...2]{ "url": asset->url, alt, "width": asset->metadata.dimensions.width, "height": asset->metadata.dimensions.height }
 }`);
@@ -365,11 +348,11 @@ export async function getWorkPage(): Promise<Record<Locale, WorkPageContent>> {
 }
 
 export async function getCases(): Promise<Record<Locale, CaseContent[]>> {
-  const raw = await sanityFetch<CASES_QUERYResult>({ query: CASES_QUERY, tags: ["caseStudy", "servicePage"] });
+  const raw = await sanityFetch<CASES_QUERYResult>({ query: CASES_QUERY, tags: ["caseStudy"] });
   return perLocale((locale) =>
     localize(raw, locale).map((item) => ({
       ...item,
-      services: item.services as ServiceSlug[],
+      slices: item.slices ?? [],
       ...(item.figures.length ? { figures: item.figures } : { figures: undefined }),
       sources: item.sources ?? [],
       screens: item.screens.map((s) => ({ url: s.url, alt: s.alt ?? "", width: s.width, height: s.height })),
@@ -787,4 +770,80 @@ function toDora(doc: EpisodeDoc, locale: Locale): SparkDoraReport | null {
 
 function toCardMode(mode: string): SparkCardMode {
   return mode === "draft" || mode === "flipped" || mode === "closed" ? mode : "live";
+}
+
+// ─── Ön Kontrol ────────────────────────────────────────────────────
+
+export const QUICK_CHECK_QUERY = defineQuery(`*[_type == "quickCheck" && _id == "quickCheck"][0]{
+  ui,
+  kinds[]{ key, title, description, introTitle, areas[]{ name, note }, questions[]{ area, text, answerA, answerB, answerC, note, firstStep } },
+  resultLabels,
+  thresholds
+}`);
+
+/**
+ * Ön Kontrol penceresinin içeriği. Belge yoksa (deploy ile seed arası) null:
+ * pencere ve onu açan düğmeler hiç çizilmez.
+ */
+export async function getQuickCheck(): Promise<Record<Locale, QuickCheckContent | null>> {
+  const raw = await sanityFetch<QUICK_CHECK_QUERYResult>({ query: QUICK_CHECK_QUERY, tags: ["quickCheck"] });
+  return perLocale((locale) => {
+    if (!raw?.ui || !raw.kinds?.length) return null;
+    const doc = localize(raw, locale);
+    const opt = (value: string | null | undefined) => (value ? value : undefined);
+    return {
+      ui: {
+        triggerLabel: doc.ui.triggerLabel ?? "",
+        eyebrow: doc.ui.eyebrow ?? "",
+        chooseTitle: doc.ui.chooseTitle ?? "",
+        chooseText: doc.ui.chooseText ?? "",
+        areasIntro: doc.ui.areasIntro ?? "",
+        getTitle: doc.ui.getTitle ?? "",
+        getItems: doc.ui.getItems ?? [],
+        introNote: doc.ui.introNote ?? "",
+        startLabel: doc.ui.startLabel ?? "",
+        changeLabel: doc.ui.changeLabel ?? "",
+        counter: doc.ui.counter ?? "",
+        answerA: doc.ui.answerA ?? "",
+        answerB: doc.ui.answerB ?? "",
+        answerC: doc.ui.answerC ?? "",
+        prevLabel: doc.ui.prevLabel ?? "",
+        backLabel: doc.ui.backLabel ?? "",
+        weakestTitle: doc.ui.weakestTitle ?? "",
+        firstStepLabel: doc.ui.firstStepLabel ?? "",
+        emailLabel: doc.ui.emailLabel ?? "",
+        emailPlaceholder: doc.ui.emailPlaceholder ?? "",
+        sendLabel: doc.ui.sendLabel ?? "",
+        consentText: doc.ui.consentText ?? "",
+        privacyLabel: doc.ui.privacyLabel ?? "",
+        successText: doc.ui.successText ?? "",
+        errorText: doc.ui.errorText ?? "",
+        resultCta: doc.ui.resultCta ?? "",
+        restartLabel: doc.ui.restartLabel ?? "",
+        closeLabel: doc.ui.closeLabel ?? "",
+      },
+      kinds: (doc.kinds ?? []).map((kind) => ({
+        key: (kind.key ?? "fintech") as QuickCheckKindKey,
+        title: kind.title ?? "",
+        description: kind.description ?? "",
+        introTitle: kind.introTitle ?? "",
+        areas: (kind.areas ?? []).map((area) => ({ name: area.name ?? "", note: area.note ?? "" })),
+        questions: (kind.questions ?? []).map((question) => ({
+          area: question.area ?? 0,
+          text: question.text ?? "",
+          ...(opt(question.answerA) ? { answerA: question.answerA ?? undefined } : {}),
+          ...(opt(question.answerB) ? { answerB: question.answerB ?? undefined } : {}),
+          ...(opt(question.answerC) ? { answerC: question.answerC ?? undefined } : {}),
+          ...(opt(question.note) ? { note: question.note ?? undefined } : {}),
+          ...(opt(question.firstStep) ? { firstStep: question.firstStep ?? undefined } : {}),
+        })),
+      })),
+      resultLabels: {
+        low: doc.resultLabels?.low ?? "",
+        mid: doc.resultLabels?.mid ?? "",
+        high: doc.resultLabels?.high ?? "",
+      },
+      thresholds: { lowMax: doc.thresholds?.lowMax ?? 8, midMax: doc.thresholds?.midMax ?? 14 },
+    };
+  });
 }

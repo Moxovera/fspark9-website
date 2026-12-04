@@ -12,9 +12,8 @@ export const routing = defineRouting({
   // terms/privacy/cookies'in TR path'leri farklı.
   pathnames: {
     '/': '/',
-    '/services': '/services',
-    // v2: dört hizmet sayfası, slug iki dilde aynı (brief v4 §3)
-    '/services/[slug]': '/services/[slug]',
+    // Hizmet sayfaları 2026-12-04'te kalktı (paketler güncellemesi); eski
+    // adresler next.config.ts'te ana sayfanın #paketler bölümüne 301.
     '/work': '/work',
     '/work/[slug]': '/work/[slug]',
     // v2: /story'nin yeni adı (brief v4 §3). /story 301'i next.config.ts'te.

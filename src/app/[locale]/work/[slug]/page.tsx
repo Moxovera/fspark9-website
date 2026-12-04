@@ -48,7 +48,7 @@ export default async function CasePage({ params }: { params: Params }) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const [cases, workPage, site, home] = await Promise.all([getCases(), getWorkPage(), getChrome(), getHome()]);
-  const { chrome, services, nextStep } = site[locale];
+  const { chrome, nextStep } = site[locale];
   const list = cases[locale];
   const index = list.findIndex((c) => c.slug === slug);
   if (index < 0) notFound();
@@ -58,10 +58,9 @@ export default async function CasePage({ params }: { params: Params }) {
 
   const screens = item.screens ?? [];
 
-  // Sonuç kadranı: vakanın hizmetlerinin dilim birleşimi (brief §6.1).
-  const slices = [
-    ...new Set(services.filter((s) => item.services.includes(s.slug)).flatMap((s) => [...s.slices])),
-  ];
+  // Sonuç kadranı: vakanın kendi dilimleri (hizmetler 2026-12-04'te kalktı,
+  // değerler eski hizmet birleşimiyle aynı).
+  const slices = item.slices;
 
   const path = getPathname({ href: { pathname: "/work/[slug]", params: { slug } }, locale });
 

@@ -4,14 +4,12 @@ import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import HomeScrollMemory from "@/components/ui/HomeScrollMemory";
 import HomeOpening from "@/components/home/HomeOpening";
-import StartWhereYouAre from "@/components/home/StartWhereYouAre";
-import FourServices from "@/components/home/FourServices";
+import Packages from "@/components/home/Packages";
 import HomeWork from "@/components/home/HomeWork";
 import WithMe from "@/components/home/WithMe";
 import SparkCards from "@/components/home/SparkCards";
 import NextStep from "@/components/blocks/NextStep";
-import { getChrome, getHome, getSparkHub } from "@/sanity/lib/content";
-import { servicesPreviewSources } from "@/lib/heroVideo";
+import { getChrome, getHome, getQuickCheck, getSparkHub } from "@/sanity/lib/content";
 import { sanityFetch } from "@/sanity/lib/fetch";
 import { SITE_SEO_QUERY, toSiteSeo } from "@/sanity/lib/queries";
 import type { SITE_SEO_QUERYResult } from "@/sanity/types";
@@ -19,8 +17,9 @@ import { toMetadata } from "@/lib/metadata";
 import { getPathname } from "@/i18n/navigation";
 import type { Locale } from "@/types/content";
 
-// v2 ana sayfa (brief v4 §7.2). İçerik Sanity homePage, servicePage ve
-// sparkEpisode belgelerinden.
+// v2 ana sayfa (brief v4 §7.2; paketler güncellemesi 2026-12-04: açılış,
+// 01 Paketler, 02 İşler, 03 Bizimle çalışınca, Spark, 04 Sonraki adım).
+// İçerik Sanity homePage, package ve sparkEpisode belgelerinden.
 
 export async function generateMetadata({
   params,
@@ -39,27 +38,16 @@ export async function generateMetadata({
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const [home, site, sparkHub] = await Promise.all([getHome(), getChrome(), getSparkHub()]);
+  const [home, site, sparkHub, quickCheck] = await Promise.all([getHome(), getChrome(), getSparkHub(), getQuickCheck()]);
   const content = home[locale];
-  const { chrome, services, nextStep } = site[locale];
+  const { chrome, nextStep } = site[locale];
 
   return (
     <main>
       <JsonLd data={breadcrumbJsonLd(locale, chrome, [])} />
       <HomeScrollMemory locale={locale} />
-      <HomeOpening content={content.opening} video={content.heroVideo} />
-      <StartWhereYouAre content={content.startWhereYouAre} />
-      <FourServices
-        content={content.fourServices}
-        services={services}
-        ring={{
-          // Önizleme ve poster repoda, her zaman var; oynat düğmesi ve pencere sadece YouTube kimliği varken.
-          video: content.servicesVideo,
-          preview: servicesPreviewSources(locale),
-          sectionLabel: content.fourServices.label,
-          closeLabel: content.heroVideo.closeLabel,
-        }}
-      />
+      <HomeOpening content={content.opening} video={content.heroVideo} quickCheck={quickCheck[locale] !== null} />
+      <Packages content={content.packages} />
       <HomeWork content={content.work} />
       <WithMe content={content.withMe} />
       <SparkCards

@@ -20,6 +20,8 @@ import servicesPage from "./servicesPage";
 import servicePage from "./servicePage";
 import workPage from "./workPage";
 import caseStudy from "./caseStudy";
+import packageDoc from "./package";
+import quickCheck from "./quickCheck";
 import aboutPage from "./aboutPage";
 import legalPage from "./legalPage";
 import sparkSection from "./sparkSection";
@@ -29,7 +31,7 @@ import { sparkEpisodeStoryTypes } from "./sparkEpisodeStory";
 import { sparkEpisodeDecisionTypes } from "./sparkEpisodeDecisions";
 
 /** Tek belgeli tipler: Studio'da liste değil doğrudan belge açılır, yeni oluşturulamaz. */
-export const SINGLETONS = ["siteSettings", "homePage", "servicesPage", "workPage", "aboutPage", "sparkSection"] as const;
+export const SINGLETONS = ["siteSettings", "homePage", "servicesPage", "workPage", "aboutPage", "sparkSection", "quickCheck"] as const;
 
 export const schema: { types: SchemaTypeDefinition[] } = {
   types: [
@@ -53,6 +55,8 @@ export const schema: { types: SchemaTypeDefinition[] } = {
     servicePage,
     workPage,
     caseStudy,
+    packageDoc,
+    quickCheck,
     aboutPage,
     legalPage,
     sparkSection,

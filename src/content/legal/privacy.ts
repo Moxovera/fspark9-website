@@ -7,7 +7,7 @@ export const en: LegalPage = {
     intro: "Written plainly, built to meet Articles 13 and 14 GDPR.",
   },
   blocks: [
-    { type: "field", label: "Last updated", lines: ["23 October 2026"] },
+    { type: "field", label: "Last updated", lines: ["4 December 2026"] },
     {
       type: "b",
       text: "This page explains what happens to your data when you visit this site or get in touch. It is written plainly, but it is built to meet Articles 13 and 14 of the EU General Data Protection Regulation.",
@@ -120,7 +120,7 @@ export const en: LegalPage = {
       type: "b",
       text: "Cal.com is a US company with EU infrastructure. Where data reaches the United States, the transfer runs on the EU Standard Contractual Clauses. A data processing agreement is in place. Their policy: https://cal.com/privacy",
     },
-    { type: "h", text: "5. When you subscribe to the Spark newsletter" },
+    { type: "h", text: "5. When you subscribe to the Spark newsletter or ask for a Quick Check result" },
     {
       type: "b",
       text: "The newsletter forms on this site send your email address to Kit, the service that sends the newsletter. Nothing is sent until you submit a form. You then get an email with a confirmation link, and you are on the list only after you click it. To avoid asking again, this site keeps your newsletter sign-up and its confirmation status in your browser. It does not send this to a server.",
@@ -143,6 +143,25 @@ export const en: LegalPage = {
     {
       type: "b",
       text: "Every email has an unsubscribe link at the bottom. One click ends the subscription, and you can withdraw consent at any time with effect for the future. Kit is a US company. Where data reaches the United States, the transfer relies on the safeguards required by Chapter V GDPR, such as the EU Standard Contractual Clauses. Their policy: https://kit.com/privacy",
+    },
+    {
+      type: "b",
+      text: "Free Quick Check: the 10 questions run in your browser and your answers are not sent anywhere. Only if you ask for the result by email does this site send your email address, the type you picked (fintech, bank or company), your total score, your three weakest areas and the page language to Kit, which sends you the result email. This does not add you to the Spark newsletter.",
+    },
+    {
+      type: "field",
+      label: "Why",
+      lines: ["To send you the Quick Check result and the first steps you asked for."],
+    },
+    {
+      type: "field",
+      label: "Legal basis",
+      lines: ["Article 6(1)(b) GDPR, your request for the result."],
+    },
+    {
+      type: "field",
+      label: "Retention",
+      lines: ["Until you ask me to delete it. You can do this at any time by email or with the unsubscribe link in the result email."],
     },
     { type: "h", text: "6. When you email me or become a client" },
     {
@@ -189,7 +208,7 @@ export const en: LegalPage = {
         ["Vercel Inc.", "Serving the website", "United States"],
         ["Vercel Inc.", "Visit counts and page speed, without cookies", "United States"],
         ["Cal.com, Inc.", "Scheduling calls, after you click", "EU / US"],
-        ["Kit", "Sending the Spark newsletter, after you subscribe", "United States"],
+        ["Kit", "Sending the Spark newsletter and Quick Check results, after you ask", "United States"],
         ["Google (Gmail)", "Business email and calendar", "United States"],
       ],
     },
@@ -258,7 +277,7 @@ export const tr: LegalPage = {
       "Sade yazıldı, GDPR 13. ve 14. maddeleri karşılayacak şekilde kuruldu.",
   },
   blocks: [
-    { type: "field", label: "Son güncelleme", lines: ["23 Ekim 2026"] },
+    { type: "field", label: "Son güncelleme", lines: ["4 Aralık 2026"] },
     {
       type: "b",
       text: "Bu sayfa, bu siteyi ziyaret ettiğinizde ya da benimle iletişime geçtiğinizde verilerinize ne olduğunu anlatıyor. Sade yazdım ama Avrupa Birliği Genel Veri Koruma Tüzüğü’nün (GDPR) 13. ve 14. maddelerini karşılayacak şekilde kuruldu. Türkiye’den bağlanıyorsanız, KVKK kapsamındaki haklarınız burada sayılanlarla örtüşüyor ve aynı adresten kullanabilirsiniz.",
@@ -371,7 +390,7 @@ export const tr: LegalPage = {
       type: "b",
       text: "Cal.com, AB altyapısı olan bir ABD şirketi. Verinin ABD’ye ulaştığı durumlarda aktarım AB Standart Sözleşme Maddeleri’ne dayanıyor. Veri işleme sözleşmesi mevcut. Politikaları: https://cal.com/privacy",
     },
-    { type: "h", text: "5. Spark bültenine abone olduğunuzda" },
+    { type: "h", text: "5. Spark bültenine abone olduğunuzda ya da Ön Kontrol sonucunu istediğinizde" },
     {
       type: "b",
       text: "Bu sitedeki bülten formları e-posta adresinizi bülteni gönderen servis Kit’e iletiyor. Bir formu göndermeden hiçbir şey iletilmiyor. Ardından size onay linki olan bir mail geliyor, linke tıklayınca listeye giriyorsunuz. Sizi tekrar sormamak için site, bülten kaydınızı ve onay durumunuzu tarayıcınızda saklıyor, sunucuya göndermiyor.",
@@ -394,6 +413,25 @@ export const tr: LegalPage = {
     {
       type: "b",
       text: "Her mailin altında abonelikten çıkma bağlantısı var. Tek tıkla abonelik biter, onayınızı istediğiniz zaman ileriye dönük geri alabilirsiniz. Kit bir ABD şirketi. Verinin ABD’ye ulaştığı durumlarda aktarım, GDPR Bölüm V’in aradığı güvencelere, örneğin AB Standart Sözleşme Maddeleri’ne dayanıyor. Politikaları: https://kit.com/privacy",
+    },
+    {
+      type: "b",
+      text: "Ücretsiz Ön Kontrol: 10 soru tarayıcınızda çalışıyor, cevaplarınız hiçbir yere gönderilmiyor. Sonucu e-postayla isterseniz site yalnızca e-posta adresinizi, seçtiğiniz türü (fintech, banka ya da şirket), toplam puanınızı, en zayıf üç alanınızı ve sayfanın dilini sonuç mailini gönderen Kit’e iletiyor. Bu kayıt sizi Spark bültenine eklemiyor.",
+    },
+    {
+      type: "field",
+      label: "Neden",
+      lines: ["İstediğiniz Ön Kontrol sonucunu ve ilk adımları size göndermek."],
+    },
+    {
+      type: "field",
+      label: "Hukuki dayanak",
+      lines: ["GDPR 6(1)(b), sonucu istemeniz."],
+    },
+    {
+      type: "field",
+      label: "Saklama",
+      lines: ["Silinmesini isteyene kadar. Bunu istediğiniz zaman e-postayla ya da sonuç mailindeki abonelikten çıkma bağlantısıyla yapabilirsiniz."],
     },
     { type: "h", text: "6. Bana e-posta yazdığınızda ya da müşteri olduğunuzda" },
     {
@@ -440,7 +478,7 @@ export const tr: LegalPage = {
         ["Vercel Inc.", "Siteyi sunmak", "ABD"],
         ["Vercel Inc.", "Çerezsiz ziyaret sayımı ve sayfa hızı", "ABD"],
         ["Cal.com, Inc.", "Randevu, siz tıkladıktan sonra", "AB / ABD"],
-        ["Kit", "Spark bülteninin gönderimi, abone olduktan sonra", "ABD"],
+        ["Kit", "Spark bülteni ve Ön Kontrol sonucunun gönderimi, siz istedikten sonra", "ABD"],
         ["Google (Gmail)", "Kurumsal e-posta ve takvim", "ABD"],
       ],
     },

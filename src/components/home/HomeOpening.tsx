@@ -3,7 +3,7 @@ import CutButton from "@/components/brand/CutButton";
 import Label from "@/components/brand/Label";
 import Portrait from "@/components/brand/Portrait";
 import RingOutline from "@/components/brand/RingOutline";
-import TextLink from "@/components/brand/TextLink";
+import BookingTextLink from "@/components/booking/BookingTextLink";
 import HeroVideo from "@/components/home/HeroVideo";
 import { heroPreviewSources } from "@/lib/heroVideo";
 import type { HomeOpeningProps } from "@/types/content";
@@ -24,12 +24,16 @@ const PHONE_RING_INNER = (50 * 120) / 146;
  * kenarına oturan video düğmesi her genişlikte butonla aynı hizada. Ölçüm ya
  * da JS yok, hiza CSS'ten geliyor.
  *
+ * 2026-12-04 (paketler): ana buton Ön Kontrol penceresini açar, ikinci
+ * bağlantı randevu penceresini; altlarında küçük mono satır. Başlıktaki
+ * Flare kesim `highlightWord` (homePage.heroHighlightWord).
+ *
  * Telefon (900 altı): portre ve halka en üstte (292px kutu, portre 224), sonra
  * etiket, başlık, kısa metin ve tam genişlik buton. Halka kutusu buton
  * satırının içinde duruyor; telefonda o satır `display: contents` olup
  * sütunun sırasına (order-first) katılıyor. Tek portre, tek görsel isteği.
  */
-export default function HomeOpening({ content, video }: HomeOpeningProps) {
+export default function HomeOpening({ content, video, quickCheck = true }: HomeOpeningProps) {
   const [first, ...rest] = content.eyebrowParts;
   const last = rest[rest.length - 1];
   // Uzun başlık (ör. TR tek cümle) bir kademe küçük: masaüstünde 78px.
@@ -59,7 +63,7 @@ export default function HomeOpening({ content, video }: HomeOpeningProps) {
           </Label>
           <CutHeadline
             headlineSentences={content.headlineSentences}
-            cutWord={content.cutWord}
+            cutWord={content.highlightWord}
             className={`m-0 font-display leading-[0.98] font-extrabold tracking-[-0.04em] text-paper min-[900px]:leading-[1.02] ${size}`}
           />
           <p className="m-0 text-[16px] leading-[1.5] text-paper min-[900px]:hidden">{content.heroTextMobile}</p>
@@ -80,12 +84,18 @@ export default function HomeOpening({ content, video }: HomeOpeningProps) {
             </div>
             <div className="flex flex-col items-start gap-5 min-[900px]:flex-row min-[900px]:items-center min-[900px]:gap-8">
               <CutButton
-                label={content.ctaLabel}
+                label={content.primaryCtaLabel}
+                opens={quickCheck ? "quickCheck" : "booking"}
                 className="max-[900px]:h-[54px] max-[900px]:w-full max-[900px]:justify-center max-[900px]:py-0"
               />
-              <TextLink href="/services" label={content.secondaryLinkLabel} ground="ink" />
+              <BookingTextLink label={content.secondaryCtaLabel} ground="ink" />
             </div>
           </div>
+          {content.microLine && (
+            <p className="m-0 -mt-1 font-mono text-[11px] leading-[1.4] font-medium tracking-[0.08em] text-dust uppercase min-[900px]:-mt-3">
+              {content.microLine}
+            </p>
+          )}
           {content.proof && (
             <ul className="m-0 mt-3 flex list-none flex-wrap gap-x-8 gap-y-4 border-t border-track p-0 pt-6 min-[900px]:mt-4 min-[900px]:gap-x-6 min-[900px]:pt-7 min-[1280px]:gap-x-10">
               {content.proof.map((figure) => (

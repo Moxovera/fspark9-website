@@ -1,4 +1,5 @@
 import ReportGate from "@/components/spark/gate/ReportGate";
+import { PACKAGES_HREF } from "@/lib/packages";
 import CutButton from "@/components/brand/CutButton";
 import CutWord from "@/components/brand/CutWord";
 import Portrait from "@/components/brand/Portrait";
@@ -250,7 +251,7 @@ export default function RetailEpisode({ report, locale, gate, portraitSrc, portr
             <p className="m-0 max-w-[62ch] text-paper">{close.text}</p>
             <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3">
               <CutButton label={close.bookLabel} />{" "}
-              <TextLink href={{ pathname: "/services/[slug]", params: { slug: close.serviceSlug } }} label={close.serviceLabel} ground="ink" />{" "}
+              <TextLink href={PACKAGES_HREF} label={close.serviceLabel} ground="ink" />{" "}
               <a href="#story" className="inline-flex min-h-11 items-center text-paper underline underline-offset-[5px]">
                 {close.storyLabel}
               </a>

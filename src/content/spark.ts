@@ -569,7 +569,7 @@ export const sparkEpisodes: Record<Locale, Record<string, SparkEpisodeStory>> = 
             service: "zero-to-live",
             serviceName: "Zero to Live",
             heading: "From idea to the first live product.",
-            body: "We work with your team from structure, licence and partner choice through to launch. The first decision in this story becomes our first week.",
+            body: "We make the big calls with you before launch, from structure and licence to partner choice. The first decision in this story becomes our first week.",
           },
           {
             text: "We're launching a new product at our bank or fintech.",
@@ -843,7 +843,7 @@ export const sparkEpisodes: Record<Locale, Record<string, SparkEpisodeStory>> = 
             service: "zero-to-live",
             serviceName: "Zero to Live",
             heading: "Fikirden ilk canlı ürüne.",
-            body: "Yapı, lisans ve partner seçiminden lansmana kadar ekibinizle birlikte çalışırız. Bu hikâyedeki ilk karar, bizim ilk haftamız olur.",
+            body: "Yapıdan lisansa ve partner seçimine, lansmandan önceki büyük kararları sizinle birlikte veririz. Bu hikâyedeki ilk karar, bizim ilk haftamız olur.",
           },
           {
             text: "Mevcut bankamızda ya da fintech'imizde yeni bir ürün çıkarıyoruz.",

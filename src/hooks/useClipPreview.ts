@@ -11,12 +11,12 @@ import { previewAllowed, READY_TIMEOUT_MS, SLOW_CONNECTIONS } from "@/lib/videoP
  */
 export type ClipPhase = "idle" | "loading" | "playing" | "ending" | "still";
 
-/** Çapraz geçiş süresi (globals.css .ring-clip.is-ending ve .film-clip.is-ending ile aynı). */
+/** Çapraz geçiş süresi (globals.css .film-clip.is-ending ile aynı). */
 export const CROSSFADE_MS = 600;
 
 interface ClipPreviewOptions {
   /**
-   * visible: alan görünür olunca iner (Four services halkası).
+   * visible: alan görünür olunca iner.
    * afterLoad: sayfa `load` olayını verdikten sonra, tarayıcı boştayken ve alan
    * görünürken iner (Spark açılışı: kart sayfanın en üstünde, açılışa yük bindirmesin).
    */
@@ -30,7 +30,7 @@ interface ClipPreviewOptions {
 }
 
 /**
- * Sessiz önizleme klibinin ortak akışı (Four services halkası ve Spark film
+ * Sessiz önizleme klibinin ortak akışı (Spark film
  * kartı): klip bir kez oynar, çizgi klibin zamanına bağlı dolar, sonra poster
  * ve düğme; döngü yok, tekrar yok. Klip hiç inmez: hareket azaltma, veri
  * tasarrufu, yavaş bağlantı (previewAllowed) ya da indirme başladıktan sonra

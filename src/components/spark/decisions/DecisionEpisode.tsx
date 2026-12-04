@@ -1,4 +1,5 @@
 import { Link } from "@/i18n/navigation";
+import { PACKAGES_HREF } from "@/lib/packages";
 import BlockSources from "@/components/spark/decisions/BlockSources";
 import ChoiceDecision from "@/components/spark/decisions/ChoiceDecision";
 import EpisodeRuler from "@/components/spark/decisions/EpisodeRuler";
@@ -149,7 +150,7 @@ export default function DecisionEpisode({ episode, images = [], newsletter, answ
               </h2>
               <p className="mt-0 mb-[22px]">{service.body}</p>
               <Link
-                href={{ pathname: "/services/[slug]", params: { slug: service.service } }}
+                href={PACKAGES_HREF}
                 className="inline-flex min-h-12 items-center border-2 border-ink bg-white px-[22px] text-[16px] leading-[normal] font-semibold text-ink no-underline"
               >
                 {service.ctaLabel}

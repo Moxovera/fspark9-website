@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
+import { PACKAGES_HREF } from "@/lib/packages";
 import { Link } from "@/i18n/navigation";
 import CutButton from "@/components/brand/CutButton";
 import SparkSubscribe from "@/components/spark/newsletter/SparkSubscribe";
@@ -53,7 +54,7 @@ export default function FinalQuestion({ content, newsletter, locale }: FinalQues
         {fit && (
           <div className="mt-[22px] border-t border-rule pt-5">
             <Link
-              href={{ pathname: "/services/[slug]", params: { slug: fit.service } }}
+              href={PACKAGES_HREF}
               className="inline-flex min-h-11 items-center font-mono text-[12px] leading-[normal] font-medium tracking-[0.08em] text-ink uppercase underline underline-offset-4"
             >
               {fit.serviceName}

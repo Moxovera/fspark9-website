@@ -4,10 +4,11 @@ import type { CutHeadlineProps } from "@/types/content";
 /**
  * Açılış başlıklarının cümle düzeni (copy: "each sentence of the headline
  * starts on its own line"). `cutWord` başlıktaki son geçtiği yerde Flare
- * kesime alınır. Başlık etiketi ve ölçüsü kullanan yerden gelir.
+ * kesime alınır; boşsa ya da başlıkta geçmiyorsa kesim yok. Başlık etiketi
+ * ve ölçüsü kullanan yerden gelir.
  */
 export default function CutHeadline({ headlineSentences, cutWord, className }: CutHeadlineProps) {
-  const cutIndex = headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord));
+  const cutIndex = cutWord ? headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord)) : -1;
 
   return (
     <h1 className={className}>

@@ -622,6 +622,106 @@ export type AboutPage = {
   };
 };
 
+export type QuickCheck = {
+  _id: string;
+  _type: "quickCheck";
+  _createdAt: string;
+  _updatedAt: string;
+  _rev: string;
+  title?: string;
+  ui?: {
+    triggerLabel?: LocaleString;
+    eyebrow?: LocaleString;
+    chooseTitle?: LocaleString;
+    chooseText?: LocaleString;
+    areasIntro?: LocaleString;
+    getTitle?: LocaleString;
+    getItems?: Array<{
+      _key: string;
+    } & LocaleString>;
+    introNote?: LocaleString;
+    startLabel?: LocaleString;
+    changeLabel?: LocaleString;
+    counter?: LocaleString;
+    answerA?: LocaleString;
+    answerB?: LocaleString;
+    answerC?: LocaleString;
+    prevLabel?: LocaleString;
+    backLabel?: LocaleString;
+    weakestTitle?: LocaleString;
+    firstStepLabel?: LocaleString;
+    emailLabel?: LocaleString;
+    emailPlaceholder?: LocaleString;
+    sendLabel?: LocaleString;
+    consentText?: LocaleText;
+    privacyLabel?: LocaleString;
+    successText?: LocaleString;
+    errorText?: LocaleString;
+    resultCta?: LocaleString;
+    restartLabel?: LocaleString;
+    closeLabel?: LocaleString;
+  };
+  kinds?: Array<{
+    key: "fintech" | "bank" | "company";
+    title?: LocaleString;
+    description?: LocaleString;
+    introTitle?: LocaleString;
+    areas?: Array<{
+      name?: LocaleString;
+      note?: LocaleText;
+      _type: "quickCheckArea";
+      _key: string;
+    }>;
+    questions?: Array<{
+      area: number;
+      text?: LocaleText;
+      answerA?: LocaleString;
+      answerB?: LocaleString;
+      answerC?: LocaleString;
+      note?: LocaleText;
+      firstStep?: LocaleText;
+      _type: "quickCheckQuestion";
+      _key: string;
+    }>;
+    _type: "quickCheckKind";
+    _key: string;
+  }>;
+  resultLabels?: {
+    low?: LocaleString;
+    mid?: LocaleString;
+    high?: LocaleString;
+  };
+  thresholds?: {
+    lowMax?: number;
+    midMax?: number;
+  };
+};
+
+export type Package = {
+  _id: string;
+  _type: "package";
+  _createdAt: string;
+  _updatedAt: string;
+  _rev: string;
+  order: number;
+  slug: string;
+  label?: LocaleString;
+  name?: LocaleString;
+  promise?: LocaleString;
+  audience?: LocaleString;
+  items?: Array<{
+    boldPart?: LocaleString;
+    text?: LocaleText;
+    _type: "packageItem";
+    _key: string;
+  }>;
+  extraNote?: LocaleText;
+  outcome?: LocaleText;
+  ctaLabel?: LocaleString;
+  theme: "light" | "flare" | "ink";
+  icon: "scan" | "route" | "chat";
+};
+
 export type WorkPage = {
   _id: string;
   _type: "workPage";
@@ -737,6 +837,15 @@ export type HomePage = {
     proofUsersLabel?: LocaleString;
     proofLiveLabel?: LocaleString;
   };
+  heroHighlightWord?: LocaleString;
+  heroPrimaryCta?: LocaleString;
+  heroSecondaryCta?: LocaleString;
+  heroMicroLine?: LocaleString;
+  packagesLabel?: LocaleString;
+  packagesTitle?: LocaleString;
+  packagesNote?: LocaleText;
+  packagesAudienceLabel?: LocaleString;
+  packagesOutcomeLabel?: LocaleString;
   heroVideo?: {
     youtubeIdTr?: string;
     youtubeIdEn?: string;
@@ -860,6 +969,7 @@ export type CaseStudy = {
     _key: string;
     [internalGroqTypeReferenceTo]?: "servicePage";
   }>;
+  slices?: Array<number>;
   tags?: LocaleString;
   problem?: {
     label?: LocaleString;
@@ -928,6 +1038,7 @@ export type SiteSettings = {
   };
   brandName?: string;
   homeLabel?: LocaleString;
+  packagesLabel?: LocaleString;
   servicesLabel?: LocaleString;
   nav?: Array<{
     label?: LocaleString;
@@ -1154,26 +1265,22 @@ export type Geopoint = {
   alt?: number;
 };
 
-export type AllSanitySchemaTypes = SparkRecordBlock | SparkChoiceDecision | SparkRulerTick | SparkChoiceOption | SparkSource | SparkFinalOption | SparkChapter | SparkDecision | SparkDecisionOption | SparkServiceTag | SparkStoryCard | SparkEpisode | LocaleString | LocaleText | SanityImageCrop | SanityImageHotspot | Seo | LocaleSlug | SparkFormat | SparkSection | LegalPage | PageHero | AboutPage | WorkPage | ServicePage | ServicesPage | HomePage | CaseStudy | SiteSettings | LegalBlockTable | LegalBlockList | LegalBlockField | LegalBlockBold | LegalBlockSubheading | LegalBlockHeading | LegalBlockDiv | NoteHighlight | StatHighlight | Slug | SanityImagePaletteSwatch | SanityImagePalette | SanityImageDimensions | SanityImageMetadata | SanityFileAsset | SanityAssetSourceData | SanityImageAsset | Geopoint;
+export type AllSanitySchemaTypes = SparkRecordBlock | SparkChoiceDecision | SparkRulerTick | SparkChoiceOption | SparkSource | SparkFinalOption | SparkChapter | SparkDecision | SparkDecisionOption | SparkServiceTag | SparkStoryCard | SparkEpisode | LocaleString | LocaleText | SanityImageCrop | SanityImageHotspot | Seo | LocaleSlug | SparkFormat | SparkSection | LegalPage | PageHero | AboutPage | QuickCheck | Package | WorkPage | ServicePage | ServicesPage | HomePage | CaseStudy | SiteSettings | LegalBlockTable | LegalBlockList | LegalBlockField | LegalBlockBold | LegalBlockSubheading | LegalBlockHeading | LegalBlockDiv | NoteHighlight | StatHighlight | Slug | SanityImagePaletteSwatch | SanityImagePalette | SanityImageDimensions | SanityImageMetadata | SanityFileAsset | SanityAssetSourceData | SanityImageAsset | Geopoint;
 export declare const internalGroqTypeReferenceTo: unique symbol;
 // Source: ./src/sanity/lib/content.ts
 // Variable: SITE_CHROME_QUERY
-// Query: {  "site": *[_type == "siteSettings" && _id == "siteSettings"][0]{    brandName, homeLabel, servicesLabel, nav, servicesMenu, bookLabel,    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal  },  "services": *[_type == "servicePage"] | order(order asc){ slug, name, shortLine, audience, slices }}
+// Query: {  "site": *[_type == "siteSettings" && _id == "siteSettings"][0]{    brandName, homeLabel, packagesLabel, nav, bookLabel,    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal  }}
 export type SITE_CHROME_QUERYResult = {
   site: {
     brandName: string | null;
     homeLabel: LocaleString | null;
-    servicesLabel: LocaleString | null;
+    packagesLabel: LocaleString | null;
     nav: Array<{
       label?: LocaleString;
       href?: "/about" | "/cookies" | "/impressum" | "/privacy" | "/spark" | "/terms" | "/work";
       _type: "navLink";
       _key: string;
     }> | null;
-    servicesMenu: {
-      label?: LocaleString;
-      heading?: LocaleString;
-    } | null;
     bookLabel: LocaleString | null;
     menuLabel: LocaleString | null;
     menuOpenLabel: LocaleString | null;
@@ -1218,16 +1325,9 @@ export type SITE_CHROME_QUERYResult = {
       }>;
     } | null;
   } | null;
-  services: Array<{
-    slug: string;
-    name: LocaleString;
-    shortLine: LocaleText | null;
-    audience: LocaleString | null;
-    slices: Array<number> | null;
-  }>;
 };
 // Variable: HOME_PAGE_QUERY
-// Query: *[_type == "homePage" && _id == "homePage"][0]{  seo{ title, description },  opening{    eyebrowParts, headlineSentences, cutWord, intro, ctaLabel, secondaryLinkLabel, portraitAlt,    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,    "portraitUrl": portrait.asset->url,    "proofFigures": proofCase->figures  },  heroVideo,  servicesVideo,  startWhereYouAre,  fourServices,  work{    label, heading, allLinkLabel, alsoLabel, also,    featured{      label, heading, text, figures, linkLabel,      "slug": caseStudy->slug,      "screens": caseStudy->screens[0...2]{ "src": asset->url, alt }    },    rows[]{ line, tags, "slug": caseStudy->slug, "name": caseStudy->name }  },  withMe{ ..., "portraitUrl": portrait.asset->url },  spark}
+// Query: *[_type == "homePage" && _id == "homePage"][0]{  seo{ title, description },  opening{    eyebrowParts, headlineSentences, intro, portraitAlt,    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,    "portraitUrl": portrait.asset->url,    "proofFigures": proofCase->figures  },  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,  heroVideo,  work{    label, heading, allLinkLabel, alsoLabel, also,    featured{      label, heading, text, figures, linkLabel,      "slug": caseStudy->slug,      "screens": caseStudy->screens[0...2]{ "src": asset->url, alt }    },    rows[]{ line, tags, "slug": caseStudy->slug, "name": caseStudy->name }  },  withMe{ ..., "portraitUrl": portrait.asset->url },  spark}
 export type HOME_PAGE_QUERYResult = {
   seo: {
     title: LocaleString | null;
@@ -1240,10 +1340,7 @@ export type HOME_PAGE_QUERYResult = {
     headlineSentences: Array<{
       _key: string;
     } & LocaleString> | null;
-    cutWord: LocaleString | null;
     intro: LocaleText | null;
-    ctaLabel: LocaleString | null;
-    secondaryLinkLabel: LocaleString | null;
     portraitAlt: LocaleString | null;
     heroTextMobile: LocaleText | null;
     showProof: boolean | null;
@@ -1259,6 +1356,15 @@ export type HOME_PAGE_QUERYResult = {
       _key: string;
     }> | null;
   } | null;
+  heroHighlightWord: LocaleString | null;
+  heroPrimaryCta: LocaleString | null;
+  heroSecondaryCta: LocaleString | null;
+  heroMicroLine: LocaleString | null;
+  packagesLabel: LocaleString | null;
+  packagesTitle: LocaleString | null;
+  packagesNote: LocaleText | null;
+  packagesAudienceLabel: LocaleString | null;
+  packagesOutcomeLabel: LocaleString | null;
   heroVideo: {
     youtubeIdTr?: string;
     youtubeIdEn?: string;
@@ -1268,30 +1374,6 @@ export type HOME_PAGE_QUERYResult = {
     title?: LocaleString;
     caption?: LocaleString;
     closeLabel?: LocaleString;
-  } | null;
-  servicesVideo: {
-    youtubeIdTr?: string;
-    youtubeIdEn?: string;
-    durationLabel?: string;
-    buttonLabel?: LocaleString;
-    ariaLabel?: LocaleString;
-    title?: LocaleString;
-  } | null;
-  startWhereYouAre: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    text?: LocaleText;
-    items?: Array<{
-      title?: LocaleString;
-      text?: LocaleText;
-      _type: "titleText";
-      _key: string;
-    }>;
-  } | null;
-  fourServices: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
   } | null;
   work: {
     label: LocaleString | null;
@@ -1357,6 +1439,25 @@ export type HOME_PAGE_QUERYResult = {
     cardLinkLabel?: LocaleString;
   } | null;
 } | null;
+// Variable: PACKAGES_QUERY
+// Query: *[_type == "package"] | order(order asc){  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon}
+export type PACKAGES_QUERYResult = Array<{
+  order: number;
+  slug: string;
+  label: LocaleString | null;
+  name: LocaleString | null;
+  promise: LocaleString | null;
+  audience: LocaleString | null;
+  items: Array<{
+    boldPart: LocaleString | null;
+    text: LocaleText | null;
+  }> | null;
+  extraNote: LocaleText | null;
+  outcome: LocaleText | null;
+  ctaLabel: LocaleString | null;
+  theme: "flare" | "ink" | "light";
+  icon: "chat" | "route" | "scan";
+}>;
 // Variable: SPARK_CARDS_QUERY
 // Query: *[_type == "sparkEpisode"  && (status == "published" || ($preview && status in ["coming", "draft"] && previewLive == true))]  | order(coalesce(publishedAt, "9999-12-31") desc, _createdAt desc, format->orderRank asc, number desc)[0...3]{    number, subject, hook, cardLine, cardLinkLabel, publishedAt,    "status": select($preview && status in ["coming", "draft"] && previewLive == true => "published", status),    "episodeSlug": slug,    "format": format->{ name, singularName, slug, comingLabel }  }
 export type SPARK_CARDS_QUERYResult = Array<{
@@ -1374,47 +1475,6 @@ export type SPARK_CARDS_QUERYResult = Array<{
     slug: LocaleSlug | null;
     comingLabel: LocaleString | null;
   };
-}>;
-// Variable: SERVICES_PAGE_QUERY
-// Query: *[_type == "servicesPage" && _id == "servicesPage"][0]{  seo{ title, description }, backLabel, opening, servicePageLabels}
-export type SERVICES_PAGE_QUERYResult = {
-  seo: {
-    title: LocaleString | null;
-    description: LocaleText | null;
-  } | null;
-  backLabel: LocaleString | null;
-  opening: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
-  } | null;
-  servicePageLabels: {
-    backLabel?: LocaleString;
-    stepsLabel?: LocaleString;
-    otherServicesLabel?: LocaleString;
-    keepLabel?: LocaleString;
-    ctaLabel?: LocaleString;
-  } | null;
-} | null;
-// Variable: SERVICE_PAGES_QUERY
-// Query: *[_type == "servicePage"] | order(order asc){  slug, seo{ title, description }, opening, steps[]{ title, line, slices }, keep}
-export type SERVICE_PAGES_QUERYResult = Array<{
-  slug: string;
-  seo: {
-    title: LocaleString | null;
-    description: LocaleText | null;
-  } | null;
-  opening: {
-    label?: LocaleString;
-    heading?: LocaleString;
-    intro?: LocaleText;
-  } | null;
-  steps: Array<{
-    title: LocaleString | null;
-    line: LocaleText | null;
-    slices: Array<number> | null;
-  }> | null;
-  keep: LocaleText | null;
 }>;
 // Variable: WORK_PAGE_QUERY
 // Query: *[_type == "workPage" && _id == "workPage"][0]{  seo{ title, description }, backLabel, label, heading, lead, readLabel,  caseLabel, caseBackLabel, sourcesLabel, nextCaseLabel}
@@ -1434,7 +1494,7 @@ export type WORK_PAGE_QUERYResult = {
   nextCaseLabel: LocaleString | null;
 } | null;
 // Variable: CASES_QUERY
-// Query: *[_type == "caseStudy"] | order(order asc){  slug, seo{ title, description }, name, subtitle, market, tags,  "publishedAt": _createdAt, "modifiedAt": _updatedAt,  "services": services[]->slug,  problem, actions, delivered, figures, proof, sources,  "screens": screens[0...2]{ "url": asset->url, alt, "width": asset->metadata.dimensions.width, "height": asset->metadata.dimensions.height }}
+// Query: *[_type == "caseStudy"] | order(order asc){  slug, seo{ title, description }, name, subtitle, market, tags,  "publishedAt": _createdAt, "modifiedAt": _updatedAt,  slices,  problem, actions, delivered, figures, proof, sources,  "screens": screens[0...2]{ "url": asset->url, alt, "width": asset->metadata.dimensions.width, "height": asset->metadata.dimensions.height }}
 export type CASES_QUERYResult = Array<{
   slug: string;
   seo: {
@@ -1447,7 +1507,7 @@ export type CASES_QUERYResult = Array<{
   tags: LocaleString | null;
   publishedAt: string;
   modifiedAt: string;
-  services: Array<string> | null;
+  slices: Array<number> | null;
   problem: {
     label?: LocaleString;
     lead?: LocaleText;
@@ -1867,6 +1927,70 @@ export type SPARK_EPISODES_QUERYResult = Array<{
     sourceHref?: string;
   } | null;
 }>;
+// Variable: QUICK_CHECK_QUERY
+// Query: *[_type == "quickCheck" && _id == "quickCheck"][0]{  ui,  kinds[]{ key, title, description, introTitle, areas[]{ name, note }, questions[]{ area, text, answerA, answerB, answerC, note, firstStep } },  resultLabels,  thresholds}
+export type QUICK_CHECK_QUERYResult = {
+  ui: {
+    triggerLabel?: LocaleString;
+    eyebrow?: LocaleString;
+    chooseTitle?: LocaleString;
+    chooseText?: LocaleString;
+    areasIntro?: LocaleString;
+    getTitle?: LocaleString;
+    getItems?: Array<{
+      _key: string;
+    } & LocaleString>;
+    introNote?: LocaleString;
+    startLabel?: LocaleString;
+    changeLabel?: LocaleString;
+    counter?: LocaleString;
+    answerA?: LocaleString;
+    answerB?: LocaleString;
+    answerC?: LocaleString;
+    prevLabel?: LocaleString;
+    backLabel?: LocaleString;
+    weakestTitle?: LocaleString;
+    firstStepLabel?: LocaleString;
+    emailLabel?: LocaleString;
+    emailPlaceholder?: LocaleString;
+    sendLabel?: LocaleString;
+    consentText?: LocaleText;
+    privacyLabel?: LocaleString;
+    successText?: LocaleString;
+    errorText?: LocaleString;
+    resultCta?: LocaleString;
+    restartLabel?: LocaleString;
+    closeLabel?: LocaleString;
+  } | null;
+  kinds: Array<{
+    key: "bank" | "company" | "fintech";
+    title: LocaleString | null;
+    description: LocaleString | null;
+    introTitle: LocaleString | null;
+    areas: Array<{
+      name: LocaleString | null;
+      note: LocaleText | null;
+    }> | null;
+    questions: Array<{
+      area: number;
+      text: LocaleText | null;
+      answerA: LocaleString | null;
+      answerB: LocaleString | null;
+      answerC: LocaleString | null;
+      note: LocaleText | null;
+      firstStep: LocaleText | null;
+    }> | null;
+  }> | null;
+  resultLabels: {
+    low?: LocaleString;
+    mid?: LocaleString;
+    high?: LocaleString;
+  } | null;
+  thresholds: {
+    lowMax?: number;
+    midMax?: number;
+  } | null;
+} | null;
 
 // Source: ./src/sanity/lib/queries.ts
 // Variable: LEGAL_PAGE_QUERY
@@ -2008,16 +2132,16 @@ export type SPARK_EPISODE_SLUGS_QUERYResult = Array<{
 import "@sanity/client";
 declare module "@sanity/client" {
   interface SanityQueries {
-    "{\n  \"site\": *[_type == \"siteSettings\" && _id == \"siteSettings\"][0]{\n    brandName, homeLabel, servicesLabel, nav, servicesMenu, bookLabel,\n    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal\n  },\n  \"services\": *[_type == \"servicePage\"] | order(order asc){ slug, name, shortLine, audience, slices }\n}": SITE_CHROME_QUERYResult;
-    "*[_type == \"homePage\" && _id == \"homePage\"][0]{\n  seo{ title, description },\n  opening{\n    eyebrowParts, headlineSentences, cutWord, intro, ctaLabel, secondaryLinkLabel, portraitAlt,\n    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,\n    \"portraitUrl\": portrait.asset->url,\n    \"proofFigures\": proofCase->figures\n  },\n  heroVideo,\n  servicesVideo,\n  startWhereYouAre,\n  fourServices,\n  work{\n    label, heading, allLinkLabel, alsoLabel, also,\n    featured{\n      label, heading, text, figures, linkLabel,\n      \"slug\": caseStudy->slug,\n      \"screens\": caseStudy->screens[0...2]{ \"src\": asset->url, alt }\n    },\n    rows[]{ line, tags, \"slug\": caseStudy->slug, \"name\": caseStudy->name }\n  },\n  withMe{ ..., \"portraitUrl\": portrait.asset->url },\n  spark\n}": HOME_PAGE_QUERYResult;
+    "{\n  \"site\": *[_type == \"siteSettings\" && _id == \"siteSettings\"][0]{\n    brandName, homeLabel, packagesLabel, nav, bookLabel,\n    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal\n  }\n}": SITE_CHROME_QUERYResult;
+    "*[_type == \"homePage\" && _id == \"homePage\"][0]{\n  seo{ title, description },\n  opening{\n    eyebrowParts, headlineSentences, intro, portraitAlt,\n    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,\n    \"portraitUrl\": portrait.asset->url,\n    \"proofFigures\": proofCase->figures\n  },\n  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,\n  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,\n  heroVideo,\n  work{\n    label, heading, allLinkLabel, alsoLabel, also,\n    featured{\n      label, heading, text, figures, linkLabel,\n      \"slug\": caseStudy->slug,\n      \"screens\": caseStudy->screens[0...2]{ \"src\": asset->url, alt }\n    },\n    rows[]{ line, tags, \"slug\": caseStudy->slug, \"name\": caseStudy->name }\n  },\n  withMe{ ..., \"portraitUrl\": portrait.asset->url },\n  spark\n}": HOME_PAGE_QUERYResult;
+    "*[_type == \"package\"] | order(order asc){\n  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon\n}": PACKAGES_QUERYResult;
     "*[_type == \"sparkEpisode\"\n  && (status == \"published\" || ($preview && status in [\"coming\", \"draft\"] && previewLive == true))]\n  | order(coalesce(publishedAt, \"9999-12-31\") desc, _createdAt desc, format->orderRank asc, number desc)[0...3]{\n    number, subject, hook, cardLine, cardLinkLabel, publishedAt,\n    \"status\": select($preview && status in [\"coming\", \"draft\"] && previewLive == true => \"published\", status),\n    \"episodeSlug\": slug,\n    \"format\": format->{ name, singularName, slug, comingLabel }\n  }": SPARK_CARDS_QUERYResult;
-    "*[_type == \"servicesPage\" && _id == \"servicesPage\"][0]{\n  seo{ title, description }, backLabel, opening, servicePageLabels\n}": SERVICES_PAGE_QUERYResult;
-    "*[_type == \"servicePage\"] | order(order asc){\n  slug, seo{ title, description }, opening, steps[]{ title, line, slices }, keep\n}": SERVICE_PAGES_QUERYResult;
     "*[_type == \"workPage\" && _id == \"workPage\"][0]{\n  seo{ title, description }, backLabel, label, heading, lead, readLabel,\n  caseLabel, caseBackLabel, sourcesLabel, nextCaseLabel\n}": WORK_PAGE_QUERYResult;
-    "*[_type == \"caseStudy\"] | order(order asc){\n  slug, seo{ title, description }, name, subtitle, market, tags,\n  \"publishedAt\": _createdAt, \"modifiedAt\": _updatedAt,\n  \"services\": services[]->slug,\n  problem, actions, delivered, figures, proof, sources,\n  \"screens\": screens[0...2]{ \"url\": asset->url, alt, \"width\": asset->metadata.dimensions.width, \"height\": asset->metadata.dimensions.height }\n}": CASES_QUERYResult;
+    "*[_type == \"caseStudy\"] | order(order asc){\n  slug, seo{ title, description }, name, subtitle, market, tags,\n  \"publishedAt\": _createdAt, \"modifiedAt\": _updatedAt,\n  slices,\n  problem, actions, delivered, figures, proof, sources,\n  \"screens\": screens[0...2]{ \"url\": asset->url, alt, \"width\": asset->metadata.dimensions.width, \"height\": asset->metadata.dimensions.height }\n}": CASES_QUERYResult;
     "*[_type == \"aboutPage\" && _id == \"aboutPage\"][0]{\n  seo{ title, description }, backLabel, label, hero, pair, result, whyNine, portraitAlt,\n  \"portraitUrl\": portrait.asset->url,\n  introVideo\n}": ABOUT_PAGE_QUERYResult;
     "{\n  \"section\": *[_type == \"sparkSection\" && _id == \"sparkSection\"][0]{\n    seo{ title, description }, bigWord, heading, tickerItems, tickerTail, readLabel,\n    backLabel, sparkLabel, formatsLabel, exploreLabel, launchDateLabel,\n    sparkFilm, newsletter,\n    episode{ yourPickTemplate, roadTemplate, otherRoadsLabel, noteLabel, dayTemplate, nextTemplate, footnoteTemplate, sourceJoiner }\n  },\n  \"formats\": *[_type == \"sparkFormat\" && status != \"archived\"] | order(orderRank asc){\n    number, name, slug, status, seo{ title, description }, description, openLabel, preparingLine,\n    comingLabel, allIssuesLabel, daysUnit, line, startLabel, howLabel, howHeading,\n    \"howSteps\": coalesce(howSteps[]{ title, body }, []), episodesLabel, closeHeading,\n    \"coming\": *[_type == \"sparkEpisode\" && references(^._id) && status == \"coming\"\n      && !($preview && previewLive == true)] | order(number asc){\n      number, subject, hook\n    }\n  }\n}": SPARK_HUB_QUERYResult;
     "*[_type == \"sparkEpisode\"\n  && (status == \"published\" || ($preview && status in [\"coming\", \"draft\"] && previewLive == true))\n  && defined(slug.en.current) && defined(slug.tr.current)] | order(number asc){\n    number, subject, hook, seo{ title, description }, publishedAt, lastCheckedAt, _updatedAt, layout,\n    launchDate, closureDate, durationLabel, gated,\n    \"slug\": slug, \"formatSlug\": format->slug,\n    hero, dayClock, interlude, lastDay, finalQuestion, next, sourcesLabel, correctionLine, closeHeading,\n    \"note\": note{ label, \"paragraphs\": coalesce(paragraphs, []) },\n    \"chapters\": coalesce(chapters[]{ id, label, title, lead, \"paragraphs\": coalesce(paragraphs, []), card, decision }, []),\n    \"lessons\": coalesce(lessons[]{ heading, body }, []),\n    \"sources\": coalesce(sources[]{ n, \"links\": coalesce(links[]{ label, href }, []) }, []),\n    opening, standfirst, provenance, clock, intro, labels, view, service, reportBody, cardLinkLabel,\n    \"ruler\": ruler{ after, \"ticks\": coalesce(ticks[]{ date, label, caption }, []) },\n    \"images\": coalesce(images[defined(image.asset)]{\n      at, alt, caption, credit, href,\n      \"url\": image.asset->url,\n      \"width\": image.asset->metadata.dimensions.width,\n      \"height\": image.asset->metadata.dimensions.height,\n      \"lqip\": image.asset->metadata.lqip\n    }, []),\n    \"decisions\": coalesce(decisions[]{\n      date, when, label, title, record,\n      \"paragraphs\": coalesce(paragraphs, []), \"reveal\": coalesce(reveal, []),\n      \"options\": coalesce(options[]{ key, text }, []),\n      \"sources\": coalesce(sources[]{ label, href }, [])\n    }, []),\n    \"records\": coalesce(records[]{\n      date, when, label, \"paragraphs\": coalesce(paragraphs, []), \"sources\": coalesce(sources[]{ label, href }, [])\n    }, []),\n    \"twist\": twist{\n      ..., \"paragraphs\": coalesce(paragraphs, []), \"options\": coalesce(options[]{ key, text }, [])\n    }\n  }": SPARK_EPISODES_QUERYResult;
+    "*[_type == \"quickCheck\" && _id == \"quickCheck\"][0]{\n  ui,\n  kinds[]{ key, title, description, introTitle, areas[]{ name, note }, questions[]{ area, text, answerA, answerB, answerC, note, firstStep } },\n  resultLabels,\n  thresholds\n}": QUICK_CHECK_QUERYResult;
     "\n  *[_type == \"legalPage\" && slug == $slug][0]{\n    \"hero\": hero{\n      \"eyebrow\": select($locale == \"tr\" => coalesce(eyebrow.tr, eyebrow.en), eyebrow.en),\n      \"title\": select($locale == \"tr\" => coalesce(title.tr, title.en), title.en),\n      \"intro\": select($locale == \"tr\" => coalesce(intro.tr, intro.en), intro.en)\n    },\n    \"blocks\": blocks[]{\n      _type,\n      \"text\": select($locale == \"tr\" => coalesce(text.tr, text.en), text.en),\n      \"label\": select($locale == \"tr\" => coalesce(label.tr, label.en), label.en),\n      \"lines\": select($locale == \"tr\" => coalesce(lines.tr, lines.en), lines.en),\n      \"items\": select($locale == \"tr\" => coalesce(items.tr, items.en), items.en),\n      \"head\": select($locale == \"tr\" => coalesce(head.tr, head.en), head.en),\n      \"rows\": select($locale == \"tr\" => coalesce(rows.tr, rows.en), rows.en)\n    }\n  }\n": LEGAL_PAGE_QUERYResult;
     "\n  *[_type == \"siteSettings\"][0].seo{\n    \"title\": select($locale == \"tr\" => coalesce(title.tr, title.en), title.en),\n    \"description\": select($locale == \"tr\" => coalesce(description.tr, description.en), description.en),\n    \"ogImage\": select($locale == \"tr\" && defined(ogImageTr.asset) => ogImageTr, ogImage){\n      \"url\": asset->url,\n      \"alt\": coalesce(alt, \"\"),\n      \"width\": asset->metadata.dimensions.width,\n      \"height\": asset->metadata.dimensions.height,\n      \"lqip\": asset->metadata.lqip\n    },\n    noIndex\n  }\n": SITE_SEO_QUERYResult;
     "\n  *[_type == \"legalPage\" && slug == $slug][0].seo{\n    \"title\": select($locale == \"tr\" => coalesce(title.tr, title.en), title.en),\n    \"description\": select($locale == \"tr\" => coalesce(description.tr, description.en), description.en),\n    \"ogImage\": ogImage{\n      \"url\": asset->url,\n      \"alt\": coalesce(alt, \"\"),\n      \"width\": asset->metadata.dimensions.width,\n      \"height\": asset->metadata.dimensions.height,\n      \"lqip\": asset->metadata.lqip\n    },\n    noIndex\n  }\n": LEGAL_PAGE_SEO_QUERYResult;

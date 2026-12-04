@@ -1,12 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import Logo from "@/components/brand/Logo";
-import Dial from "@/components/brand/Dial";
 import CutButton from "@/components/brand/CutButton";
 import LocaleSwitcher from "@/components/chrome/LocaleSwitcher";
-import { ChevronDownIcon, CloseIcon, MenuIcon } from "@/components/icons";
+import { CloseIcon, MenuIcon } from "@/components/icons";
+import { PACKAGES_HREF } from "@/lib/packages";
 import NewsletterMenuLink from "@/components/spark/newsletter/NewsletterMenuLink";
 import { useMobileMenu } from "@/components/chrome/MobileMenuContext";
 import { useDialogFocus } from "@/hooks/useDialogFocus";
@@ -19,11 +19,10 @@ const BIG_LINK =
  * Mobil menü (board MobileMenu): 900px altında burger, açılınca tam ekran
  * Ink katman. Odak katmanın içinde kalır, Escape ve kapatma butonu
  * kapatır, odak burger'a döner, sayfa kaymaz (useDialogFocus). Sayfa
- * değişince ve "Book a call"a basınca kapanır.
+ * değişince, Paketler bağlantısında ve "Book a call"a basınca kapanır.
  */
-export default function MobileNav({ chrome, newsletter, services, locale }: MobileNavProps) {
+export default function MobileNav({ chrome, newsletter, locale }: MobileNavProps) {
   const { isOpen, setOpen } = useMobileMenu();
-  const [servicesExpanded, setServicesExpanded] = useState(true);
   const pathname = usePathname();
   const sheetRef = useRef<HTMLDivElement>(null);
   const burgerRef = useRef<HTMLButtonElement>(null);
@@ -71,30 +70,9 @@ export default function MobileNav({ chrome, newsletter, services, locale }: Mobi
           </div>
 
           <nav className="flex flex-grow flex-col px-5 pt-2 pb-8">
-            <div className="border-b border-inkrule py-[18px]">
-              <button
-                type="button"
-                aria-expanded={servicesExpanded}
-                aria-controls="mobile-services"
-                onClick={() => setServicesExpanded((open) => !open)}
-                className="flex w-full cursor-pointer items-center justify-between font-display text-[28px] leading-[normal] font-extrabold tracking-[-0.03em] text-paper"
-              >
-                {chrome.servicesLabel}
-                <ChevronDownIcon className={`size-[19px] flex-none ${servicesExpanded ? "rotate-180" : ""}`} />
-              </button>
-              <div id="mobile-services" hidden={!servicesExpanded} className="flex flex-col pt-3">
-                {services.map((service) => (
-                  <Link
-                    key={service.slug}
-                    href={{ pathname: "/services/[slug]", params: { slug: service.slug } }}
-                    className="flex items-center gap-[14px] py-3 text-[17px] text-paper no-underline"
-                  >
-                    <Dial lit={service.slices} size={28} tone="ink" />
-                    {service.name}
-                  </Link>
-                ))}
-              </div>
-            </div>
+            <Link href={PACKAGES_HREF} onClick={close} className={BIG_LINK}>
+              {chrome.packagesLabel}
+            </Link>
 
             {chrome.nav.map((item) =>
               item.href === "/spark" ? (

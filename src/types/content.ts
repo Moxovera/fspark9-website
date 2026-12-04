@@ -2214,6 +2214,8 @@ export interface CutButtonProps {
   href?: NavHref
   /** Verilirse sayfa içi çapa (id, "#" olmadan). */
   anchor?: string
+  /** `quickCheck`: randevu penceresi yerine Ön Kontrol penceresini açar. */
+  opens?: 'booking' | 'quickCheck'
   className?: string
 }
 
@@ -2247,25 +2249,14 @@ export interface CutWordProps {
 }
 
 // ─────────────────────────────────────────────
-// Site çerçevesi (v2): header, Services menüsü, mobil menü, footer,
-// mobil randevu çubuğu. Veri: Sanity siteSettings ve servicePage
-// (src/sanity/lib/content.ts getChrome).
+// Site çerçevesi (v2): header, mobil menü, footer, mobil randevu
+// çubuğu. Veri: Sanity siteSettings (src/sanity/lib/content.ts getChrome).
 // ─────────────────────────────────────────────
 
 /** next-intl Link'in kabul ettiği href (pathnames union'ı). */
 export type NavHref = import('react').ComponentProps<typeof import('@/i18n/navigation').Link>['href']
 
 export type ServiceSlug = 'zero-to-live' | 'product-strategy' | 'embedded-finance' | 'expansion-gtm'
-
-/** Bir hizmetin menü ve satır özeti (brief v4 §6.1 servicePage: name, shortLine, audience, slices). */
-export interface ServiceSummary {
-  slug: ServiceSlug
-  name: string
-  shortLine: string
-  audience: string
-  /** Yanık dilimler 1..8 (dokuzuncu hep yanık, saklanmaz). */
-  slices: readonly number[]
-}
 
 export interface NavItem {
   label: string
@@ -2277,13 +2268,10 @@ export interface SiteChrome {
   brandName: string
   /** Logo linkinin etiketi (ana sayfaya gider). */
   homeLabel: string
-  servicesLabel: string
-  /** Services menüsünden sonraki linkler: Work, About, Spark. */
+  /** Menünün ilk girişi: ana sayfanın Paketler bölümü (#paketler). */
+  packagesLabel: string
+  /** Paketlerden sonraki linkler: Work, About, Spark. */
   nav: NavItem[]
-  servicesMenu: {
-    label: string
-    heading: string
-  }
   bookLabel: string
   /** Mobil menü katmanının ekran okuyucu adı. */
   menuLabel: string
@@ -2324,7 +2312,7 @@ export interface PageSeoCopy {
 /** Kapanış bloğu (siteSettings.nextStep). Etiket ana sayfada numaralı, diğer sayfalarda numarasız. */
 export interface NextStepContent {
   label: string
-  /** Ana sayfadaki numaralı etiket ("05 · Next step"). */
+  /** Ana sayfadaki numaralı etiket ("04 · Next step"). */
   homeLabel: string
   headlineLead: string
   /** Flare kesimi alan kelime. */
@@ -2362,25 +2350,22 @@ export interface HeroVideoContent {
   closeLabel: string
 }
 
-/** Four services halkasının ortasındaki hizmetler videosu (dikey, 4:5). */
-export interface ServicesVideoContent {
-  /** Bu dilin videosu; boşsa önizleme ve poster var, oynat düğmesi ve pencere yok. */
-  youtubeId: string
-  /** Düğmedeki ve penceredeki süre, ör. "0:30". */
-  durationLabel: string
-  buttonLabel: string
-  ariaLabel: string
-  title: string
-}
-
 export interface HomeContent {
   seo: PageSeoCopy
-  opening: HeadlineWithCut & {
+  opening: {
     /** Etiket parçaları. Mobilde board sadece ilk ve sonu gösteriyor. */
     eyebrowParts: string[]
+    /** Başlık, her cümle kendi satırında. */
+    headlineSentences: string[]
+    /** Başlıkta Flare kesimle gösterilen kelime (homePage.heroHighlightWord). */
+    highlightWord: string
     intro: string
-    ctaLabel: string
-    secondaryLinkLabel: string
+    /** Ana buton: Ön Kontrol penceresini açar (homePage.heroPrimaryCta). */
+    primaryCtaLabel: string
+    /** Altı çizili ikinci bağlantı: randevu penceresini açar (homePage.heroSecondaryCta). */
+    secondaryCtaLabel: string
+    /** Butonların altındaki küçük mono satır (homePage.heroMicroLine). */
+    microLine: string
     portraitAlt: string
     portraitSrc?: string
     /** Telefonda intro yerine görünen kısa metin (Sanity'de boşsa intro). */
@@ -2393,19 +2378,8 @@ export interface HomeContent {
   }
   /** Açılıştaki tanıtım filmi. `youtubeId` boşsa düğme ve önizleme hiç yok. */
   heroVideo: HeroVideoContent
-  /** Four services halkasındaki video. `youtubeId` boşsa düğmesiz önizleme. */
-  servicesVideo: ServicesVideoContent
-  startWhereYouAre: {
-    label: string
-    heading: string
-    text: string
-    items: TitleText[]
-  }
-  fourServices: {
-    label: string
-    heading: string
-    intro: string
-  }
+  /** 01 · Paketler: başlık alanı homePage'den, kartlar package belgelerinden. */
+  packages: PackagesSectionContent
   work: {
     label: string
     heading: string
@@ -2448,32 +2422,6 @@ export interface SparkCardContent {
   status?: string
 }
 
-export interface ServiceStep {
-  /** Zero to Live'da her adımın adı var; diğer üç hizmette sadece satır var. */
-  title?: string
-  line: string
-  slices: readonly number[]
-}
-
-export interface ServicePageContent {
-  slug: ServiceSlug
-  seo: PageSeoCopy
-  backLabel: string
-  opening: { label: string; heading: string; intro: string }
-  stepsLabel: string
-  steps: ServiceStep[]
-  otherServicesLabel: string
-  keepLabel: string
-  keep: string
-  ctaLabel: string
-}
-
-export interface ServicesIndexContent {
-  seo: PageSeoCopy
-  backLabel: string
-  opening: { label: string; heading: string; intro: string }
-}
-
 export interface CaseContent {
   slug: string
   seo: PageSeoCopy
@@ -2482,7 +2430,8 @@ export interface CaseContent {
   /** Pazar / şehir (board: "Germany", "Germany, Austria, UK"). */
   market: string
   tags: string
-  services: ServiceSlug[]
+  /** Sonuç kadranının yanık dilimleri 1..8 (eskiden vakanın hizmetlerinden hesaplanıyordu). */
+  slices: readonly number[]
   /** Kart deseni (brand book "Story card"): ilk cümle büyük (lead), gerisi metin. */
   problem: { label: string; lead: string; body: string }
   actions: { label: string; items: string[] }
@@ -2815,10 +2764,8 @@ export interface PageOpeningProps {
   backLabel: string;
   label: string;
   heading: string;
-  /** `service`: board ServiceZTL (88/44px başlık). `work`: board WorkList (96/48px). */
-  variant?: "service" | "work";
-  /** Verilirse sağda (mobilde altta) hizmetin kendi dilimleriyle büyük kadran. */
-  slices?: readonly number[];
+  /** `work`: board WorkList (96/48px). */
+  variant?: "work";
   children?: ReactNode;
 }
 
@@ -2894,7 +2841,6 @@ export interface FooterProps {
 export interface HeaderProps {
   chrome: SiteChrome;
   newsletter: SparkNewsletterContent;
-  services: ServiceSummary[];
   locale: string;
 }
 
@@ -2909,12 +2855,13 @@ export interface LocaleSwitcherProps {
 
 export interface MobileBookingBarProps {
   label: string;
+  /** true: Ön Kontrol penceresini açar (etiket quickCheck.ui.triggerLabel). */
+  quickCheck?: boolean;
 }
 
 export interface MobileNavProps {
   chrome: SiteChrome;
   newsletter: SparkNewsletterContent;
-  services: ServiceSummary[];
   locale: string;
 }
 
@@ -2926,31 +2873,11 @@ export interface MarqueeProps {
   children: ReactNode;
 }
 
-export interface FourServicesProps {
-  content: HomeContent["fourServices"];
-  services: ServiceSummary[];
-  /** Sadece ana sayfada: halkanın ortasındaki video (kimlik boşsa düğmesiz önizleme). /services'te yok. */
-  ring?: ServicesRingProps;
-}
-
-/** Büyük halka (children: Dial) ve ortasındaki video. */
-export interface ServicesRingStageProps {
-  ring: ServicesRingProps;
-  children: ReactNode;
-}
-
-/** Halkanın ortasındaki önizleme ve pencere (ana sayfa Four services). */
-export interface ServicesRingProps {
-  video: ServicesVideoContent;
-  preview: HeroPreviewSources;
-  /** Penceredeki etiket satırının ilk parçası ("02 · Dört hizmet"). */
-  sectionLabel: string;
-  closeLabel: string;
-}
-
 export interface HomeOpeningProps {
   content: HomeContent["opening"];
   video: HeroVideoContent;
+  /** false: Ön Kontrol içeriği yok, ana buton randevu penceresini açar. */
+  quickCheck?: boolean;
 }
 
 /** Önizleme klibinin dosyaları (sitenin kendi sunucusundan, YouTube'dan değil). */
@@ -2986,14 +2913,6 @@ export interface VideoModalProps {
 
 export interface HomeWorkProps {
   content: HomeContent["work"];
-}
-
-export interface ServicePickerProps {
-  services: ServiceSummary[];
-  /** Sol sütunun üst kısmı (etiket, başlık, metin), server'da üretilir. */
-  intro: ReactNode;
-  /** Ana sayfada video varsa büyük halka ve ortasındaki video. */
-  ring?: ServicesRingProps;
 }
 
 export interface SparkCardsProps {
@@ -3065,28 +2984,8 @@ export interface NewsletterMenuLinkProps {
   onBeforeJump?: () => void;
 }
 
-export interface StartWhereYouAreProps {
-  content: HomeContent["startWhereYouAre"];
-}
-
 export interface WithMeProps {
   content: HomeContent["withMe"];
-}
-
-export interface OtherServicesProps {
-  label: string;
-  services: ServiceSummary[];
-}
-
-export interface ServiceCloseProps {
-  label: string;
-  text: string;
-  ctaLabel: string;
-}
-
-export interface StepTilesProps {
-  label: string;
-  steps: ServiceStep[];
 }
 
 export interface SparkSubnavProps {
@@ -4355,4 +4254,173 @@ export interface RetailOpenProps {
 export interface RetailCampDotProps {
   camp: RetailCamp
   className?: string
+}
+
+// ─────────────────────────────────────────────
+// Paketler (2026-12-04): ana sayfanın 01 bölümü. Veri: Sanity `package`
+// belgeleri ve homePage (packagesLabel, packagesTitle, packagesNote).
+// ─────────────────────────────────────────────
+
+/** Kartın renk düzeni: light = Röntgen, flare = Expansion, ink = Advisory. */
+export type PackageTheme = 'light' | 'flare' | 'ink'
+
+/** Kartın sağ üst simgesi: scan = Röntgen, route = Expansion, chat = Advisory. */
+export type PackageIcon = 'scan' | 'route' | 'chat'
+
+export interface PackageItem {
+  /** Maddenin başındaki kalın kısım (iki nokta dahil), yoksa madde düz. */
+  boldPart?: string
+  text: string
+}
+
+export interface PackageContent {
+  order: number
+  slug: string
+  /** Mono etiket, ör. "01 · BAKIŞ". */
+  label: string
+  name: string
+  promise: string
+  /** "Kime" satırının metni (ön ek homePage'de). */
+  audience: string
+  items: PackageItem[]
+  extraNote?: string
+  /** "Size kalan" kutusunun metni (ön ek homePage'de). */
+  outcome: string
+  ctaLabel: string
+  theme: PackageTheme
+  icon: PackageIcon
+}
+
+export interface PackagesSectionContent {
+  label: string
+  title: string
+  note: string
+  /** "Kime:" */
+  audienceLabel: string
+  /** "Size kalan:" */
+  outcomeLabel: string
+  items: PackageContent[]
+}
+
+export interface PackagesSectionProps {
+  content: PackagesSectionContent
+}
+
+export interface PackageCardProps {
+  pkg: PackageContent
+  audienceLabel: string
+  outcomeLabel: string
+}
+
+export interface PackageIconProps {
+  icon: PackageIcon
+  theme: PackageTheme
+}
+
+// ─────────────────────────────────────────────
+// Ön Kontrol (2026-12-04): her sayfadan açılan ücretsiz 10 soruluk
+// pencere. Veri: Sanity `quickCheck` (tekil).
+// ─────────────────────────────────────────────
+
+export type QuickCheckKindKey = 'fintech' | 'bank' | 'company'
+
+export interface QuickCheckArea {
+  name: string
+  /** "Bu boşluk ne demek" notu (sonuçtaki en zayıf noktalar). */
+  note: string
+}
+
+export interface QuickCheckQuestion {
+  /** Hangi alana ait (0-4). */
+  area: number
+  text: string
+  /** Boşsa varsayılan cevaplar (ui.answerA/B/C). */
+  answerA?: string
+  answerB?: string
+  answerC?: string
+  /** Doluysa sonuçta alan notu yerine bu soru notu ve ilk adım. */
+  note?: string
+  firstStep?: string
+}
+
+export interface QuickCheckKind {
+  key: QuickCheckKindKey
+  title: string
+  description: string
+  introTitle: string
+  /** Tam 5 alan. */
+  areas: QuickCheckArea[]
+  /** Tam 10 soru. */
+  questions: QuickCheckQuestion[]
+}
+
+export interface QuickCheckUi {
+  /** Ön Kontrol'ü açan düğmelerin etiketi (mobil alt çubuk). */
+  triggerLabel: string
+  eyebrow: string
+  chooseTitle: string
+  chooseText: string
+  areasIntro: string
+  getTitle: string
+  getItems: string[]
+  introNote: string
+  startLabel: string
+  changeLabel: string
+  /** "{n}" soru numarasıyla değişir. */
+  counter: string
+  answerA: string
+  answerB: string
+  answerC: string
+  prevLabel: string
+  backLabel: string
+  weakestTitle: string
+  firstStepLabel: string
+  emailLabel: string
+  emailPlaceholder: string
+  sendLabel: string
+  consentText: string
+  privacyLabel: string
+  successText: string
+  errorText: string
+  resultCta: string
+  restartLabel: string
+  closeLabel: string
+}
+
+export interface QuickCheckContent {
+  ui: QuickCheckUi
+  kinds: QuickCheckKind[]
+  resultLabels: { low: string; mid: string; high: string }
+  thresholds: { lowMax: number; midMax: number }
+}
+
+export interface QuickCheckProviderProps {
+  children: ReactNode
+}
+
+export interface QuickCheckModalProps {
+  content: QuickCheckContent
+  locale: Locale
+}
+
+export interface QuickCheckCtaProps {
+  className?: string
+  children: ReactNode
+}
+
+/** Altı çizili metin bağlantısı görünümünde randevu düğmesi (açılıştaki "Görüşme ayarla"). */
+export interface BookingTextLinkProps {
+  label: string
+  ground?: BrandGround
+  className?: string
+}
+
+/** POST /api/quick-check gövdesi. */
+export interface QuickCheckSubmission {
+  email: string
+  locale: Locale
+  kind: QuickCheckKindKey
+  total: number
+  areaScores: number[]
+  weakest: string[]
 }

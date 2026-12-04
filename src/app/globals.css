@@ -14,7 +14,12 @@
   /* Board'larda brief'in listesi dışında kalan iki renk, birebir alındı: */
   --headrule: #2A2720; /* koyu header'ın alt çizgisi (tüm board'larda) */
   --portrait: #221F18; /* portre dairesinin görsel yüklenene kadarki zemini */
-  --track: #2E2A22;    /* ana sayfa: video ilerleme halkasının izi ve kanıt satırının çizgisi (FİNAL tasarım) */
+  --track: #2E2A22;
+  /* Paketler ve Ön Kontrol (2026-12-04): Röntgen kartının başlık zemini,
+     Paper üstünde ikincil metin ve Röntgen simgesinin vurgusu. */
+  --sand: #E8E4DA;
+  --muted: #4A463D;
+  --flare-deep: #E0A800;    /* ana sayfa: video ilerleme halkasının izi ve kanıt satırının çizgisi (FİNAL tasarım) */
   /* Sektör raporu simülatörünün sonuç rakamı (prototip --green, --red): artı yeşil, eksi kırmızı. */
   --positive: #2F6B3A;
   --negative: #9B2C1F;
@@ -46,6 +51,9 @@
   --color-headrule: var(--headrule);
   --color-portrait: var(--portrait);
   --color-track: var(--track);
+  --color-sand: var(--sand);
+  --color-muted: var(--muted);
+  --color-flare-deep: var(--flare-deep);
   --color-positive: var(--positive);
   --color-negative: var(--negative);
   --color-group-big: var(--group-big);
@@ -662,54 +670,8 @@ html:not(.js) .video-only { display: none; }
   .hero-progress circle, .hero-clip, .hero-clip.is-ending, .hero-caption { transition: none; }
 }
 
-/* ── Four services halkasındaki hizmetler videosu (components/home/ServicesRing).
-   Ölçüler 600 birimlik halkaya göre, halka küçülünce hepsi orantılı küçülür.
-   Döngü yok: önizleme bir kez oynar, sonra hiçbir şey hareket etmez. ── */
-.services-ring {
-  /* Telefonda ortada 300px (ekran daha darsa yanlarda 16px), tablet ve masaüstünde 520. */
-  --ring-w: min(300px, calc(100vw - 32px));
-  width: var(--ring-w);
-  margin-inline: calc((100% - var(--ring-w)) / 2);
-}
-@media (min-width: 640px) {
-  .services-ring { --ring-w: min(520px, calc(100vw - 32px)); }
-}
-@media (min-width: 900px) {
-  .services-ring {
-    --ring-w: min(520px, 100%);
-    margin-inline: 0;
-  }
-}
-/* Çizgi 600 ölçekte telefonda 6 (3,5px), tablet ve masaüstünde 4 birim
-   (oynat düğmesi de 640'tan itibaren masaüstü ölçüsünde). */
-.ring-progress circle { stroke-width: 6; }
-@media (min-width: 640px) {
-  .ring-progress circle { stroke-width: 4; }
-}
-.ring-clip {
-  opacity: 0;
-  transition: opacity 400ms var(--ease-brand);
-}
-.ring-clip.is-playing { opacity: 1; }
-.ring-clip.is-ending {
-  opacity: 0;
-  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-/* Oynat hapı açılış filmindekiyle aynı görünüm; klip bitince bir kez belirir. */
-.ring-pill {
-  opacity: 0;
-  scale: 0.94;
-  transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), scale 500ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-.ring-pill.is-on { opacity: 1; scale: 1; }
-.services-ring:hover .ring-pill.is-on,
-.ring-pill:focus-visible { opacity: 1; scale: 1.05; transition-duration: 200ms; }
-@media (prefers-reduced-motion: reduce) {
-  .ring-clip, .ring-clip.is-ending, .ring-pill { transition: none; }
-}
-
 /* ── Spark sayfası açılışındaki film kartı (components/spark/hub/SparkFilmCard).
-   Akış Four services halkasıyla ortak (hooks/useClipPreview): sayfa yüklenince
+   Önizleme akışı hooks/useClipPreview: sayfa yüklenince
    4 sn sessiz klip bir kez oynar, üst çizgi klibe bağlı dolar, sonra poster,
    %38 Ink perde ve oynat düğmesi. Poster bir <canvas>: <img> olsaydı Chrome
    onu LCP adayı sayıp LCP'yi "Spark" yazısından posterin yüklenmesine
@@ -962,4 +924,35 @@ html:not(.js) .video-only { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .uk-appear { animation: none; }
+}
+
+/* ── Paketler (components/home/Packages). Kart üzerine gelince 6px yükselir,
+   buton üzerine gelince sol üste kayar ve düz gölge alır (koyu butonda
+   Flare, açık butonlarda Ink). Hareket azaltmada ikisi de yok. ── */
+.pkg-card { transition: transform 0.2s var(--ease-brand); }
+.pkg-card:hover { transform: translateY(-6px); }
+.pkg-btn { transition: transform 0.15s var(--ease-brand), box-shadow 0.15s var(--ease-brand); }
+.pkg-btn:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--ink); }
+.pkg-btn-ink:hover { box-shadow: 6px 6px 0 var(--flare); }
+@media (prefers-reduced-motion: reduce) {
+  .pkg-card, .pkg-btn { transition: none; }
+  .pkg-card:hover, .pkg-btn:hover { transform: none; }
+}
+
+/* ── Ön Kontrol penceresi (components/quick-check/QuickCheckModal). Örtü ve
+   pencere bir kez belirir; cevap düğmeleri üzerine gelince Ink olur. ── */
+.qc-backdrop { animation: qc-fade 200ms var(--ease-brand); }
+.qc-window { animation: qc-rise 260ms var(--ease-brand); }
+/* Adım değişince odak başlığa taşınıyor (ekran okuyucu yeni adımı okusun);
+   başlık etkileşimli değil, halka gösterilmez. Düğme ve alanların halkası durur. */
+.qc-window h2[tabindex="-1"]:focus-visible { outline: none; }
+@keyframes qc-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes qc-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.qc-option { transition: background-color 0.15s var(--ease-brand), color 0.15s var(--ease-brand); }
+.qc-option:hover { background: var(--ink); color: var(--paper); }
+.qc-option:hover .qc-letter { border-color: var(--paper); }
+.qc-bar { transition: width 0.3s var(--ease-brand); }
+@media (prefers-reduced-motion: reduce) {
+  .qc-backdrop, .qc-window { animation: none; }
+  .qc-option, .qc-bar { transition: none; }
 }

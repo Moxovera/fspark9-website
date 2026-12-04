@@ -1,8 +1,8 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
-import { figureFields, figureList, group, ls, lsList, lt, uniqueSlug } from "./fields";
+import { figureFields, figureList, group, ls, lsList, lt, slicesField, uniqueSlug } from "./fields";
 
-// Bir vaka. Halkada yanan dilimler seçilen hizmetlerin dilimlerinin
-// birleşimi, ayrıca yazılmıyor.
+// Bir vaka. Sonuç kadranında yanan dilimler `slices` (2026-12-04'e kadar
+// seçilen hizmetlerin dilimlerinden hesaplanıyordu; hizmetler kalktı).
 
 export default defineType({
   name: "caseStudy",
@@ -28,6 +28,7 @@ export default defineType({
       group: "summary",
       of: [defineArrayMember({ type: "reference", to: [{ type: "servicePage" }] })],
     }),
+    { ...slicesField(), group: "summary" },
     ls("tags", "Tags line", { group: "summary", description: "Satırda görünen hizmet adları." }),
     group("problem", "Where they were stuck", [ls("label", "Label"), lt("lead", "Lead"), lt("body", "Body")], { group: "story" }),
     group("actions", "What we did", [ls("label", "Label"), lsList("items", "Bullets")], { group: "story" }),

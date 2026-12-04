@@ -99,10 +99,10 @@ import { createReadStream } from "node:fs";
 import { createClient, type SanityDocumentStub } from "next-sanity";
 
 import { apiVersion, dataset, projectId } from "../sanity/env";
-import { chrome, nextStep, services } from "../content/chrome";
+import { chrome, nextStep } from "../content/chrome";
 import { home } from "../content/home";
-import { servicePages, servicesIndex } from "../content/services";
 import { cases, workPage } from "../content/work";
+import { homeAddFields, packageDocs, quickCheckDoc } from "./paketler-docs";
 import { about } from "../content/about";
 import { spark, sparkEpisodes } from "../content/spark";
 import { nuri } from "../content/spark-nuri";
@@ -179,8 +179,6 @@ const publishUk = process.argv.includes("--publish-uk-sme");
 if (publishUk && !onlyUk) throw new Error("--publish-uk-sme needs --only=uk-sme.");
 /** Sadece ana sayfa açılışının video ve kanıt satırı alanları (YouTube kimliklerine dokunmaz). */
 const onlyHomeHero = process.argv.includes("--only=home-hero");
-/** Sadece ana sayfa Four services halkasındaki videonun metinleri (YouTube kimliklerine dokunmaz). */
-const onlyServicesVideo = process.argv.includes("--only=services-video");
 /** Spark bülteni metinleri (sparkSection.newsletter) ve footer linki. */
 function newsletterFields() {
   const e = spark[EN].newsletter;
@@ -268,7 +266,6 @@ const figures = (en: { value: string; label: string }[], tr: { value: string; la
 const navLinks = (en: { label: string; href: unknown }[], tr: { label: string; href: unknown }[]) =>
   zip(en, tr, (e, t) => ({ _type: "navLink", label: ls(e.label, t.label), href: String(e.href) }));
 
-const ref = (id: string) => ({ _type: "reference" as const, _ref: id, _key: key() });
 
 const EN = "en" as const;
 const TR = "tr" as const;
@@ -281,9 +278,8 @@ function siteSettingsPatch() {
   return {
     brandName: e.brandName,
     homeLabel: ls(e.homeLabel, t.homeLabel),
-    servicesLabel: ls(e.servicesLabel, t.servicesLabel),
+    packagesLabel: ls(e.packagesLabel, t.packagesLabel),
     nav: navLinks(e.nav, t.nav),
-    servicesMenu: { label: ls(e.servicesMenu.label, t.servicesMenu.label), heading: ls(e.servicesMenu.heading, t.servicesMenu.heading) },
     bookLabel: ls(e.bookLabel, t.bookLabel),
     menuLabel: ls(e.menuLabel, t.menuLabel),
     menuOpenLabel: ls(e.menuOpenLabel, t.menuOpenLabel),
@@ -327,11 +323,13 @@ function siteSettingsPatch() {
 function homeHeroOpening() {
   const e = home[EN].opening;
   const t = home[TR].opening;
-  const [eBank, eUsers, eLive] = e.proof ?? [];
-  const [tBank, tUsers, tLive] = t.proof ?? [];
+  const base = { heroTextMobile: lt(e.heroTextMobile, t.heroTextMobile), showProof: Boolean(e.proof) };
+  // Kanıt satırı kapalıyken (aynada proof yok) etiketlere dokunulmaz: Studio'daki değerler kalır.
+  if (!e.proof || !t.proof) return base;
+  const [eBank, eUsers, eLive] = e.proof;
+  const [tBank, tUsers, tLive] = t.proof;
   return {
-    heroTextMobile: lt(e.heroTextMobile, t.heroTextMobile),
-    showProof: Boolean(e.proof),
+    ...base,
     bankCount: eBank.value,
     bankCountLabel: ls(eBank.label, tBank.label),
     proofCase: { _type: "reference", _ref: "caseStudy-insha" },
@@ -353,24 +351,6 @@ function homeHeroVideo() {
   };
 }
 
-function homeServicesVideo() {
-  const e = home[EN].servicesVideo;
-  const t = home[TR].servicesVideo;
-  return {
-    durationLabel: e.durationLabel,
-    buttonLabel: ls(e.buttonLabel, t.buttonLabel),
-    ariaLabel: ls(e.ariaLabel, t.ariaLabel),
-    title: ls(e.title, t.title),
-  };
-}
-
-/** Sadece hizmetler videosunun metin alanları; YouTube kimliklerine dokunmaz. */
-function homeServicesVideoPatch() {
-  const set: Record<string, unknown> = {};
-  for (const [k, v] of Object.entries(homeServicesVideo())) set[`servicesVideo.${k}`] = v;
-  return { id: "homePage", set };
-}
-
 /** Tanıtım filmi alanları, YouTube kimlikleriyle birlikte. */
 function introFilm(e: HeroVideoContent, t: HeroVideoContent) {
   return {
@@ -388,8 +368,6 @@ function introFilm(e: HeroVideoContent, t: HeroVideoContent) {
 function brandVoicePatches() {
   const e = home[EN];
   const t = home[TR];
-  const zeroToLive = servicePageDocs().find((d) => d._id === "servicePage-zero-to-live");
-  if (!zeroToLive) throw new Error("servicePage-zero-to-live missing");
   return [
     {
       id: "homePage",
@@ -398,16 +376,13 @@ function brandVoicePatches() {
         "opening.eyebrowParts": lsList(e.opening.eyebrowParts, t.opening.eyebrowParts),
         "opening.headlineSentences": lsList(e.opening.headlineSentences, t.opening.headlineSentences),
         "opening.intro": lt(e.opening.intro, t.opening.intro),
-        "opening.secondaryLinkLabel": ls(e.opening.secondaryLinkLabel, t.opening.secondaryLinkLabel),
         "opening.heroTextMobile": lt(e.opening.heroTextMobile, t.opening.heroTextMobile),
         heroVideo: introFilm(e.heroVideo, t.heroVideo),
-        "startWhereYouAre.text": lt(e.startWhereYouAre.text, t.startWhereYouAre.text),
         "withMe.label": ls(e.withMe.label, t.withMe.label),
         "withMe.points": titleTexts(e.withMe.points, t.withMe.points),
       },
     },
     { id: "aboutPage", set: { introVideo: introFilm(about[EN].introVideo, about[TR].introVideo) } },
-    { id: "servicePage-zero-to-live", set: { steps: zeroToLive.steps } },
     { id: "sparkEpisode-01-bo", set: { "finalQuestion.options": storySet(sparkEpisodes.en["01-bo"], sparkEpisodes.tr["01-bo"]).finalQuestion.options } },
   ];
 }
@@ -431,26 +406,12 @@ function homeDoc(): SanityDocumentStub {
     opening: {
       eyebrowParts: lsList(e.opening.eyebrowParts, t.opening.eyebrowParts),
       headlineSentences: lsList(e.opening.headlineSentences, t.opening.headlineSentences),
-      cutWord: ls(e.opening.cutWord, t.opening.cutWord),
       intro: lt(e.opening.intro, t.opening.intro),
-      ctaLabel: ls(e.opening.ctaLabel, t.opening.ctaLabel),
-      secondaryLinkLabel: ls(e.opening.secondaryLinkLabel, t.opening.secondaryLinkLabel),
       portraitAlt: ls(e.opening.portraitAlt, t.opening.portraitAlt),
       ...homeHeroOpening(),
     },
     heroVideo: homeHeroVideo(),
-    servicesVideo: homeServicesVideo(),
-    startWhereYouAre: {
-      label: ls(e.startWhereYouAre.label, t.startWhereYouAre.label),
-      heading: ls(e.startWhereYouAre.heading, t.startWhereYouAre.heading),
-      text: lt(e.startWhereYouAre.text, t.startWhereYouAre.text),
-      items: titleTexts(e.startWhereYouAre.items, t.startWhereYouAre.items),
-    },
-    fourServices: {
-      label: ls(e.fourServices.label, t.fourServices.label),
-      heading: ls(e.fourServices.heading, t.fourServices.heading),
-      intro: lt(e.fourServices.intro, t.fourServices.intro),
-    },
+    ...homeAddFields(),
     work: {
       label: ls(e.work.label, t.work.label),
       heading: ls(e.work.heading, t.work.heading),
@@ -483,64 +444,6 @@ function homeDoc(): SanityDocumentStub {
       cardLinkLabel: ls(sharedLinkLabel(e), sharedLinkLabel(t)),
     },
   };
-}
-
-function servicesPageDoc(): SanityDocumentStub {
-  const e = servicesIndex[EN];
-  const t = servicesIndex[TR];
-  const pe = servicePages[EN][0];
-  const pt = servicePages[TR][0];
-  return {
-    _id: "servicesPage",
-    _type: "servicesPage",
-    title: "Services page",
-    seo: seo(e.seo, t.seo),
-    backLabel: ls(e.backLabel, t.backLabel),
-    opening: {
-      label: ls(e.opening.label, t.opening.label),
-      heading: ls(e.opening.heading, t.opening.heading),
-      intro: lt(e.opening.intro, t.opening.intro),
-    },
-    servicePageLabels: {
-      backLabel: ls(pe.backLabel, pt.backLabel),
-      stepsLabel: ls(pe.stepsLabel, pt.stepsLabel),
-      otherServicesLabel: ls(pe.otherServicesLabel, pt.otherServicesLabel),
-      keepLabel: ls(pe.keepLabel, pt.keepLabel),
-      ctaLabel: ls(pe.ctaLabel, pt.ctaLabel),
-    },
-  };
-}
-
-function servicePageDocs(): SanityDocumentStub[] {
-  return servicePages[EN].map((e, i) => {
-    const t = servicePages[TR][i];
-    const se = services[EN][i];
-    const st = services[TR][i];
-    if (t.slug !== e.slug || se.slug !== e.slug || st.slug !== e.slug) throw new Error(`Service order mismatch at ${i}`);
-    return {
-      _id: `servicePage-${e.slug}`,
-      _type: "servicePage",
-      slug: e.slug,
-      order: i + 1,
-      name: ls(se.name, st.name),
-      shortLine: lt(se.shortLine, st.shortLine),
-      audience: ls(se.audience, st.audience),
-      slices: [...se.slices],
-      seo: seo(e.seo, t.seo),
-      opening: {
-        label: ls(e.opening.label, t.opening.label),
-        heading: ls(e.opening.heading, t.opening.heading),
-        intro: lt(e.opening.intro, t.opening.intro),
-      },
-      steps: zip(e.steps, t.steps, (es, ts) => ({
-        _type: "serviceStep",
-        ...(es.title ? { title: ls(es.title, ts.title ?? "") } : {}),
-        line: lt(es.line, ts.line),
-        slices: [...es.slices],
-      })),
-      keep: lt(e.keep, t.keep),
-    };
-  });
 }
 
 function workPageDoc(): SanityDocumentStub {
@@ -578,7 +481,7 @@ function casePatches() {
         subtitle: lt(e.subtitle, t.subtitle),
         market: ls(e.market, t.market),
         tags: ls(e.tags, t.tags),
-        services: e.services.map((slug) => ref(`servicePage-${slug}`)),
+        slices: [...e.slices],
         problem: { label: ls(e.problem.label, t.problem.label), lead: lt(e.problem.lead, t.problem.lead), body: lt(e.problem.body, t.problem.body) },
         actions: { label: ls(e.actions.label, t.actions.label), items: lsList(e.actions.items, t.actions.items) },
         delivered: {
@@ -1563,17 +1466,16 @@ async function guardPublished(
 
 async function main() {
   const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), retailPatch(), ukPatch()];
-  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
+  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
   const creates = only
     ? []
     : onlySpark
       ? comingEpisodeDocs()
-      : [homeDoc(), servicesPageDoc(), ...servicePageDocs(), workPageDoc(), aboutDoc(), ...comingEpisodeDocs()];
+      : [homeDoc(), ...packageDocs(), quickCheckDoc(), workPageDoc(), aboutDoc(), ...comingEpisodeDocs()];
   const patches: { id: string; set: Record<string, unknown>; unset?: string[] }[] = only
     ? [
         ...(onlyHomeHero ? [homeHeroPatch()] : []),
         ...(onlyBrandVoice ? brandVoicePatches() : []),
-        ...(onlyServicesVideo ? [homeServicesVideoPatch()] : []),
         ...(onlySparkFilm ? [sparkFilmPatch()] : []),
         ...(onlyNewsletter ? [...newsletterPatches(), ...legalPatches().filter((p) => p.id === "legalPage-privacy" && "blocks" in p.set)] : []),
         ...(onlyFidor ? [fidorPatch()] : []),
@@ -1599,7 +1501,7 @@ async function main() {
 
   // Formatlar yoksa önce boş olarak oluşturuluyor, sonra patch'le dolduruluyor.
   const existingFormats = await client.fetch<string[]>(`*[_type == "sparkFormat"]._id`);
-  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
+  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
 
   await guardPublished(creates, patches);
 
@@ -1610,10 +1512,6 @@ async function main() {
       `*[_type == "homePage" && _id == "homePage"][0].heroVideo{ youtubeIdTr, youtubeIdEn }`,
     );
     Object.assign(homeCreate.heroVideo as Record<string, unknown>, ids ?? {});
-    const servicesIds = await client.fetch<{ youtubeIdTr?: string; youtubeIdEn?: string } | null>(
-      `*[_type == "homePage" && _id == "homePage"][0].servicesVideo{ youtubeIdTr, youtubeIdEn }`,
-    );
-    Object.assign(homeCreate.servicesVideo as Record<string, unknown>, servicesIds ?? {});
   }
 
   if (dry) {
@@ -1625,7 +1523,7 @@ async function main() {
   }
 
   const tx = client.transaction();
-  if (onlyHomeHero || onlyServicesVideo || onlySparkFilm || onlyNewsletter) {
+  if (onlyHomeHero || onlySparkFilm || onlyNewsletter) {
     // Sadece tek belge patch'i; bölüm taslakları oluşturulmaz.
   } else if (onlyDora) {
     tx.createIfNotExists(doraStub());

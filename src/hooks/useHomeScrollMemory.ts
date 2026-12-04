@@ -34,7 +34,10 @@ export function useHomeScrollMemory(locale: string) {
   useEffect(() => {
     const key = `${STORAGE_KEY_PREFIX}:${locale}`;
 
-    const saved = sessionStorage.getItem(key);
+    // Adres bir bölümü hedefliyorsa (/#paketler: header ve mobil menüdeki
+    // Paketler linki) hedef kazanır: Next oraya zaten kaydırdı, eski konum
+    // geri yüklenmez.
+    const saved = window.location.hash ? null : sessionStorage.getItem(key);
     if (saved !== null) {
       const y = Number(saved);
       if (Number.isFinite(y)) {

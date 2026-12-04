@@ -4,8 +4,8 @@
  * çeker ve src/content/*.ts'teki aynası ile alan alan karşılaştırır. Hem
  * veriyi hem eşleme kodunu doğrular.
  *
- * Kapsam: siteSettings (çerçeve, hizmet özetleri, Next step, calLink),
- * homePage, servicesPage, servicePage ×4, workPage, caseStudy ×2,
+ * Kapsam: siteSettings (çerçeve, Next step, calLink), homePage (paketler
+ * dahil, package ×3), quickCheck, workPage, caseStudy ×2,
  * aboutPage, sparkSection, sparkFormat ×2, legalPage ×4 (metin ve SEO),
  * yayındaki Spark bölümlerinin hikâyesi (Bó, Fidor), karar blokları (Nuri),
  * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json, İngiltere KOBİ: src/content/sector/uk-sme.json).
@@ -19,9 +19,9 @@
  *
  * Çalıştırma: npm run check:drift   (fark varsa exit code 1)
  */
-import { chrome, nextStep, services } from "../content/chrome";
+import { chrome, nextStep } from "../content/chrome";
 import { home } from "../content/home";
-import { servicePages, servicesIndex } from "../content/services";
+import { quickCheck } from "../content/quick-check";
 import { cases, workPage } from "../content/work";
 import { about } from "../content/about";
 import { spark, sparkEpisodes } from "../content/spark";
@@ -42,7 +42,7 @@ import * as impressum from "../content/legal/impressum";
 import * as privacy from "../content/legal/privacy";
 import * as cookies from "../content/legal/cookies";
 import * as terms from "../content/legal/terms";
-import { getAbout, getCases, getChrome, getHome, getServicePages, getServicesIndex, getSparkEpisodes, getSparkHub, getWorkPage } from "../sanity/lib/content";
+import { getAbout, getCases, getChrome, getHome, getQuickCheck, getSparkEpisodes, getSparkHub, getWorkPage } from "../sanity/lib/content";
 import { sanityFetch } from "../sanity/lib/fetch";
 import {
   LEGAL_PAGE_QUERY,
@@ -97,11 +97,10 @@ function omit<T extends object>(value: T, ...keys: string[]): Partial<T> {
 }
 
 async function main() {
-  const [site, homeS, servicesIndexS, servicePagesS, workPageS, casesS, aboutS, sparkS] = await Promise.all([
+  const [site, homeS, quickCheckS, workPageS, casesS, aboutS, sparkS] = await Promise.all([
     getChrome(),
     getHome(),
-    getServicesIndex(),
-    getServicePages(),
+    getQuickCheck(),
     getWorkPage(),
     getCases(),
     getAbout(),
@@ -110,7 +109,6 @@ async function main() {
 
   for (const l of LOCALES) {
     compare(`chrome.${l}`, site[l].chrome, chrome[l]);
-    compare(`services.${l}`, site[l].services, services[l]);
     compare(`nextStep.${l}`, site[l].nextStep, nextStep[l]);
     compare(`calLink`, site[l].calLink, "mburakdikmen/quick-chat");
 
@@ -120,8 +118,7 @@ async function main() {
       work: { ...home[l].work, featured: omit(home[l].work.featured, "screens") },
     });
 
-    compare(`servicesIndex.${l}`, servicesIndexS[l], servicesIndex[l]);
-    compare(`servicePages.${l}`, servicePagesS[l], servicePages[l]);
+    compare(`quickCheck.${l}`, quickCheckS[l], quickCheck[l]);
     compare(`workPage.${l}`, workPageS[l], workPage[l]);
     compare(`cases.${l}`, casesS[l].map((c) => omit(c, "screens", "publishedAt", "modifiedAt")), cases[l]);
     compare(`about.${l}`, omit(aboutS[l], "portraitSrc"), about[l]);

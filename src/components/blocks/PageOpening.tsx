@@ -1,31 +1,26 @@
 import BackLink from "@/components/brand/BackLink";
-import Dial from "@/components/brand/Dial";
 import Label from "@/components/brand/Label";
 import type { PageOpeningProps } from "@/types/content";
 
 const HEADING = {
-  service:
-    "text-[44px] min-[900px]:text-[clamp(64px,6.112vw,88px)]",
   work: "text-[48px] min-[900px]:text-[clamp(64px,6.667vw,96px)]",
 } as const;
 
 const PAD = {
-  service: "min-[900px]:pt-[112px] min-[900px]:pb-[120px]",
   work: "min-[900px]:pt-[72px] min-[900px]:pb-[88px]",
 } as const;
 
 /**
- * Alt sayfa açılışı (board ServiceZTL, WorkList ve mobil karşılıkları):
- * Ink zemin, geri linki, etiket ve başlık. Hizmet sayfasında sağda
- * 340px (mobil 160px) kadran; /services ve /work'te kadran yok.
+ * Alt sayfa açılışı (board WorkList ve mobil karşılığı): Ink zemin, geri
+ * linki, etiket ve başlık. (Hizmet sayfaları ve kadranlı açılışları
+ * 2026-12-04'te kalktı.)
  */
 export default function PageOpening({
   backHref,
   backLabel,
   label,
   heading,
-  variant = "service",
-  slices,
+  variant = "work",
   children,
 }: PageOpeningProps) {
   return (
@@ -43,11 +38,6 @@ export default function PageOpening({
           </h1>
           {children}
         </div>
-        {slices && (
-          <div className="min-[900px]:col-span-4 min-[900px]:col-start-9 min-[900px]:flex min-[900px]:justify-end">
-            <Dial lit={slices} size={160} tone="ink" className="min-[900px]:size-[clamp(240px,23.6vw,340px)]" />
-          </div>
-        )}
       </div>
     </section>
   );

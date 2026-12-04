@@ -24,10 +24,10 @@ async function loadGoogleFont(family: string, weight: number) {
 export async function renderOgImage(locale: Locale = "en") {
   const [epilogue, mono] = await Promise.all([loadGoogleFont("Epilogue", 800), loadGoogleFont("Spline Sans Mono", 500)]);
   const home = await getHome();
-  const { headlineSentences, cutWord, eyebrowParts } = home[locale].opening;
+  const { headlineSentences, highlightWord: cutWord, eyebrowParts } = home[locale].opening;
   // Her cümle kendi satırında ve kelime kelime sarılıyor; cutWord son
   // geçtiği yerde tek parça Flare kesim (CutHeadline ile aynı kural).
-  const cutIndex = headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord));
+  const cutIndex = cutWord ? headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord)) : -1;
   type Token = { text: string; cut?: boolean };
   const lines: Token[][] = headlineSentences.map((sentence, i) => {
     const words = (text: string) => text.split(/\s+/).filter(Boolean).map((w) => ({ text: w }));
