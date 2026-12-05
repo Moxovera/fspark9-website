@@ -1,20 +1,19 @@
 import type { PackageIconProps, PackageTheme } from "@/types/content";
 
-/** Simge rengi ve vurgusu karta göre (talimat §4.3): Ink kartta Paper + Flare. */
+/** Simge rengi ve vurgusu karta göre (talimat §4.3). Advisory şeridi flare düzenini kullanır (Ink + Flare). */
 const COLORS: Record<PackageTheme, { main: string; accent: string; mainFill: string; accentFill: string }> = {
   light: { main: "stroke-ink", accent: "stroke-flare-deep", mainFill: "fill-ink", accentFill: "fill-flare-deep" },
   flare: { main: "stroke-ink", accent: "stroke-flare", mainFill: "fill-ink", accentFill: "fill-flare" },
-  ink: { main: "stroke-paper", accent: "stroke-flare", mainFill: "fill-paper", accentFill: "fill-flare" },
 };
 
 /**
- * Paket kartının sağ üstündeki 64x64 simge (talimat §4.5): tarama
- * (Röntgen), rota (Expansion), konuşma (Advisory). Dekoratif.
+ * Paket simgesi (talimat §4.5): tarama (Röntgen) ve rota (Expansion) kartın
+ * sağ üstünde 64px, konuşma (Advisory) şeridin solunda 36px. Dekoratif.
  */
-export default function PackageIcon({ icon, theme }: PackageIconProps) {
+export default function PackageIcon({ icon, theme, size = 64 }: PackageIconProps) {
   const c = COLORS[theme];
   return (
-    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" className="flex-none">
+    <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" className="flex-none">
       {icon === "scan" && (
         <>
           <rect x="4" y="4" width="56" height="56" fill="none" className={c.main} strokeWidth="2.5" />

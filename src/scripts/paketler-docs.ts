@@ -44,9 +44,9 @@ function optional<K extends string>(name: K, en: string | undefined, tr: string 
 const EN = "en" as const;
 const TR = "tr" as const;
 
-export const PACKAGE_IDS = ["package-rontgen", "package-expansion", "package-advisory"] as const;
+export const PACKAGE_IDS = ["package-rontgen", "package-expansion"] as const;
 
-/** Üç paket belgesi; sabit _id ile createOrReplace, tekrar çalıştırmak kopya üretmez. */
+/** Paket belgeleri (v2: iki); sabit _id ile createOrReplace, tekrar çalıştırmak kopya üretmez. */
 export function packageDocs(): (SanityDocumentStub & { _id: string })[] {
   return packages[EN].map((e, i) => {
     const t = packages[TR][i];
@@ -70,6 +70,7 @@ export function packageDocs(): (SanityDocumentStub & { _id: string })[] {
       ...optional("extraNote", e.extraNote, t.extraNote, lt),
       outcome: lt(e.outcome, t.outcome),
       ctaLabel: ls(e.ctaLabel, t.ctaLabel),
+      ...optional("secondaryCtaLabel", e.secondaryCtaLabel, t.secondaryCtaLabel, ls),
       theme: e.theme,
       icon: e.icon,
     };
@@ -142,6 +143,10 @@ export function homeAddFields(): Record<string, unknown> {
     packagesNote: lt(e.packages.note, t.packages.note),
     packagesAudienceLabel: ls(e.packages.audienceLabel, t.packages.audienceLabel),
     packagesOutcomeLabel: ls(e.packages.outcomeLabel, t.packages.outcomeLabel),
+    retainerLabel: ls(e.packages.retainer.label, t.packages.retainer.label),
+    retainerTitle: ls(e.packages.retainer.title, t.packages.retainer.title),
+    retainerText: lt(e.packages.retainer.text, t.packages.retainer.text),
+    retainerCta: ls(e.packages.retainer.ctaLabel, t.packages.retainer.ctaLabel),
   };
 }
 

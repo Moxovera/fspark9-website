@@ -167,6 +167,7 @@ export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "hom
   },
   heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,
   packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,
+  retainerLabel, retainerTitle, retainerText, retainerCta,
   heroVideo,
   work{
     label, heading, allLinkLabel, alsoLabel, also,
@@ -183,7 +184,7 @@ export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "hom
 
 // Ana sayfa 01 · Paketler kartları (sıraya göre).
 export const PACKAGES_QUERY = defineQuery(`*[_type == "package"] | order(order asc){
-  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon
+  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, secondaryCtaLabel, theme, icon
 }`);
 
 // Ana sayfa Spark kartları: bütün yayınlar (format fark etmez) yayın tarihine
@@ -234,6 +235,7 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
       ...(p.extraNote ? { extraNote: p.extraNote } : {}),
       outcome: p.outcome ?? "",
       ctaLabel: p.ctaLabel ?? "",
+      ...(p.secondaryCtaLabel ? { secondaryCtaLabel: p.secondaryCtaLabel } : {}),
       theme: (p.theme ?? "light") as PackageTheme,
       icon: (p.icon ?? "scan") as PackageIcon,
     }));
@@ -311,6 +313,12 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
         audienceLabel: page.packagesAudienceLabel ?? "",
         outcomeLabel: page.packagesOutcomeLabel ?? "",
         items: packageItems,
+        retainer: {
+          label: page.retainerLabel ?? "",
+          title: page.retainerTitle ?? "",
+          text: page.retainerText ?? "",
+          ctaLabel: page.retainerCta ?? "",
+        },
       },
       work: {
         ...page.work,

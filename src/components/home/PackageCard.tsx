@@ -1,5 +1,6 @@
 import BookingCta from "@/components/booking/BookingCta";
 import PackageIcon from "@/components/home/PackageIcon";
+import QuickCheckCta from "@/components/quick-check/QuickCheckCta";
 import type { PackageCardProps, PackageTheme } from "@/types/content";
 
 /** Kart renkleri (talimat §4.3). Tik ve ikincil metin her kartta aynı. */
@@ -21,20 +22,14 @@ const THEME: Record<
     outcome: "bg-flare text-ink",
     button: "bg-flare text-ink",
   },
-  ink: {
-    shadow: "shadow-[10px_10px_0_var(--flare)]",
-    head: "on-ink bg-ink text-paper",
-    label: "text-flare",
-    outcome: "bg-ink text-paper",
-    button: "pkg-btn-ink bg-ink text-paper",
-  },
 };
 
 /**
  * Tek paket kartı (talimat §4.2): beyaz gövde, 2px Ink çerçeve, kare köşe,
  * düz gölge. Üstte kartın renginde başlık bloğu (mono etiket, ad, simge,
  * vaat), altta "Kime" satırı, tikli maddeler, varsa ek not, alta yaslı
- * "Size kalan" kutusu ve randevu penceresini açan tam genişlik buton.
+ * "Size kalan" kutusu ve randevu penceresini açan tam genişlik buton; varsa
+ * altında Ön Kontrol penceresini açan ikinci seçenek (metin bağlantısı).
  */
 export default function PackageCard({ pkg, audienceLabel, outcomeLabel }: PackageCardProps) {
   const t = THEME[pkg.theme];
@@ -78,6 +73,11 @@ export default function PackageCard({ pkg, audienceLabel, outcomeLabel }: Packag
         >
           {pkg.ctaLabel}
         </BookingCta>
+        {pkg.secondaryCtaLabel && (
+          <QuickCheckCta className="-my-2 inline-flex min-h-[44px] items-center justify-center self-center text-[15px] leading-[1.3] font-bold text-ink underline decoration-ink decoration-2 underline-offset-4 transition-[text-decoration-color] duration-150 ease-brand hover:decoration-flare motion-reduce:transition-none">
+            {pkg.secondaryCtaLabel}
+          </QuickCheckCta>
+        )}
       </div>
     </article>
   );

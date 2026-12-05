@@ -1,10 +1,11 @@
 import type { Locale, PackageContent } from "@/types/content";
 
 /**
- * Üç paket (2026-12-04, paketler güncellemesi talimatı §4.4). Site bu metni
- * Sanity'deki `package` belgelerinden okuyor (`package-rontgen`,
- * `package-expansion`, `package-advisory`); bu dosya seed-paketler'in
- * kaynağı ve check:drift'in karşılaştırdığı ayna. Sıra `order`.
+ * İki paket (2026-12-05, paketler v2 talimatı §1.3). Site bu metni Sanity'deki
+ * `package` belgelerinden okuyor (`package-rontgen`, `package-expansion`);
+ * bu dosya seed-paketler-v2'nin kaynağı ve check:drift'in karşılaştırdığı
+ * ayna. Sıra `order`. Advisory kart değil, kartların altındaki şerit
+ * (metni homePage `retainer*` alanlarında, aynası `home.ts`).
  */
 export const packages: Record<Locale, PackageContent[]> = {
   en: [
@@ -17,19 +18,17 @@ export const packages: Record<Locale, PackageContent[]> = {
       audience: "Fintechs, banks and companies offering a financial product",
       items: [
         { boldPart: "Market and competitors:", text: "who is leaving you behind, and why" },
-        { boldPart: "Customer journey:", text: "the exact step where you lose customers" },
-        { boldPart: "Digital level:", text: "how digital you really are, and where the gaps are" },
-        { boldPart: "Infrastructure and partners:", text: "lock-in risk, the right partner" },
-        {
-          boldPart: "Embedded finance:",
-          text: "if you want to offer payments, cards or credit to your customers, which product and which partner",
-        },
-        { boldPart: "Business model:", text: "what earns, where you burn cash, whether the model holds" },
-        { boldPart: "Roadmap:", text: "10 steps in order, what comes first" },
+        { boldPart: "Customer journey:", text: "the step where you lose customers" },
+        { boldPart: "Partners and infrastructure:", text: "the right partner, and whether you're locked in" },
+        { boldPart: "Business model:", text: "where you earn, where you burn cash" },
+        { boldPart: "Product strategy:", text: "which product, for whom, in what order" },
+        { boldPart: "Roadmap:", text: "10 steps in order" },
       ],
-      extraNote: "Not live yet? We look at your build plan and partner choice, and the roadmap starts from zero.",
+      extraNote:
+        "Not live yet? We look at your build plan and partner choice. Want to offer payments, cards or credit to your customers? That's covered here too.",
       outcome: "Not guesswork, an order. You know what to do first.",
       ctaLabel: "Talk to us about Röntgen",
+      secondaryCtaLabel: "Free Röntgen Preview",
       theme: "light",
       icon: "scan",
     },
@@ -42,11 +41,11 @@ export const packages: Record<Locale, PackageContent[]> = {
       audience: "Fintechs and banks expanding into Europe",
       items: [
         {
-          boldPart: "Infrastructure and partners:",
-          text: "choosing your banking, payments and identity verification partners, full support up to signing",
+          boldPart: "Partners:",
+          text: "we pick your banking, payments and identity verification partners and stay with you up to signing",
         },
-        { boldPart: "Country briefing:", text: "how customers there decide, what they trust, who you're up against" },
-        { boldPart: "Sales and distribution channels:", text: "which channel, with whom; hands on support until it's set up" },
+        { boldPart: "Country:", text: "how customers there decide, what they trust, who you're up against" },
+        { boldPart: "Sales channels:", text: "which channel, with whom; support until it's set up" },
       ],
       extraNote:
         "We've walked this corridor three times: we built insha from zero in Berlin, took RUUT into the UK, and worked on the international expansion of Paycell and Financell.",
@@ -54,26 +53,6 @@ export const packages: Record<Locale, PackageContent[]> = {
       ctaLabel: "Talk to us about Expansion",
       theme: "flare",
       icon: "route",
-    },
-    {
-      order: 3,
-      slug: "advisory",
-      label: "03 · MONTHLY ADVISORY",
-      name: "Advisory",
-      promise: "An expert by your side on every big decision. Without hiring one.",
-      audience: "Any team that wants regular expert support",
-      items: [
-        { text: "Regular strategy calls every month" },
-        { boldPart: "Message line:", text: "write to us, we reply within one business day" },
-        { boldPart: "We look before you send:", text: "partner offers, contracts, board decks" },
-        { text: "With you in partner and investor meetings when needed" },
-        { boldPart: "Month end note:", text: "what you got right, what you shouldn't skip" },
-        { text: "Stop any month you like" },
-      ],
-      outcome: "Every decision made with an expert's eye, without the cost of hiring one.",
-      ctaLabel: "Talk to us about Advisory",
-      theme: "ink",
-      icon: "chat",
     },
   ],
   tr: [
@@ -87,18 +66,16 @@ export const packages: Record<Locale, PackageContent[]> = {
       items: [
         { boldPart: "Pazar ve rakipler:", text: "sizi kim, neden geride bırakıyor" },
         { boldPart: "Müşteri yolculuğu:", text: "müşteriyi hangi adımda kaybediyorsunuz" },
-        { boldPart: "Dijital seviye:", text: "ne kadar dijitalsiniz, boşluklar nerede" },
-        { boldPart: "Altyapı ve partnerler:", text: "kilitlenme riski, doğru partner" },
-        {
-          boldPart: "Gömülü finans:",
-          text: "müşterinize ödeme, kart ya da kredi sunacaksanız hangi ürün, hangi partnerle",
-        },
-        { boldPart: "İş modeli:", text: "ne kazandırıyor, nerede para yakıyorsunuz, model ayakta kalır mı" },
-        { boldPart: "Yol haritası:", text: "sıraya konmuş 10 adım, önce ne sonra ne" },
+        { boldPart: "Partner ve altyapı:", text: "doğru partner mi, kilitlenme riski var mı" },
+        { boldPart: "İş modeli:", text: "nerede kazanıyorsunuz, nerede para yakıyorsunuz" },
+        { boldPart: "Ürün stratejisi:", text: "hangi ürün, kime, hangi sırayla" },
+        { boldPart: "Yol haritası:", text: "sıraya konmuş 10 adım" },
       ],
-      extraNote: "Henüz canlıda değilseniz kurulum planınıza ve partner seçiminize bakıyoruz, yol haritası sıfırdan çıkıyor.",
+      extraNote:
+        "Henüz canlıda değilseniz kurulum planınıza ve partner seçiminize bakıyoruz. Müşterinize ödeme, kart ya da kredi eklemek istiyorsanız o da burada.",
       outcome: "Tahmin değil, sıra. Önce neyi yapacağınızı bilirsiniz.",
       ctaLabel: "Röntgen için görüşelim",
+      secondaryCtaLabel: "Ücretsiz Ön Röntgen",
       theme: "light",
       icon: "scan",
     },
@@ -111,11 +88,11 @@ export const packages: Record<Locale, PackageContent[]> = {
       audience: "Avrupa'ya açılmak isteyen fintech'ler ve bankalar",
       items: [
         {
-          boldPart: "Altyapı ve partnerler:",
-          text: "banka, ödeme ve kimlik doğrulama partnerlerinin seçimi, imzaya kadar tam destek",
+          boldPart: "Partnerler:",
+          text: "banka, ödeme ve kimlik doğrulama partnerinizi seçiyoruz, imzaya kadar yanınızdayız",
         },
-        { boldPart: "Ülke sunumu:", text: "o ülkenin müşterisi nasıl karar verir, neye güvenir, rakipler kim" },
-        { boldPart: "Satış ve dağıtım kanalları:", text: "hangi kanal, kiminle; kuruluma kadar destek" },
+        { boldPart: "Ülke:", text: "oranın müşterisi nasıl karar verir, neye güvenir, rakipler kim" },
+        { boldPart: "Satış kanalları:", text: "hangi kanal, kiminle; kurulana kadar destek" },
       ],
       extraNote:
         "Bu koridoru üç kez yürüdük: insha'yı Berlin'de sıfırdan kurduk, RUUT'un İngiltere girişini yaptık, Paycell ve Financell'in yurt dışı açılımında çalıştık.",
@@ -123,26 +100,6 @@ export const packages: Record<Locale, PackageContent[]> = {
       ctaLabel: "Expansion için görüşelim",
       theme: "flare",
       icon: "route",
-    },
-    {
-      order: 3,
-      slug: "advisory",
-      label: "03 · AYLIK DANIŞMANLIK",
-      name: "Advisory",
-      promise: "Her önemli kararda yanınızda bir uzman. İşe almadan.",
-      audience: "Düzenli uzman desteği isteyen her ekip",
-      items: [
-        { text: "Her ay düzenli strateji görüşmeleri" },
-        { boldPart: "Mesaj hattı:", text: "aklınıza takılanı yazın, 1 iş günü içinde döneriz" },
-        { boldPart: "Göndermeden önce bakarız:", text: "partner teklifi, sözleşme, yönetim kurulu sunumu" },
-        { text: "Gerektiğinde partner ve yatırımcı görüşmelerinde yanınızdayız" },
-        { boldPart: "Ay sonu notu:", text: "neyi doğru yaptınız, neyi atlamamalısınız" },
-        { text: "İstediğiniz ay bırakırsınız" },
-      ],
-      outcome: "Bir uzmanı işe almanın maliyetine girmeden, her kararı uzman gözüyle verirsiniz.",
-      ctaLabel: "Advisory için görüşelim",
-      theme: "ink",
-      icon: "chat",
     },
   ],
 };

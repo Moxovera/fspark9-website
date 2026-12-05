@@ -4257,14 +4257,14 @@ export interface RetailCampDotProps {
 }
 
 // ─────────────────────────────────────────────
-// Paketler (2026-12-04): ana sayfanın 01 bölümü. Veri: Sanity `package`
-// belgeleri ve homePage (packagesLabel, packagesTitle, packagesNote).
+// Paketler (2026-12-04, v2 2026-12-05): ana sayfanın 01 bölümü. Veri: Sanity
+// `package` belgeleri (iki kart) ve homePage (packages* ve retainer* alanları).
 // ─────────────────────────────────────────────
 
-/** Kartın renk düzeni: light = Röntgen, flare = Expansion, ink = Advisory. */
-export type PackageTheme = 'light' | 'flare' | 'ink'
+/** Kartın renk düzeni: light = Röntgen, flare = Expansion. */
+export type PackageTheme = 'light' | 'flare'
 
-/** Kartın sağ üst simgesi: scan = Röntgen, route = Expansion, chat = Advisory. */
+/** Paket simgesi: scan = Röntgen, route = Expansion (kartlar); chat = Advisory şeridi. */
 export type PackageIcon = 'scan' | 'route' | 'chat'
 
 export interface PackageItem {
@@ -4287,6 +4287,8 @@ export interface PackageContent {
   /** "Size kalan" kutusunun metni (ön ek homePage'de). */
   outcome: string
   ctaLabel: string
+  /** Butonun altındaki ikinci seçenek: Ön Kontrol penceresini açan metin bağlantısı (varsa). */
+  secondaryCtaLabel?: string
   theme: PackageTheme
   icon: PackageIcon
 }
@@ -4300,6 +4302,23 @@ export interface PackagesSectionContent {
   /** "Size kalan:" */
   outcomeLabel: string
   items: PackageContent[]
+  /** Kartların altındaki Advisory şeridi (aylık retainer). */
+  retainer: PackageRetainerContent
+}
+
+export interface PackageRetainerContent {
+  /** Mono etiket, ör. "AYRICA · AYLIK RETAINER". */
+  label: string
+  /** Paragrafın başındaki kalın ad ("Advisory"). */
+  title: string
+  /** Paragrafın kalanı, ad ve iki nokta olmadan. */
+  text: string
+  /** Randevu penceresini açan metin bağlantısı. */
+  ctaLabel: string
+}
+
+export interface PackageRetainerProps {
+  content: PackageRetainerContent
 }
 
 export interface PackagesSectionProps {
@@ -4315,6 +4334,8 @@ export interface PackageCardProps {
 export interface PackageIconProps {
   icon: PackageIcon
   theme: PackageTheme
+  /** Kenar uzunluğu (px); kartta 64, şeritte 36. */
+  size?: number
 }
 
 // ─────────────────────────────────────────────

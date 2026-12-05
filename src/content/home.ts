@@ -18,7 +18,7 @@ export const home: Record<Locale, HomeContent> = {
     seo: {
       title: "fspark9 · Fintech and digital banking advisory",
       description:
-        "Don't lose months on your financial product. Röntgen, Expansion and Advisory packages for fintechs, banks and companies launching a financial product.",
+        "Don't lose months on your financial product. Röntgen and Expansion packages for fintechs, banks and companies launching a financial product, with monthly Advisory if you need it.",
     },
     opening: {
       eyebrowParts: ["fspark9", "Fintech and digital banking advisory"],
@@ -26,7 +26,7 @@ export const home: Record<Locale, HomeContent> = {
       highlightWord: "months",
       intro:
         "Choosing a partner, entering a new market or stuck on growth: we look in from outside and make the call with you. For fintechs, banks and companies launching a financial product.",
-      primaryCtaLabel: "Free Quick Check",
+      primaryCtaLabel: "Free Röntgen Preview",
       secondaryCtaLabel: "Book a call",
       microLine: "10 questions · 4 minutes · your 3 weakest spots",
       portraitAlt: "Mehmet Burak Dikmen",
@@ -44,11 +44,17 @@ export const home: Record<Locale, HomeContent> = {
     },
     packages: {
       label: "01 · Packages",
-      title: "Three packages. Pick the one you need.",
+      title: "Two packages. Pick the one you need.",
       note: "No prices here. After a 30 minute call we send a written, fixed quote.",
       audienceLabel: "Who it's for:",
       outcomeLabel: "What you keep:",
       items: packages.en,
+      retainer: {
+        label: "ALSO · MONTHLY RETAINER",
+        title: "Advisory",
+        text: "After a package or on its own, we stay with you month by month. Regular calls, a message line answered within one business day, a second look before you send. Stop any month you like.",
+        ctaLabel: "Talk to us about Advisory",
+      },
     },
     work: {
       label: "02 · Work",
@@ -154,7 +160,7 @@ export const home: Record<Locale, HomeContent> = {
     seo: {
       title: "fspark9 · Fintech ve dijital bankacılık danışmanlığı",
       description:
-        "Finansal ürününüzde aylar kaybetmeyin. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için Röntgen, Expansion ve Advisory paketleri.",
+        "Finansal ürününüzde aylar kaybetmeyin. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için Röntgen ve Expansion paketleri, isteyene aylık Advisory.",
     },
     opening: {
       eyebrowParts: ["fspark9", "Fintech ve dijital bankacılık danışmanlığı"],
@@ -162,7 +168,7 @@ export const home: Record<Locale, HomeContent> = {
       highlightWord: "aylar",
       intro:
         "Partner mi seçiyorsunuz, yeni bir pazara mı açılıyorsunuz, yoksa ürününüz bir türlü büyümüyor mu? Dışarıdan bakıp kararı sizinle birlikte veriyoruz. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için.",
-      primaryCtaLabel: "Ücretsiz Ön Kontrol",
+      primaryCtaLabel: "Ücretsiz Ön Röntgen",
       secondaryCtaLabel: "Görüşme ayarla",
       microLine: "10 soru · 4 dakika · en zayıf 3 noktanız",
       portraitAlt: "Mehmet Burak Dikmen",
@@ -180,11 +186,17 @@ export const home: Record<Locale, HomeContent> = {
     },
     packages: {
       label: "01 · Paketler",
-      title: "Üç paket. Hangisine ihtiyacınız varsa.",
+      title: "İki paket. Hangisine ihtiyacınız varsa.",
       note: "Fiyat sitede yok. 30 dakikalık görüşmeden sonra yazılı ve sabit teklif veriyoruz.",
       audienceLabel: "Kime:",
       outcomeLabel: "Size kalan:",
       items: packages.tr,
+      retainer: {
+        label: "AYRICA · AYLIK RETAINER",
+        title: "Advisory",
+        text: "Paketten sonra ya da tek başına, aylık olarak yanınızdayız. Düzenli görüşmeler, 1 iş günü içinde dönen mesaj hattı, göndermeden önce ikinci bir göz. İstediğiniz ay bırakırsınız.",
+        ctaLabel: "Advisory için görüşelim",
+      },
     },
     work: {
       label: "02 · İşler",

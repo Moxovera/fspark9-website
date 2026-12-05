@@ -1,10 +1,10 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { ls, lt, str } from "./fields";
 
-// Ana sayfanın 01 · Paketler bölümündeki üç kart (Röntgen, Expansion,
-// Advisory). Sabit kimlikler: package-rontgen, package-expansion,
-// package-advisory. Bölüm başlığı, "Kime:" ve "Size kalan:" ön ekleri Home
-// belgesinde (Packages sekmesi).
+// Ana sayfanın 01 · Paketler bölümündeki iki kart (Röntgen, Expansion; v2
+// 2026-12-05). Sabit kimlikler: package-rontgen, package-expansion. Bölüm
+// başlığı, "Kime:" ve "Size kalan:" ön ekleri ve kartların altındaki Advisory
+// şeridi Home belgesinde (Packages sekmesi).
 
 export default defineType({
   name: "package",
@@ -16,9 +16,9 @@ export default defineType({
       name: "order",
       title: "Order",
       type: "number",
-      validation: (r) => r.required().integer().min(1).max(3),
+      validation: (r) => r.required().integer().min(1).max(2),
     }),
-    str("slug", "Slug", { required: true, description: "rontgen, expansion ya da advisory." }),
+    str("slug", "Slug", { required: true, description: "rontgen ya da expansion." }),
     ls("label", "Mono label", { description: "Ör. 01 · BAKIŞ" }),
     ls("name", "Name"),
     ls("promise", "Promise"),
@@ -45,6 +45,7 @@ export default defineType({
     lt("extraNote", "Extra note (optional)"),
     lt("outcome", "What you keep", { description: "\"Size kalan:\" ön eki olmadan." }),
     ls("ctaLabel", "Button", { description: "Randevu penceresini açar." }),
+    ls("secondaryCtaLabel", "Second option (optional)", { description: "Butonun altında metin bağlantısı, Ücretsiz Ön Kontrol penceresini açar. Boşsa yok." }),
     defineField({
       name: "theme",
       title: "Theme",
@@ -53,7 +54,6 @@ export default defineType({
         list: [
           { title: "Light (Röntgen)", value: "light" },
           { title: "Flare (Expansion)", value: "flare" },
-          { title: "Ink (Advisory)", value: "ink" },
         ],
       },
       validation: (r) => r.required(),
@@ -66,7 +66,6 @@ export default defineType({
         list: [
           { title: "Scan (Röntgen)", value: "scan" },
           { title: "Route (Expansion)", value: "route" },
-          { title: "Chat (Advisory)", value: "chat" },
         ],
       },
       validation: (r) => r.required(),

@@ -927,13 +927,13 @@ html:not(.js) .video-only { display: none; }
 }
 
 /* ── Paketler (components/home/Packages). Kart üzerine gelince 6px yükselir,
-   buton üzerine gelince sol üste kayar ve düz gölge alır (koyu butonda
-   Flare, açık butonlarda Ink). Hareket azaltmada ikisi de yok. ── */
+   buton üzerine gelince sol üste kayar ve düz Ink gölge alır. Hareket
+   azaltmada ikisi de yok. Advisory şeridinin (PackageRetainer) hareketi yok;
+   bağlantısının alt çizgisi üzerine gelince Flare olur. ── */
 .pkg-card { transition: transform 0.2s var(--ease-brand); }
 .pkg-card:hover { transform: translateY(-6px); }
 .pkg-btn { transition: transform 0.15s var(--ease-brand), box-shadow 0.15s var(--ease-brand); }
 .pkg-btn:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--ink); }
-.pkg-btn-ink:hover { box-shadow: 6px 6px 0 var(--flare); }
 @media (prefers-reduced-motion: reduce) {
   .pkg-card, .pkg-btn { transition: none; }
   .pkg-card:hover, .pkg-btn:hover { transform: none; }

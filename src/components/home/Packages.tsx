@@ -1,6 +1,7 @@
 import Label from "@/components/brand/Label";
 import Reveal from "@/components/ui/Reveal";
 import PackageCard from "@/components/home/PackageCard";
+import PackageRetainer from "@/components/home/PackageRetainer";
 import { PACKAGES_ID } from "@/lib/packages";
 import type { PackagesSectionProps } from "@/types/content";
 
@@ -8,10 +9,11 @@ const H2 =
   "m-0 font-display text-[36px] leading-[1.02] font-extrabold tracking-[-0.035em] text-ink min-[900px]:text-[56px] min-[900px]:leading-none";
 
 /**
- * 01 · Paketler (2026-12-04, onaylı demo "Anasayfa"). Paper zemin; solda
- * etiket ve başlık, sağda kısa not; altında eşit genişlik ve yükseklikte üç
- * kart (310px'ten dar olmayan otomatik ızgara: masaüstünde 3, tablette
- * 2 + 1, telefonda alt alta). Kartlar arasında öne çıkarma yok.
+ * 01 · Paketler (2026-12-04, v2 2026-12-05). Paper zemin; solda etiket ve
+ * başlık, sağda kısa not; altında eşit genişlik ve yükseklikte iki kart
+ * (768px ve üstünde yan yana, altında alt alta), kartlar arasında öne
+ * çıkarma yok. Kartların 28px altında Advisory şeridi, kartlarla aynı
+ * genişlikte (sağdaki 10px gölge payı ikisinde de).
  *
  * Kartların gölgesi ve yükselmesi sarmalayıcının dışına taşar; Reveal'in
  * translateY'si sticky olmayan bu bölümde sorun değil.
@@ -27,10 +29,13 @@ export default function Packages({ content }: PackagesSectionProps) {
           </div>
           <p className="m-0 max-w-[40ch] text-[17px] leading-[1.55] text-muted">{content.note}</p>
         </div>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(310px,100%),1fr))] items-stretch gap-7 pr-[10px] pb-[10px]">
-          {content.items.map((pkg) => (
-            <PackageCard key={pkg.slug} pkg={pkg} audienceLabel={content.audienceLabel} outcomeLabel={content.outcomeLabel} />
-          ))}
+        <div className="flex flex-col gap-7 pr-[10px]">
+          <div className="grid grid-cols-1 items-stretch gap-7 min-[768px]:grid-cols-2">
+            {content.items.map((pkg) => (
+              <PackageCard key={pkg.slug} pkg={pkg} audienceLabel={content.audienceLabel} outcomeLabel={content.outcomeLabel} />
+            ))}
+          </div>
+          <PackageRetainer content={content.retainer} />
         </div>
       </Reveal>
     </section>
