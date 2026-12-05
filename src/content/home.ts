@@ -45,7 +45,7 @@ export const home: Record<Locale, HomeContent> = {
     packages: {
       label: "01 · Packages",
       title: "Two packages. Pick the one you need.",
-      note: "No prices here. After a 30 minute call we send a written, fixed quote.",
+      note: "No prices here. We talk first, then send you the path that fits, in writing.",
       audienceLabel: "Who it's for:",
       outcomeLabel: "What you keep:",
       items: packages.en,
@@ -187,7 +187,7 @@ export const home: Record<Locale, HomeContent> = {
     packages: {
       label: "01 · Paketler",
       title: "İki paket. Hangisine ihtiyacınız varsa.",
-      note: "Fiyat sitede yok. 30 dakikalık görüşmeden sonra yazılı ve sabit teklif veriyoruz.",
+      note: "Fiyat sitede yok. Önce konuşuyoruz, sonra size uyan yolu yazıyla gönderiyoruz.",
       audienceLabel: "Kime:",
       outcomeLabel: "Size kalan:",
       items: packages.tr,

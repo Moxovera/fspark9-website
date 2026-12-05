@@ -1,7 +1,9 @@
 import CutButton from "@/components/brand/CutButton";
 import CutWord from "@/components/brand/CutWord";
 import Label from "@/components/brand/Label";
+import QuickCheckCta from "@/components/quick-check/QuickCheckCta";
 import Reveal from "@/components/ui/Reveal";
+import { ArrowRightIcon } from "@/components/icons";
 import type { NextStepProps } from "@/types/content";
 
 /**
@@ -24,11 +26,24 @@ export default function NextStep({ content, numbered = false, heading }: NextSte
               </h2>
             ) : (
               <h2 className="m-0 font-display text-[52px] leading-[0.95] font-extrabold tracking-[-0.04em] text-paper min-[900px]:text-[clamp(80px,7.778vw,112px)] min-[900px]:leading-[0.93] min-[900px]:tracking-[-0.045em]">
-                {content.headlineLead} <CutWord>{content.headlineCut}</CutWord>
+                {content.headlineLead.split("\n").map((line) => (
+                  <span key={line}>
+                    {line}
+                    {/* Masaüstünde satır kırılımı sabit, dar ekranda metin kendi akar. */}
+                    <br className="hidden min-[640px]:inline" />{" "}
+                  </span>
+                ))}
+                <CutWord>{content.headlineCut}</CutWord>
               </h2>
             )}
-            <div className="order-last mt-2 min-[900px]:order-none">
+            <div className="order-last mt-2 flex flex-col items-start gap-5 min-[900px]:order-none">
               <CutButton label={content.ctaLabel} />
+              {content.precheckLinkLabel && (
+                <QuickCheckCta className="-my-3 inline-flex min-h-[44px] items-center gap-2 text-left text-[15px] leading-[1.3] font-bold text-paper underline decoration-paper decoration-2 underline-offset-4 transition-[text-decoration-color] duration-150 ease-brand hover:decoration-flare motion-reduce:transition-none">
+                  {content.precheckLinkLabel}
+                  <ArrowRightIcon className="size-[0.9em] flex-none" />
+                </QuickCheckCta>
+              )}
             </div>
           </div>
           <ol className="m-0 mt-2 list-none border-b border-inkrule p-0 min-[900px]:col-span-5 min-[900px]:col-start-8 min-[900px]:mt-14">

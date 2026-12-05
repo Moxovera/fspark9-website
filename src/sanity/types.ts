@@ -991,12 +991,13 @@ export type SiteSettings = {
   nextStep?: {
     label?: LocaleString;
     homeLabel?: LocaleString;
-    headlineLead?: LocaleString;
+    headlineLead?: LocaleText;
     headlineCut?: LocaleString;
     steps?: Array<{
       _key: string;
     } & LocaleString>;
     ctaLabel?: LocaleString;
+    precheckLinkLabel?: LocaleString;
   };
   legal?: {
     backLabel?: LocaleString;
@@ -1222,12 +1223,13 @@ export type SITE_CHROME_QUERYResult = {
     nextStep: {
       label?: LocaleString;
       homeLabel?: LocaleString;
-      headlineLead?: LocaleString;
+      headlineLead?: LocaleText;
       headlineCut?: LocaleString;
       steps?: Array<{
         _key: string;
       } & LocaleString>;
       ctaLabel?: LocaleString;
+      precheckLinkLabel?: LocaleString;
     } | null;
     legal: {
       backLabel?: LocaleString;

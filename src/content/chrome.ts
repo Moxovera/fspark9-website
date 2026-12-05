@@ -97,17 +97,27 @@ export const nextStep: Record<Locale, NextStepContent> = {
   en: {
     label: "Next step",
     homeLabel: "04 · Next step",
-    headlineLead: "Step nine is",
-    headlineCut: "live.",
-    steps: ["A free 30 minute call.", "A written proposal, with the price."],
+    headlineLead: "Before a decision\nyou can't undo,",
+    headlineCut: "let's talk.",
+    steps: [
+      "We talk for 30 minutes. Free.",
+      "We tell you straight if we can add value.",
+      "If we can, we send you the way forward in writing.",
+    ],
     ctaLabel: "Book a call",
+    precheckLinkLabel: "Start with 10 quick questions",
   },
   tr: {
     label: "Sonraki adım",
     homeLabel: "04 · Sonraki adım",
-    headlineLead: "Dokuzuncu adım",
-    headlineCut: "canlıya çıkış.",
-    steps: ["30 dakikalık ücretsiz görüşme.", "Fiyatıyla birlikte yazılı teklif."],
+    headlineLead: "Geri dönmesi zor\nbir karardan önce",
+    headlineCut: "konuşalım.",
+    steps: [
+      "30 dakika konuşuyoruz. Ücretsiz.",
+      "Değer katabilir miyiz, açıkça söylüyoruz.",
+      "Katabiliyorsak nasıl ilerleyeceğimizi yazıyla gönderiyoruz.",
+    ],
     ctaLabel: "Görüşme ayarla",
+    precheckLinkLabel: "Önce 10 soruyla kendinize bakın",
   },
 };

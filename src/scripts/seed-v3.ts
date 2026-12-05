@@ -301,10 +301,11 @@ function siteSettingsPatch() {
     nextStep: {
       label: ls(nextStep.en.label, nextStep.tr.label),
       homeLabel: ls(nextStep.en.homeLabel, nextStep.tr.homeLabel),
-      headlineLead: ls(nextStep.en.headlineLead, nextStep.tr.headlineLead),
+      headlineLead: lt(nextStep.en.headlineLead, nextStep.tr.headlineLead),
       headlineCut: ls(nextStep.en.headlineCut, nextStep.tr.headlineCut),
       steps: lsList(nextStep.en.steps, nextStep.tr.steps),
       ctaLabel: ls(nextStep.en.ctaLabel, nextStep.tr.ctaLabel),
+      precheckLinkLabel: ls(nextStep.en.precheckLinkLabel ?? "", nextStep.tr.precheckLinkLabel ?? ""),
     },
     legal: {
       backLabel: ls(e.legal.backLabel, t.legal.backLabel),

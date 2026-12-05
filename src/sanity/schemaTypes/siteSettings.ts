@@ -1,5 +1,5 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
-import { group, ls, lsList, str } from "./fields";
+import { group, ls, lsList, lt, str } from "./fields";
 
 // Site çerçevesi: header, footer, randevu penceresi,
 // yasal sayfa sekmeleri ve her sayfanın sonundaki "Next step" bloğu.
@@ -74,10 +74,11 @@ export default defineType({
       [
         ls("label", "Label (subpages)"),
         ls("homeLabel", "Label (home, numbered)"),
-        ls("headlineLead", "Headline"),
+        lt("headlineLead", "Headline", { description: "Her satır ayrı satırda; masaüstünde kırılımlar böyle kalır. Son satır aşağıdaki Flare kesimi." }),
         ls("headlineCut", "Headline end (Flare cut)"),
         lsList("steps", "Steps"),
         ls("ctaLabel", "Button"),
+        ls("precheckLinkLabel", "Link under the button (opens the Free Pre-Röntgen window)"),
       ],
       { group: "nextStep" },
     ),
