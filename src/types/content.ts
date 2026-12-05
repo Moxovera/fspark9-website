@@ -2314,11 +2314,14 @@ export interface NextStepContent {
   label: string
   /** Ana sayfadaki numaralı etiket ("04 · Next step"). */
   homeLabel: string
+  /** Kesimden önceki satırlar, "\n" ile ayrılır (masaüstünde sabit kırılım). */
   headlineLead: string
-  /** Flare kesimi alan kelime. */
+  /** Flare kesimi alan son satır. */
   headlineCut: string
   steps: string[]
   ctaLabel: string
+  /** Butonun altındaki metin bağlantısı, Ön Kontrol penceresini açar; boşsa yok. */
+  precheckLinkLabel?: string
 }
 
 export interface TitleText {
