@@ -16,8 +16,8 @@ const q = (area: number, text: string): QuickCheckQuestion => ({ area, text });
 export const quickCheck: Record<Locale, QuickCheckContent> = {
   en: {
     ui: {
-      triggerLabel: "Free Quick Check",
-      eyebrow: "FREE QUICK CHECK · 10 QUESTIONS · 4 MINUTES",
+      triggerLabel: "Free Röntgen Preview",
+      eyebrow: "FREE RÖNTGEN PREVIEW · 10 QUESTIONS · 4 MINUTES",
       chooseTitle: "Which one are you?",
       chooseText: "You get 10 questions that fit your answer.",
       areasIntro: "In 10 questions we look at these 5 areas:",
@@ -50,7 +50,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "fintech",
         title: "Fintech",
         description: "Our product is live or being built",
-        introTitle: "Quick Check for fintechs",
+        introTitle: "Röntgen Preview for fintechs",
         areas: [
           {
             name: "Market and position",
@@ -90,7 +90,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "bank",
         title: "Bank",
         description: "We have a digital channel and want a better one",
-        introTitle: "Quick Check for banks",
+        introTitle: "Röntgen Preview for banks",
         areas: [
           {
             name: "Digital experience",
@@ -124,7 +124,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "company",
         title: "Company",
         description: "We want to add a financial product for our customers",
-        introTitle: "Quick Check for companies adding a financial product",
+        introTitle: "Röntgen Preview for companies adding a financial product",
         areas: [
           {
             name: "Customer and need",
@@ -170,8 +170,8 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
   },
   tr: {
     ui: {
-      triggerLabel: "Ücretsiz Ön Kontrol",
-      eyebrow: "ÜCRETSİZ ÖN KONTROL · 10 SORU · 4 DAKİKA",
+      triggerLabel: "Ücretsiz Ön Röntgen",
+      eyebrow: "ÜCRETSİZ ÖN RÖNTGEN · 10 SORU · 4 DAKİKA",
       chooseTitle: "Siz hangisisiniz?",
       chooseText: "Seçiminize göre size uygun 10 soru gelir.",
       areasIntro: "10 soruda şu 5 alana bakacağız:",
@@ -204,7 +204,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "fintech",
         title: "Fintech",
         description: "Ürünümüz canlıda ya da kurulma aşamasında",
-        introTitle: "Fintech'ler için Ön Kontrol",
+        introTitle: "Fintech'ler için Ön Röntgen",
         areas: [
           {
             name: "Pazar ve konum",
@@ -244,7 +244,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "bank",
         title: "Banka",
         description: "Dijital kanalımız var, daha iyisini istiyoruz",
-        introTitle: "Bankalar için Ön Kontrol",
+        introTitle: "Bankalar için Ön Röntgen",
         areas: [
           {
             name: "Dijital deneyim",
@@ -275,7 +275,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "company",
         title: "Şirket",
         description: "Müşterilerimize finansal bir ürün eklemek istiyoruz",
-        introTitle: "Finansal ürün eklemek isteyen şirketler için Ön Kontrol",
+        introTitle: "Finansal ürün eklemek isteyen şirketler için Ön Röntgen",
         areas: [
           {
             name: "Müşteri ve ihtiyaç",

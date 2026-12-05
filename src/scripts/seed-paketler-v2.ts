@@ -10,7 +10,9 @@
  * listesi tamamen yeni); homePage packagesTitle, retainer* alanları ve SEO
  * açıklaması; siteSettings varsayılan SEO açıklaması (ana sayfanınkiyle
  * aynı); Nuri bölüm sonu kartının etiketi ("Paket · Advisory" artık paket
- * değil). package-advisory: ona referans veren belge varsa referans
+ * değil). Ön Kontrol penceresi (quickCheck, createOrReplace) ve açılış
+ * düğmesi (heroPrimaryCta): sitedeki adı "Ücretsiz Ön Röntgen" (2026-12-05).
+ * package-advisory: ona referans veren belge varsa referans
  * kaldırılır, sonra belge (ve varsa taslağı) silinir.
  */
 import { createClient } from "next-sanity";
@@ -18,7 +20,7 @@ import { createClient } from "next-sanity";
 import { apiVersion, dataset, projectId } from "../sanity/env";
 import { home } from "../content/home";
 import { nuri } from "../content/spark-nuri";
-import { homeAddFields, packageDocs } from "./paketler-docs";
+import { homeAddFields, packageDocs, quickCheckDoc } from "./paketler-docs";
 
 const token = process.env.SANITY_API_WRITE_TOKEN;
 if (!token) throw new Error("Missing SANITY_API_WRITE_TOKEN (.env.local).");
@@ -35,14 +37,14 @@ const ADVISORY = "package-advisory";
 const NURI_LABEL_OLD = { en: "Package · Advisory", tr: "Paket · Advisory" };
 
 async function main() {
-  const creates = packageDocs();
+  const creates = [...packageDocs(), quickCheckDoc()];
   const pick = (o: Record<string, unknown>, keys: string[]) => Object.fromEntries(keys.map((k) => [k, o[k]]));
   const homeFields = homeAddFields();
   const patches: { id: string; set: Record<string, unknown> }[] = [
     {
       id: "homePage",
       set: {
-        ...pick(homeFields, ["packagesTitle", "retainerLabel", "retainerTitle", "retainerText", "retainerCta"]),
+        ...pick(homeFields, ["heroPrimaryCta", "packagesTitle", "retainerLabel", "retainerTitle", "retainerText", "retainerCta"]),
         "seo.description": lt(home.en.seo.description, home.tr.seo.description),
       },
     },

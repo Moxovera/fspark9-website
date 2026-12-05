@@ -4287,6 +4287,8 @@ export interface PackageContent {
   /** "Size kalan" kutusunun metni (ön ek homePage'de). */
   outcome: string
   ctaLabel: string
+  /** Butonun altındaki ikinci seçenek: Ön Kontrol penceresini açan metin bağlantısı (varsa). */
+  secondaryCtaLabel?: string
   theme: PackageTheme
   icon: PackageIcon
 }

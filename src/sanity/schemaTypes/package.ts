@@ -45,6 +45,7 @@ export default defineType({
     lt("extraNote", "Extra note (optional)"),
     lt("outcome", "What you keep", { description: "\"Size kalan:\" ön eki olmadan." }),
     ls("ctaLabel", "Button", { description: "Randevu penceresini açar." }),
+    ls("secondaryCtaLabel", "Second option (optional)", { description: "Butonun altında metin bağlantısı, Ücretsiz Ön Kontrol penceresini açar. Boşsa yok." }),
     defineField({
       name: "theme",
       title: "Theme",

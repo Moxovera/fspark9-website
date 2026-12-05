@@ -718,6 +718,7 @@ export type Package = {
   extraNote?: LocaleText;
   outcome?: LocaleText;
   ctaLabel?: LocaleString;
+  secondaryCtaLabel?: LocaleString;
   theme: "light" | "flare";
   icon: "scan" | "route";
 };
@@ -1358,7 +1359,7 @@ export type HOME_PAGE_QUERYResult = {
   } | null;
 } | null;
 // Variable: PACKAGES_QUERY
-// Query: *[_type == "package"] | order(order asc){  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon}
+// Query: *[_type == "package"] | order(order asc){  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, secondaryCtaLabel, theme, icon}
 export type PACKAGES_QUERYResult = Array<{
   order: number;
   slug: string;
@@ -1373,6 +1374,7 @@ export type PACKAGES_QUERYResult = Array<{
   extraNote: LocaleText | null;
   outcome: LocaleText | null;
   ctaLabel: LocaleString | null;
+  secondaryCtaLabel: LocaleString | null;
   theme: "flare" | "light";
   icon: "route" | "scan";
 }>;
@@ -2052,7 +2054,7 @@ declare module "@sanity/client" {
   interface SanityQueries {
     "{\n  \"site\": *[_type == \"siteSettings\" && _id == \"siteSettings\"][0]{\n    brandName, homeLabel, packagesLabel, nav, bookLabel,\n    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal\n  }\n}": SITE_CHROME_QUERYResult;
     "*[_type == \"homePage\" && _id == \"homePage\"][0]{\n  seo{ title, description },\n  opening{\n    eyebrowParts, headlineSentences, intro, portraitAlt,\n    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,\n    \"portraitUrl\": portrait.asset->url,\n    \"proofFigures\": proofCase->figures\n  },\n  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,\n  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,\n  retainerLabel, retainerTitle, retainerText, retainerCta,\n  heroVideo,\n  work{\n    label, heading, allLinkLabel, alsoLabel, also,\n    featured{\n      label, heading, text, figures, linkLabel,\n      \"slug\": caseStudy->slug,\n      \"screens\": caseStudy->screens[0...2]{ \"src\": asset->url, alt }\n    },\n    rows[]{ line, tags, \"slug\": caseStudy->slug, \"name\": caseStudy->name }\n  },\n  withMe{ ..., \"portraitUrl\": portrait.asset->url },\n  spark\n}": HOME_PAGE_QUERYResult;
-    "*[_type == \"package\"] | order(order asc){\n  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon\n}": PACKAGES_QUERYResult;
+    "*[_type == \"package\"] | order(order asc){\n  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, secondaryCtaLabel, theme, icon\n}": PACKAGES_QUERYResult;
     "*[_type == \"sparkEpisode\"\n  && (status == \"published\" || ($preview && status in [\"coming\", \"draft\"] && previewLive == true))]\n  | order(coalesce(publishedAt, \"9999-12-31\") desc, _createdAt desc, format->orderRank asc, number desc)[0...3]{\n    number, subject, hook, cardLine, cardLinkLabel, publishedAt,\n    \"status\": select($preview && status in [\"coming\", \"draft\"] && previewLive == true => \"published\", status),\n    \"episodeSlug\": slug,\n    \"format\": format->{ name, singularName, slug, comingLabel }\n  }": SPARK_CARDS_QUERYResult;
     "*[_type == \"workPage\" && _id == \"workPage\"][0]{\n  seo{ title, description }, backLabel, label, heading, lead, readLabel,\n  caseLabel, caseBackLabel, sourcesLabel, nextCaseLabel\n}": WORK_PAGE_QUERYResult;
     "*[_type == \"caseStudy\"] | order(order asc){\n  slug, seo{ title, description }, name, subtitle, market, tags,\n  \"publishedAt\": _createdAt, \"modifiedAt\": _updatedAt,\n  slices,\n  problem, actions, delivered, figures, proof, sources,\n  \"screens\": screens[0...2]{ \"url\": asset->url, alt, \"width\": asset->metadata.dimensions.width, \"height\": asset->metadata.dimensions.height }\n}": CASES_QUERYResult;

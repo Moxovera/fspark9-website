@@ -120,7 +120,7 @@ export const en: LegalPage = {
       type: "b",
       text: "Cal.com is a US company with EU infrastructure. Where data reaches the United States, the transfer runs on the EU Standard Contractual Clauses. A data processing agreement is in place. Their policy: https://cal.com/privacy",
     },
-    { type: "h", text: "5. When you subscribe to the Spark newsletter or ask for a Quick Check result" },
+    { type: "h", text: "5. When you subscribe to the Spark newsletter or ask for a Röntgen Preview result" },
     {
       type: "b",
       text: "The newsletter forms on this site send your email address to Kit, the service that sends the newsletter. Nothing is sent until you submit a form. You then get an email with a confirmation link, and you are on the list only after you click it. To avoid asking again, this site keeps your newsletter sign-up and its confirmation status in your browser. It does not send this to a server.",
@@ -146,12 +146,12 @@ export const en: LegalPage = {
     },
     {
       type: "b",
-      text: "Free Quick Check: the 10 questions run in your browser and your answers are not sent anywhere. Only if you ask for the result by email does this site send your email address, the type you picked (fintech, bank or company), your total score, your three weakest areas and the page language to Kit, which sends you the result email. This does not add you to the Spark newsletter.",
+      text: "Free Röntgen Preview: the 10 questions run in your browser and your answers are not sent anywhere. Only if you ask for the result by email does this site send your email address, the type you picked (fintech, bank or company), your total score, your three weakest areas and the page language to Kit, which sends you the result email. This does not add you to the Spark newsletter.",
     },
     {
       type: "field",
       label: "Why",
-      lines: ["To send you the Quick Check result and the first steps you asked for."],
+      lines: ["To send you the Röntgen Preview result and the first steps you asked for."],
     },
     {
       type: "field",
@@ -208,7 +208,7 @@ export const en: LegalPage = {
         ["Vercel Inc.", "Serving the website", "United States"],
         ["Vercel Inc.", "Visit counts and page speed, without cookies", "United States"],
         ["Cal.com, Inc.", "Scheduling calls, after you click", "EU / US"],
-        ["Kit", "Sending the Spark newsletter and Quick Check results, after you ask", "United States"],
+        ["Kit", "Sending the Spark newsletter and Röntgen Preview results, after you ask", "United States"],
         ["Google (Gmail)", "Business email and calendar", "United States"],
       ],
     },
@@ -390,7 +390,7 @@ export const tr: LegalPage = {
       type: "b",
       text: "Cal.com, AB altyapısı olan bir ABD şirketi. Verinin ABD’ye ulaştığı durumlarda aktarım AB Standart Sözleşme Maddeleri’ne dayanıyor. Veri işleme sözleşmesi mevcut. Politikaları: https://cal.com/privacy",
     },
-    { type: "h", text: "5. Spark bültenine abone olduğunuzda ya da Ön Kontrol sonucunu istediğinizde" },
+    { type: "h", text: "5. Spark bültenine abone olduğunuzda ya da Ön Röntgen sonucunu istediğinizde" },
     {
       type: "b",
       text: "Bu sitedeki bülten formları e-posta adresinizi bülteni gönderen servis Kit’e iletiyor. Bir formu göndermeden hiçbir şey iletilmiyor. Ardından size onay linki olan bir mail geliyor, linke tıklayınca listeye giriyorsunuz. Sizi tekrar sormamak için site, bülten kaydınızı ve onay durumunuzu tarayıcınızda saklıyor, sunucuya göndermiyor.",
@@ -416,12 +416,12 @@ export const tr: LegalPage = {
     },
     {
       type: "b",
-      text: "Ücretsiz Ön Kontrol: 10 soru tarayıcınızda çalışıyor, cevaplarınız hiçbir yere gönderilmiyor. Sonucu e-postayla isterseniz site yalnızca e-posta adresinizi, seçtiğiniz türü (fintech, banka ya da şirket), toplam puanınızı, en zayıf üç alanınızı ve sayfanın dilini sonuç mailini gönderen Kit’e iletiyor. Bu kayıt sizi Spark bültenine eklemiyor.",
+      text: "Ücretsiz Ön Röntgen: 10 soru tarayıcınızda çalışıyor, cevaplarınız hiçbir yere gönderilmiyor. Sonucu e-postayla isterseniz site yalnızca e-posta adresinizi, seçtiğiniz türü (fintech, banka ya da şirket), toplam puanınızı, en zayıf üç alanınızı ve sayfanın dilini sonuç mailini gönderen Kit’e iletiyor. Bu kayıt sizi Spark bültenine eklemiyor.",
     },
     {
       type: "field",
       label: "Neden",
-      lines: ["İstediğiniz Ön Kontrol sonucunu ve ilk adımları size göndermek."],
+      lines: ["İstediğiniz Ön Röntgen sonucunu ve ilk adımları size göndermek."],
     },
     {
       type: "field",
@@ -478,7 +478,7 @@ export const tr: LegalPage = {
         ["Vercel Inc.", "Siteyi sunmak", "ABD"],
         ["Vercel Inc.", "Çerezsiz ziyaret sayımı ve sayfa hızı", "ABD"],
         ["Cal.com, Inc.", "Randevu, siz tıkladıktan sonra", "AB / ABD"],
-        ["Kit", "Spark bülteni ve Ön Kontrol sonucunun gönderimi, siz istedikten sonra", "ABD"],
+        ["Kit", "Spark bülteni ve Ön Röntgen sonucunun gönderimi, siz istedikten sonra", "ABD"],
         ["Google (Gmail)", "Kurumsal e-posta ve takvim", "ABD"],
       ],
     },

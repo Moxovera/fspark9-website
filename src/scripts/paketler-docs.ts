@@ -70,6 +70,7 @@ export function packageDocs(): (SanityDocumentStub & { _id: string })[] {
       ...optional("extraNote", e.extraNote, t.extraNote, lt),
       outcome: lt(e.outcome, t.outcome),
       ctaLabel: ls(e.ctaLabel, t.ctaLabel),
+      ...optional("secondaryCtaLabel", e.secondaryCtaLabel, t.secondaryCtaLabel, ls),
       theme: e.theme,
       icon: e.icon,
     };
