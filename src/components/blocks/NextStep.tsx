@@ -12,6 +12,11 @@ import type { NextStepProps } from "@/types/content";
  * footer aynı Ink bölümün içinde; burada footer ayrı bir blok ve kendi üst
  * boşluğunu (40px / 32px) taşıyor, bu yüzden alt boşluk board'daki
  * 144px / 80px aralıktan o kadar eksik.
+ *
+ * Başlık v2 (2026-12-05) üç satır: kırılımlar 640px üstünde sabit, en uzun
+ * satır ("bir karardan önce") ~8.5em. Board'daki 112px'te 7 sütuna
+ * sığmadığı için masaüstü boyu 6vw (88px tavan): 900, 1280 ve 1440'ta
+ * sağdaki adım sütununa taşmaz.
  */
 export default function NextStep({ content, numbered = false, heading }: NextStepProps) {
   return (
@@ -25,7 +30,7 @@ export default function NextStep({ content, numbered = false, heading }: NextSte
                 {heading}
               </h2>
             ) : (
-              <h2 className="m-0 font-display text-[52px] leading-[0.95] font-extrabold tracking-[-0.04em] text-paper min-[900px]:text-[clamp(80px,7.778vw,112px)] min-[900px]:leading-[0.93] min-[900px]:tracking-[-0.045em]">
+              <h2 className="m-0 font-display text-[52px] leading-[0.95] font-extrabold tracking-[-0.04em] text-paper min-[900px]:text-[clamp(52px,6vw,88px)] min-[900px]:leading-[0.93] min-[900px]:tracking-[-0.045em]">
                 {content.headlineLead.split("\n").map((line) => (
                   <span key={line}>
                     {line}
