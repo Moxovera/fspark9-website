@@ -105,7 +105,7 @@ export const nextStep: Record<Locale, NextStepContent> = {
       "If we can, we send you the way forward in writing.",
     ],
     ctaLabel: "Book a call",
-    precheckLinkLabel: "Start with 10 quick questions",
+    precheckLinkLabel: "Free Pre-Röntgen",
   },
   tr: {
     label: "Sonraki adım",
@@ -118,6 +118,6 @@ export const nextStep: Record<Locale, NextStepContent> = {
       "Katabiliyorsak nasıl ilerleyeceğimizi yazıyla gönderiyoruz.",
     ],
     ctaLabel: "Görüşme ayarla",
-    precheckLinkLabel: "Önce 10 soruyla kendinize bakın",
+    precheckLinkLabel: "Ücretsiz Ön Röntgen",
   },
 };
