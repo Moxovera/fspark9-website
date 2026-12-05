@@ -5,7 +5,7 @@
  * veriyi hem eşleme kodunu doğrular.
  *
  * Kapsam: siteSettings (çerçeve, Next step, calLink), homePage (paketler
- * dahil, package ×3), quickCheck, workPage, caseStudy ×2,
+ * dahil, package ×2 ve Advisory şeridi), quickCheck, workPage, caseStudy ×2,
  * aboutPage, sparkSection, sparkFormat ×2, legalPage ×4 (metin ve SEO),
  * yayındaki Spark bölümlerinin hikâyesi (Bó, Fidor), karar blokları (Nuri),
  * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json, İngiltere KOBİ: src/content/sector/uk-sme.json).

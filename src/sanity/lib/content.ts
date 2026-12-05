@@ -167,6 +167,7 @@ export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "hom
   },
   heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,
   packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,
+  retainerLabel, retainerTitle, retainerText, retainerCta,
   heroVideo,
   work{
     label, heading, allLinkLabel, alsoLabel, also,
@@ -311,6 +312,12 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
         audienceLabel: page.packagesAudienceLabel ?? "",
         outcomeLabel: page.packagesOutcomeLabel ?? "",
         items: packageItems,
+        retainer: {
+          label: page.retainerLabel ?? "",
+          title: page.retainerTitle ?? "",
+          text: page.retainerText ?? "",
+          ctaLabel: page.retainerCta ?? "",
+        },
       },
       work: {
         ...page.work,

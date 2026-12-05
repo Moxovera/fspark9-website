@@ -1,7 +1,7 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { figureList, group, introFilmFields, ls, lsList, lt, singletonTitle, str, titleTextList, portraitField } from "./fields";
 
-// Ana sayfa. Paket kartları package belgelerinden, Spark kartları
+// Ana sayfa. Paket kartları package belgelerinden (Advisory şeridi burada), Spark kartları
 // bölümlerden (sparkEpisode) geliyor; burada sadece bölüm metinleri.
 
 export default defineType({
@@ -62,6 +62,10 @@ export default defineType({
     lt("packagesNote", "Note (right side)", { group: "packages" }),
     ls("packagesAudienceLabel", "Card prefix: who it's for", { group: "packages", description: "Ör. Kime:" }),
     ls("packagesOutcomeLabel", "Card prefix: what you keep", { group: "packages", description: "Ör. Size kalan:" }),
+    ls("retainerLabel", "Advisory strip: mono label", { group: "packages", description: "Kartların altındaki şerit. Ör. AYRICA · AYLIK RETAINER" }),
+    ls("retainerTitle", "Advisory strip: bold name", { group: "packages", description: "Paragrafın başında kalın, sonuna iki nokta eklenir. Ör. Advisory" }),
+    lt("retainerText", "Advisory strip: text", { group: "packages", description: "Ad ve iki nokta olmadan kalan metin." }),
+    ls("retainerCta", "Advisory strip: link", { group: "packages", description: "Randevu penceresini açar." }),
     group(
       "heroVideo",
       "Hero video",

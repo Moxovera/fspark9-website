@@ -718,8 +718,8 @@ export type Package = {
   extraNote?: LocaleText;
   outcome?: LocaleText;
   ctaLabel?: LocaleString;
-  theme: "light" | "flare" | "ink";
-  icon: "scan" | "route" | "chat";
+  theme: "light" | "flare";
+  icon: "scan" | "route";
 };
 
 export type WorkPage = {
@@ -792,6 +792,10 @@ export type HomePage = {
   packagesNote?: LocaleText;
   packagesAudienceLabel?: LocaleString;
   packagesOutcomeLabel?: LocaleString;
+  retainerLabel?: LocaleString;
+  retainerTitle?: LocaleString;
+  retainerText?: LocaleText;
+  retainerCta?: LocaleString;
   heroVideo?: {
     youtubeIdTr?: string;
     youtubeIdEn?: string;
@@ -1237,7 +1241,7 @@ export type SITE_CHROME_QUERYResult = {
   } | null;
 };
 // Variable: HOME_PAGE_QUERY
-// Query: *[_type == "homePage" && _id == "homePage"][0]{  seo{ title, description },  opening{    eyebrowParts, headlineSentences, intro, portraitAlt,    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,    "portraitUrl": portrait.asset->url,    "proofFigures": proofCase->figures  },  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,  heroVideo,  work{    label, heading, allLinkLabel, alsoLabel, also,    featured{      label, heading, text, figures, linkLabel,      "slug": caseStudy->slug,      "screens": caseStudy->screens[0...2]{ "src": asset->url, alt }    },    rows[]{ line, tags, "slug": caseStudy->slug, "name": caseStudy->name }  },  withMe{ ..., "portraitUrl": portrait.asset->url },  spark}
+// Query: *[_type == "homePage" && _id == "homePage"][0]{  seo{ title, description },  opening{    eyebrowParts, headlineSentences, intro, portraitAlt,    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,    "portraitUrl": portrait.asset->url,    "proofFigures": proofCase->figures  },  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,  retainerLabel, retainerTitle, retainerText, retainerCta,  heroVideo,  work{    label, heading, allLinkLabel, alsoLabel, also,    featured{      label, heading, text, figures, linkLabel,      "slug": caseStudy->slug,      "screens": caseStudy->screens[0...2]{ "src": asset->url, alt }    },    rows[]{ line, tags, "slug": caseStudy->slug, "name": caseStudy->name }  },  withMe{ ..., "portraitUrl": portrait.asset->url },  spark}
 export type HOME_PAGE_QUERYResult = {
   seo: {
     title: LocaleString | null;
@@ -1275,6 +1279,10 @@ export type HOME_PAGE_QUERYResult = {
   packagesNote: LocaleText | null;
   packagesAudienceLabel: LocaleString | null;
   packagesOutcomeLabel: LocaleString | null;
+  retainerLabel: LocaleString | null;
+  retainerTitle: LocaleString | null;
+  retainerText: LocaleText | null;
+  retainerCta: LocaleString | null;
   heroVideo: {
     youtubeIdTr?: string;
     youtubeIdEn?: string;
@@ -1365,8 +1373,8 @@ export type PACKAGES_QUERYResult = Array<{
   extraNote: LocaleText | null;
   outcome: LocaleText | null;
   ctaLabel: LocaleString | null;
-  theme: "flare" | "ink" | "light";
-  icon: "chat" | "route" | "scan";
+  theme: "flare" | "light";
+  icon: "route" | "scan";
 }>;
 // Variable: SPARK_CARDS_QUERY
 // Query: *[_type == "sparkEpisode"  && (status == "published" || ($preview && status in ["coming", "draft"] && previewLive == true))]  | order(coalesce(publishedAt, "9999-12-31") desc, _createdAt desc, format->orderRank asc, number desc)[0...3]{    number, subject, hook, cardLine, cardLinkLabel, publishedAt,    "status": select($preview && status in ["coming", "draft"] && previewLive == true => "published", status),    "episodeSlug": slug,    "format": format->{ name, singularName, slug, comingLabel }  }
@@ -2043,7 +2051,7 @@ import "@sanity/client";
 declare module "@sanity/client" {
   interface SanityQueries {
     "{\n  \"site\": *[_type == \"siteSettings\" && _id == \"siteSettings\"][0]{\n    brandName, homeLabel, packagesLabel, nav, bookLabel,\n    menuLabel, menuOpenLabel, menuCloseLabel, footer, booking, nextStep, legal\n  }\n}": SITE_CHROME_QUERYResult;
-    "*[_type == \"homePage\" && _id == \"homePage\"][0]{\n  seo{ title, description },\n  opening{\n    eyebrowParts, headlineSentences, intro, portraitAlt,\n    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,\n    \"portraitUrl\": portrait.asset->url,\n    \"proofFigures\": proofCase->figures\n  },\n  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,\n  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,\n  heroVideo,\n  work{\n    label, heading, allLinkLabel, alsoLabel, also,\n    featured{\n      label, heading, text, figures, linkLabel,\n      \"slug\": caseStudy->slug,\n      \"screens\": caseStudy->screens[0...2]{ \"src\": asset->url, alt }\n    },\n    rows[]{ line, tags, \"slug\": caseStudy->slug, \"name\": caseStudy->name }\n  },\n  withMe{ ..., \"portraitUrl\": portrait.asset->url },\n  spark\n}": HOME_PAGE_QUERYResult;
+    "*[_type == \"homePage\" && _id == \"homePage\"][0]{\n  seo{ title, description },\n  opening{\n    eyebrowParts, headlineSentences, intro, portraitAlt,\n    heroTextMobile, showProof, bankCount, bankCountLabel, proofUsersLabel, proofLiveLabel,\n    \"portraitUrl\": portrait.asset->url,\n    \"proofFigures\": proofCase->figures\n  },\n  heroHighlightWord, heroPrimaryCta, heroSecondaryCta, heroMicroLine,\n  packagesLabel, packagesTitle, packagesNote, packagesAudienceLabel, packagesOutcomeLabel,\n  retainerLabel, retainerTitle, retainerText, retainerCta,\n  heroVideo,\n  work{\n    label, heading, allLinkLabel, alsoLabel, also,\n    featured{\n      label, heading, text, figures, linkLabel,\n      \"slug\": caseStudy->slug,\n      \"screens\": caseStudy->screens[0...2]{ \"src\": asset->url, alt }\n    },\n    rows[]{ line, tags, \"slug\": caseStudy->slug, \"name\": caseStudy->name }\n  },\n  withMe{ ..., \"portraitUrl\": portrait.asset->url },\n  spark\n}": HOME_PAGE_QUERYResult;
     "*[_type == \"package\"] | order(order asc){\n  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, theme, icon\n}": PACKAGES_QUERYResult;
     "*[_type == \"sparkEpisode\"\n  && (status == \"published\" || ($preview && status in [\"coming\", \"draft\"] && previewLive == true))]\n  | order(coalesce(publishedAt, \"9999-12-31\") desc, _createdAt desc, format->orderRank asc, number desc)[0...3]{\n    number, subject, hook, cardLine, cardLinkLabel, publishedAt,\n    \"status\": select($preview && status in [\"coming\", \"draft\"] && previewLive == true => \"published\", status),\n    \"episodeSlug\": slug,\n    \"format\": format->{ name, singularName, slug, comingLabel }\n  }": SPARK_CARDS_QUERYResult;
     "*[_type == \"workPage\" && _id == \"workPage\"][0]{\n  seo{ title, description }, backLabel, label, heading, lead, readLabel,\n  caseLabel, caseBackLabel, sourcesLabel, nextCaseLabel\n}": WORK_PAGE_QUERYResult;

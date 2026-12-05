@@ -21,13 +21,6 @@ const THEME: Record<
     outcome: "bg-flare text-ink",
     button: "bg-flare text-ink",
   },
-  ink: {
-    shadow: "shadow-[10px_10px_0_var(--flare)]",
-    head: "on-ink bg-ink text-paper",
-    label: "text-flare",
-    outcome: "bg-ink text-paper",
-    button: "pkg-btn-ink bg-ink text-paper",
-  },
 };
 
 /**

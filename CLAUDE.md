@@ -166,11 +166,11 @@ Okurun durumu `localStorage["fspark9_spark_reader"]`: `{ email, status: "pending
 
 Dört hizmet (servicePage, /services) 2026-12-04'te kalktı; eski adresler `next.config.ts`'te 301 ile `/#paketler` ve `/tr#paketler`'e gider. Ana sayfa sırası: açılış, 01 Paketler (`id="paketler"`, `lib/packages.ts` `PACKAGES_HREF`), 02 İşler, 03 Bizimle çalışınca, Spark, 04 Sonraki adım. Sitede fiyat ve proje süresi yazmaz.
 
-Paketler Sanity `package` belgeleri (`package-rontgen`, `package-expansion`, `package-advisory`, aynası `content/packages.ts`); bölüm metinleri homePage `packages*` alanlarında. Spark'taki eski hizmet etiketleri pakete bağlı: Zero to Live ve Embedded Finance Röntgen, Expansion & GTM Expansion, Product & Strategy Advisory; `service` slug alanları veri olarak duruyor, linkler `#paketler`.
+Paketler v2 (2026-12-05): iki paket + Advisory retainer şeridi. Kartlar Sanity `package` belgeleri (`package-rontgen`, `package-expansion`, aynası `content/packages.ts`), 768px ve üstünde yan yana, altında alt alta, aralarında öne çıkarma yok. Advisory kart değil: kartların 28px altında tam genişlik sakin şerit (`components/home/PackageRetainer.tsx`; Paper, 2px Ink çerçeve, gölge ve hover yok, solda 36px konuşma simgesi, sağda randevu penceresini açan altı çizili bağlantı; 768px altında alt alta, simge gizli). Bölüm ve şerit metinleri homePage `packages*` ve `retainer*` alanlarında (aynası `content/home.ts`). `package-advisory` belgesi silindi (yedek `backups/production-2026-12-05.ndjson`). Spark'taki eski hizmet etiketleri pakete bağlı: Zero to Live ve Embedded Finance Röntgen, Expansion & GTM Expansion, Product & Strategy Advisory (şerit); `service` slug alanları veri olarak duruyor, linkler `#paketler`.
 
 Ön Kontrol tekil `quickCheck` belgesinden (aynası `content/quick-check.ts`); açılış düğmesi, mobil alt çubuk ve sonuç ekranı aynı pencereyi açar (`QuickCheckProvider`, layout'ta). Puan A=2, B=1, C=0; düşük ≤ lowMax, orta ≤ midMax. Sonuç `POST /api/quick-check` ile Kit v4'e gider (`KIT_API_KEY`, sadece sunucuda, IP başına dakikada 5): `on-kontrol` ve `on-kontrol-{tür}` etiketleri, `quick_check_kind/total/weakest/locale` alanları. Bülten formuna eklemez; sonuç maili Kit otomasyonu.
 
-Yazmak: `npm run seed:paketler` (paket, Ön Kontrol, yeni alanlar; `-- --switch` canlının okuduğu metinler ve Spark etiketleri).
+Yazmak: `npm run seed:paketler-v2` (iki paket, şerit alanları, başlık, SEO açıklaması, Advisory belgesinin silinmesi; `-- --dry` listeler). Ön Kontrol ve v1 alanları: `npm run seed:paketler`.
 
 ---
 
