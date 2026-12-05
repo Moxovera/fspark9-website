@@ -28,7 +28,7 @@ export const packages: Record<Locale, PackageContent[]> = {
         "Not live yet? We look at your build plan and partner choice. Want to offer payments, cards or credit to your customers? That's covered here too.",
       outcome: "Not guesswork, an order. You know what to do first.",
       ctaLabel: "Talk to us about Röntgen",
-      secondaryCtaLabel: "Free Röntgen Preview",
+      secondaryCtaLabel: "Free Pre-Röntgen",
       theme: "light",
       icon: "scan",
     },

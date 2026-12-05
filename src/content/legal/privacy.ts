@@ -120,7 +120,7 @@ export const en: LegalPage = {
       type: "b",
       text: "Cal.com is a US company with EU infrastructure. Where data reaches the United States, the transfer runs on the EU Standard Contractual Clauses. A data processing agreement is in place. Their policy: https://cal.com/privacy",
     },
-    { type: "h", text: "5. When you subscribe to the Spark newsletter or ask for a Röntgen Preview result" },
+    { type: "h", text: "5. When you subscribe to the Spark newsletter or ask for a Pre-Röntgen result" },
     {
       type: "b",
       text: "The newsletter forms on this site send your email address to Kit, the service that sends the newsletter. Nothing is sent until you submit a form. You then get an email with a confirmation link, and you are on the list only after you click it. To avoid asking again, this site keeps your newsletter sign-up and its confirmation status in your browser. It does not send this to a server.",
@@ -146,12 +146,12 @@ export const en: LegalPage = {
     },
     {
       type: "b",
-      text: "Free Röntgen Preview: the 10 questions run in your browser and your answers are not sent anywhere. Only if you ask for the result by email does this site send your email address, the type you picked (fintech, bank or company), your total score, your three weakest areas and the page language to Kit, which sends you the result email. This does not add you to the Spark newsletter.",
+      text: "Free Pre-Röntgen: the 10 questions run in your browser and your answers are not sent anywhere. Only if you ask for the result by email does this site send your email address, the type you picked (fintech, bank or company), your total score, your three weakest areas and the page language to Kit, which sends you the result email. This does not add you to the Spark newsletter.",
     },
     {
       type: "field",
       label: "Why",
-      lines: ["To send you the Röntgen Preview result and the first steps you asked for."],
+      lines: ["To send you the Pre-Röntgen result and the first steps you asked for."],
     },
     {
       type: "field",
@@ -208,7 +208,7 @@ export const en: LegalPage = {
         ["Vercel Inc.", "Serving the website", "United States"],
         ["Vercel Inc.", "Visit counts and page speed, without cookies", "United States"],
         ["Cal.com, Inc.", "Scheduling calls, after you click", "EU / US"],
-        ["Kit", "Sending the Spark newsletter and Röntgen Preview results, after you ask", "United States"],
+        ["Kit", "Sending the Spark newsletter and Pre-Röntgen results, after you ask", "United States"],
         ["Google (Gmail)", "Business email and calendar", "United States"],
       ],
     },

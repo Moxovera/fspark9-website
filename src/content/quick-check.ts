@@ -16,8 +16,8 @@ const q = (area: number, text: string): QuickCheckQuestion => ({ area, text });
 export const quickCheck: Record<Locale, QuickCheckContent> = {
   en: {
     ui: {
-      triggerLabel: "Free Röntgen Preview",
-      eyebrow: "FREE RÖNTGEN PREVIEW · 10 QUESTIONS · 4 MINUTES",
+      triggerLabel: "Free Pre-Röntgen",
+      eyebrow: "FREE PRE-RÖNTGEN · 10 QUESTIONS · 4 MINUTES",
       chooseTitle: "Which one are you?",
       chooseText: "You get 10 questions that fit your answer.",
       areasIntro: "In 10 questions we look at these 5 areas:",
@@ -50,7 +50,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "fintech",
         title: "Fintech",
         description: "Our product is live or being built",
-        introTitle: "Röntgen Preview for fintechs",
+        introTitle: "Pre-Röntgen for fintechs",
         areas: [
           {
             name: "Market and position",
@@ -90,7 +90,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "bank",
         title: "Bank",
         description: "We have a digital channel and want a better one",
-        introTitle: "Röntgen Preview for banks",
+        introTitle: "Pre-Röntgen for banks",
         areas: [
           {
             name: "Digital experience",
@@ -124,7 +124,7 @@ export const quickCheck: Record<Locale, QuickCheckContent> = {
         key: "company",
         title: "Company",
         description: "We want to add a financial product for our customers",
-        introTitle: "Röntgen Preview for companies adding a financial product",
+        introTitle: "Pre-Röntgen for companies adding a financial product",
         areas: [
           {
             name: "Customer and need",

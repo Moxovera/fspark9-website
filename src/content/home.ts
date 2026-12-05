@@ -26,7 +26,7 @@ export const home: Record<Locale, HomeContent> = {
       highlightWord: "months",
       intro:
         "Choosing a partner, entering a new market or stuck on growth: we look in from outside and make the call with you. For fintechs, banks and companies launching a financial product.",
-      primaryCtaLabel: "Free Röntgen Preview",
+      primaryCtaLabel: "Free Pre-Röntgen",
       secondaryCtaLabel: "Book a call",
       microLine: "10 questions · 4 minutes · your 3 weakest spots",
       portraitAlt: "Mehmet Burak Dikmen",
