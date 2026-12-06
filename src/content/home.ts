@@ -12,26 +12,30 @@ import type { HomeContent, Locale } from "@/types/content";
  * 2026-12-04 paketler güncellemesi: açılış metni, 01 · Paketler (kartlar
  * src/content/packages.ts), bölüm numaraları ve 03'ün dördüncü maddesi
  * talimattan. Kanıt satırı Studio'da kapalı (showProof false), ayna da öyle.
+ *
+ * 2026-12-06 hero v2: başlık, kesim, açılış metni (masaüstü ve telefon aynı)
+ * ve SEO açıklamasının ilk cümlesi. EN başlıkta "gets" ile "expensive"
+ * arasında bölünmez boşluk (\u00A0), iki satıra ayrılmasınlar diye.
  */
 export const home: Record<Locale, HomeContent> = {
   en: {
     seo: {
       title: "fspark9 · Fintech and digital banking advisory",
       description:
-        "Don't lose months on your financial product. Röntgen and Expansion packages for fintechs, banks and companies launching a financial product, with monthly Advisory if you need it.",
+        "See the mistake before it gets expensive. Röntgen and Expansion packages for fintechs, banks and companies launching a financial product, with monthly Advisory if you need it.",
     },
     opening: {
       eyebrowParts: ["fspark9", "Fintech and digital banking advisory"],
-      headlineSentences: ["Don't lose months on your financial product."],
-      highlightWord: "months",
+      headlineSentences: ["See the mistake before it gets\u00A0expensive."],
+      highlightWord: "expensive",
       intro:
-        "Choosing a partner, entering a new market or stuck on growth: we look in from outside and make the call with you. For fintechs, banks and companies launching a financial product.",
+        "Before the contract is signed, before the product goes live, before the money is spent. We've made these mistakes ourselves, so you don't have to.",
       primaryCtaLabel: "Free Pre-Röntgen",
       secondaryCtaLabel: "Book a call",
       microLine: "10 questions · 4 minutes · your 3 weakest spots",
       portraitAlt: "Mehmet Burak Dikmen",
       heroTextMobile:
-        "Choosing a partner, entering a new market or stuck on growth: we look in from outside and make the call with you. For fintechs, banks and companies launching a financial product.",
+        "Before the contract is signed, before the product goes live, before the money is spent. We've made these mistakes ourselves, so you don't have to.",
     },
     heroVideo: {
       youtubeId: "mHTk5Mw1UBQ",
@@ -160,20 +164,20 @@ export const home: Record<Locale, HomeContent> = {
     seo: {
       title: "fspark9 · Fintech ve dijital bankacılık danışmanlığı",
       description:
-        "Finansal ürününüzde aylar kaybetmeyin. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için Röntgen ve Expansion paketleri, isteyene aylık Advisory.",
+        "Hatayı pahalıya patlamadan görün. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için Röntgen ve Expansion paketleri, isteyene aylık Advisory.",
     },
     opening: {
       eyebrowParts: ["fspark9", "Fintech ve dijital bankacılık danışmanlığı"],
-      headlineSentences: ["Finansal ürününüzde aylar kaybetmeyin."],
-      highlightWord: "aylar",
+      headlineSentences: ["Hatayı pahalıya patlamadan görün."],
+      highlightWord: "pahalıya patlamadan",
       intro:
-        "Partner mi seçiyorsunuz, yeni bir pazara mı açılıyorsunuz, yoksa ürününüz bir türlü büyümüyor mu? Dışarıdan bakıp kararı sizinle birlikte veriyoruz. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için.",
+        "Sözleşme imzalanmadan, ürün canlıya çıkmadan, para harcanmadan. Bu hataları biz de yaptık, siz yapmayın diye buradayız.",
       primaryCtaLabel: "Ücretsiz Ön Röntgen",
       secondaryCtaLabel: "Görüşme ayarla",
       microLine: "10 soru · 4 dakika · en zayıf 3 noktanız",
       portraitAlt: "Mehmet Burak Dikmen",
       heroTextMobile:
-        "Partner mi seçiyorsunuz, yeni bir pazara mı açılıyorsunuz, yoksa ürününüz bir türlü büyümüyor mu? Dışarıdan bakıp kararı sizinle birlikte veriyoruz. Fintech'ler, bankalar ve finansal ürün çıkaran şirketler için.",
+        "Sözleşme imzalanmadan, ürün canlıya çıkmadan, para harcanmadan. Bu hataları biz de yaptık, siz yapmayın diye buradayız.",
     },
     heroVideo: {
       youtubeId: "Khy5smJWi6E",

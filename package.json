@@ -16,6 +16,7 @@
     "seed:paketler": "tsx --env-file=.env.local src/scripts/seed-paketler.ts",
     "seed:paketler-v2": "tsx --env-file=.env.local src/scripts/seed-paketler-v2.ts",
     "seed:paketler-v3": "tsx --env-file=.env.local src/scripts/seed-paketler-v3.ts",
+    "seed:hero-v2": "tsx --env-file=.env.local src/scripts/seed-hero-v2.ts",
     "seed:sonraki-adim-v2": "tsx --env-file=.env.local src/scripts/seed-sonraki-adim-v2.ts",
     "check:drift": "HERO_VIDEO_PREVIEW_OFF=1 tsx --conditions=react-server --env-file=.env.local src/scripts/check-drift.ts",
     "cleanup:v3": "tsx --env-file=.env.local src/scripts/cleanup-v3.ts"

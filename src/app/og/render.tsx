@@ -28,12 +28,15 @@ export async function renderOgImage(locale: Locale = "en") {
   // Her cümle kendi satırında ve kelime kelime sarılıyor; cutWord son
   // geçtiği yerde tek parça Flare kesim (CutHeadline ile aynı kural).
   const cutIndex = cutWord ? headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord)) : -1;
-  type Token = { text: string; cut?: boolean };
+  type Token = { text: string; cut?: boolean; lead?: string };
   const lines: Token[][] = headlineSentences.map((sentence, i) => {
     const words = (text: string) => text.split(/\s+/).filter(Boolean).map((w) => ({ text: w }));
     if (i !== cutIndex) return words(sentence);
     const at = sentence.lastIndexOf(cutWord);
-    return [...words(sentence.slice(0, at)), { text: cutWord, cut: true }, ...words(sentence.slice(at + cutWord.length))];
+    // Bölünmez boşlukla bağlı önceki kelime kesimle tek parça (CutHeadline gibi).
+    const glued = sentence.slice(0, at).match(/^([\s\S]*?)(\S+)\u00A0$/);
+    const before = glued ? words(glued[1]) : words(sentence.slice(0, at));
+    return [...before, { text: cutWord, cut: true, lead: glued?.[2] }, ...words(sentence.slice(at + cutWord.length))];
   });
   const footer = [...eyebrowParts.slice(1), "fspark9.com"].map((p) => p.toLocaleUpperCase(locale === "tr" ? "tr-TR" : "en-GB"));
 
@@ -63,7 +66,8 @@ export async function renderOgImage(locale: Locale = "en") {
             <div key={li} style={{ display: "flex", flexWrap: "wrap", alignItems: "center", marginBottom: 2 }}>
               {line.map((token, ti) =>
                 token.cut ? (
-                  <div key={ti} style={{ display: "flex", marginTop: 2, marginBottom: 2, marginRight: 14 }}>
+                  <div key={ti} style={{ display: "flex", alignItems: "center", marginTop: 2, marginBottom: 2, marginRight: 14 }}>
+                    {token.lead && <div style={{ display: "flex", marginRight: 15, height: 62, alignItems: "center" }}>{token.lead}</div>}
                     <div style={{ display: "flex", height: 66, padding: "4px 4px 0 8px", backgroundColor: BRAND.flare, color: BRAND.ink, whiteSpace: "nowrap" }}>
                       {token.text}
                     </div>

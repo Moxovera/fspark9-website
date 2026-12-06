@@ -36,11 +36,11 @@ const PHONE_RING_INNER = (50 * 120) / 146;
 export default function HomeOpening({ content, video, quickCheck = true }: HomeOpeningProps) {
   const [first, ...rest] = content.eyebrowParts;
   const last = rest[rest.length - 1];
-  // Uzun başlık (ör. TR tek cümle) bir kademe küçük: masaüstünde 78px.
-  const long = content.headlineSentences.join(" ").length > 48;
-  const size = long
-    ? "text-[38px] min-[600px]:text-[48px] min-[900px]:text-[clamp(52px,5.417vw,78px)]"
-    : "text-[38px] min-[600px]:text-[56px] min-[900px]:text-[clamp(64px,6.667vw,96px)]";
+  // Hero v2 (2026-12-06): başlık 1440'ta en fazla iki, 375'te en fazla üç
+  // satır ve Flare kesim ("pahalıya patlamadan") hiçbir genişlikte kendi
+  // içinde kırılmıyor. Telefonda boy genişliğe bağlı (375'te ~31px), 600-900
+  // arası 48px, masaüstünde 1440'ta 61px.
+  const size = "text-[min(38px,8.2vw)] min-[600px]:text-[48px] min-[900px]:text-[clamp(40px,4.25vw,61px)]";
   const hasVideo = video.youtubeId !== "";
 
   const portrait = (
