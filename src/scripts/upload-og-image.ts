@@ -27,6 +27,7 @@
 import { createClient } from "next-sanity";
 
 import { apiVersion, dataset, projectId } from "../sanity/env";
+import { home } from "../content/home";
 
 const token = process.env.SANITY_API_WRITE_TOKEN;
 if (!token) {
@@ -56,13 +57,15 @@ async function upload(locale: "en" | "tr") {
 
 async function main() {
   const [en, tr] = [await upload("en"), await upload("tr")];
+  // Alt metni görseldeki başlık (ayna ile aynı), bölünmez boşluk düz boşluk olur.
+  const alt = (locale: "en" | "tr") => `fspark9: ${home[locale].opening.headlineSentences.join(" ").replace(/\u00A0/g, " ")}`;
   const image = (id: string, alt: string) => ({ _type: "image", asset: { _type: "reference", _ref: id }, alt });
 
   const result = await client
     .patch("siteSettings")
     .set({
-      "seo.ogImage": image(en._id, "fspark9: I’ve built two digital banks. I’ll tell you what breaks first."),
-      "seo.ogImageTr": image(tr._id, "fspark9: İki dijital banka kurdum. Önce neyin kırılacağını söylerim."),
+      "seo.ogImage": image(en._id, alt("en")),
+      "seo.ogImageTr": image(tr._id, alt("tr")),
     })
     .commit();
 
