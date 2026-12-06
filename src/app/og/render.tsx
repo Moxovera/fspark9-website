@@ -28,7 +28,7 @@ export async function renderOgImage(locale: Locale = "en") {
   // Her cümle kendi satırında ve kelime kelime sarılıyor; cutWord son
   // geçtiği yerde tek parça Flare kesim (CutHeadline ile aynı kural).
   const cutIndex = cutWord ? headlineSentences.findLastIndex((sentence) => sentence.includes(cutWord)) : -1;
-  type Token = { text: string; cut?: boolean; lead?: string };
+  type Token = { text: string; cut?: boolean; lead?: string; trail?: string };
   const lines: Token[][] = headlineSentences.map((sentence, i) => {
     const words = (text: string) => text.split(/\s+/).filter(Boolean).map((w) => ({ text: w }));
     if (i !== cutIndex) return words(sentence);
@@ -36,7 +36,14 @@ export async function renderOgImage(locale: Locale = "en") {
     // Bölünmez boşlukla bağlı önceki kelime kesimle tek parça (CutHeadline gibi).
     const glued = sentence.slice(0, at).match(/^([\s\S]*?)(\S+)\u00A0$/);
     const before = glued ? words(glued[1]) : words(sentence.slice(0, at));
-    return [...before, { text: cutWord, cut: true, lead: glued?.[2] }, ...words(sentence.slice(at + cutWord.length))];
+    // Kesimin hemen ardındaki noktalama (boşluksuz) kesime yapışık kalır.
+    const after = sentence.slice(at + cutWord.length);
+    const trail = after.match(/^(\S+)([\s\S]*)$/);
+    return [
+      ...before,
+      { text: cutWord, cut: true, lead: glued?.[2], trail: trail?.[1] },
+      ...words(trail ? trail[2] : after),
+    ];
   });
   const footer = [...eyebrowParts.slice(1), "fspark9.com"].map((p) => p.toLocaleUpperCase(locale === "tr" ? "tr-TR" : "en-GB"));
 
@@ -74,6 +81,7 @@ export async function renderOgImage(locale: Locale = "en") {
                     <svg width="24" height="66" viewBox="0 0 24 66">
                       <polygon points="0,0 24,0 0,66" fill={BRAND.flare} />
                     </svg>
+                    {token.trail && <div style={{ display: "flex", height: 62, alignItems: "center", marginLeft: -6 }}>{token.trail}</div>}
                   </div>
                 ) : (
                   <div key={ti} style={{ display: "flex", marginRight: 15, height: 62, alignItems: "center" }}>
