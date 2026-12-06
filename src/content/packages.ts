@@ -1,7 +1,8 @@
 import type { Locale, PackageContent } from "@/types/content";
 
 /**
- * İki paket (2026-12-05, paketler v2 talimatı §1.3). Site bu metni Sanity'deki
+ * İki paket (2026-12-05, paketler v2 talimatı §1.3; vaat, vurgu ve "Size
+ * kalan" metinleri v3, 2026-12-06). Site bu metni Sanity'deki
  * `package` belgelerinden okuyor (`package-rontgen`, `package-expansion`);
  * bu dosya seed-paketler-v2'nin kaynağı ve check:drift'in karşılaştırdığı
  * ayna. Sıra `order`. Advisory kart değil, kartların altındaki şerit
@@ -14,7 +15,8 @@ export const packages: Record<Locale, PackageContent[]> = {
       slug: "rontgen",
       label: "01 · DIAGNOSIS",
       name: "Röntgen",
-      promise: "We show you where you're losing and what to fix first.",
+      promise: "See again what you look at every day.",
+      promiseHighlight: "See again",
       audience: "Fintechs, banks and companies offering a financial product",
       items: [
         { boldPart: "Market and competitors:", text: "who is leaving you behind, and why" },
@@ -26,7 +28,7 @@ export const packages: Record<Locale, PackageContent[]> = {
       ],
       extraNote:
         "Not live yet? We look at your build plan and partner choice. Want to offer payments, cards or credit to your customers? That's covered here too.",
-      outcome: "Not guesswork, an order. You know what to do first.",
+      outcome: "You spot where customers get stuck before they do.",
       ctaLabel: "Talk to us about Röntgen",
       secondaryCtaLabel: "Free Pre-Röntgen",
       theme: "light",
@@ -37,7 +39,8 @@ export const packages: Record<Locale, PackageContent[]> = {
       slug: "expansion",
       label: "02 · ENTERING EUROPE",
       name: "Expansion",
-      promise: "Don't waste your first year in Europe.",
+      promise: "Don't look like a foreign company in Europe. Look like a local player.",
+      promiseHighlight: "local player",
       audience: "Fintechs and banks expanding into Europe",
       items: [
         {
@@ -49,7 +52,7 @@ export const packages: Record<Locale, PackageContent[]> = {
       ],
       extraNote:
         "We've walked this corridor three times: we built insha from zero in Berlin, took RUUT into the UK, and worked on the international expansion of Paycell and Financell.",
-      outcome: "Months not wasted. Money not spent on the wrong partner or the wrong channel.",
+      outcome: "Customers there see a brand they know, not a stranger.",
       ctaLabel: "Talk to us about Expansion",
       theme: "flare",
       icon: "route",
@@ -61,7 +64,8 @@ export const packages: Record<Locale, PackageContent[]> = {
       slug: "rontgen",
       label: "01 · BAKIŞ",
       name: "Röntgen",
-      promise: "Nerede kaybettiğinizi ve önce neyi düzelteceğinizi gösteriyoruz.",
+      promise: "Her gün baktığınız şeyi yeniden görün.",
+      promiseHighlight: "yeniden görün",
       audience: "Fintech'ler, bankalar ve finansal ürün sunan şirketler",
       items: [
         { boldPart: "Pazar ve rakipler:", text: "sizi kim, neden geride bırakıyor" },
@@ -73,7 +77,7 @@ export const packages: Record<Locale, PackageContent[]> = {
       ],
       extraNote:
         "Henüz canlıda değilseniz kurulum planınıza ve partner seçiminize bakıyoruz. Müşterinize ödeme, kart ya da kredi eklemek istiyorsanız o da burada.",
-      outcome: "Tahmin değil, sıra. Önce neyi yapacağınızı bilirsiniz.",
+      outcome: "Müşterinin takıldığı yeri ondan önce siz fark edersiniz.",
       ctaLabel: "Röntgen için görüşelim",
       secondaryCtaLabel: "Ücretsiz Ön Röntgen",
       theme: "light",
@@ -84,7 +88,8 @@ export const packages: Record<Locale, PackageContent[]> = {
       slug: "expansion",
       label: "02 · AVRUPA'YA AÇILIŞ",
       name: "Expansion",
-      promise: "Avrupa'daki ilk yılınızı boşa harcamayın.",
+      promise: "Avrupa'da yabancı şirket gibi değil, yerel bir oyuncu gibi görünün.",
+      promiseHighlight: "yerel bir oyuncu",
       audience: "Avrupa'ya açılmak isteyen fintech'ler ve bankalar",
       items: [
         {
@@ -96,7 +101,7 @@ export const packages: Record<Locale, PackageContent[]> = {
       ],
       extraNote:
         "Bu koridoru üç kez yürüdük: insha'yı Berlin'de sıfırdan kurduk, RUUT'un İngiltere girişini yaptık, Paycell ve Financell'in yurt dışı açılımında çalıştık.",
-      outcome: "Boşa geçmeyen aylar. Yanlış partnere, yanlış kanala gitmeyen para.",
+      outcome: "Yeni pazarda müşteri size sıradan bir yabancı gibi değil, tanıdığı bir marka gibi bakar.",
       ctaLabel: "Expansion için görüşelim",
       theme: "flare",
       icon: "route",

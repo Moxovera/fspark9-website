@@ -61,6 +61,7 @@ export function packageDocs(): (SanityDocumentStub & { _id: string })[] {
       label: ls(e.label, t.label),
       name: ls(e.name, t.name),
       promise: ls(e.promise, t.promise),
+      ...optional("promiseHighlight", e.promiseHighlight, t.promiseHighlight, ls),
       audience: ls(e.audience, t.audience),
       items: zip(e.items, t.items, (ei, ti) => ({
         _type: "packageItem",

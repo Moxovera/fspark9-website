@@ -184,7 +184,7 @@ export const HOME_PAGE_QUERY = defineQuery(`*[_type == "homePage" && _id == "hom
 
 // Ana sayfa 01 · Paketler kartları (sıraya göre).
 export const PACKAGES_QUERY = defineQuery(`*[_type == "package"] | order(order asc){
-  order, slug, label, name, promise, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, secondaryCtaLabel, theme, icon
+  order, slug, label, name, promise, promiseHighlight, audience, items[]{ boldPart, text }, extraNote, outcome, ctaLabel, secondaryCtaLabel, theme, icon
 }`);
 
 // Ana sayfa Spark kartları: bütün yayınlar (format fark etmez) yayın tarihine
@@ -230,6 +230,7 @@ export async function getHome(): Promise<Record<Locale, HomeContent>> {
       label: p.label ?? "",
       name: p.name ?? "",
       promise: p.promise ?? "",
+      ...(p.promiseHighlight ? { promiseHighlight: p.promiseHighlight } : {}),
       audience: p.audience ?? "",
       items: (p.items ?? []).map((item) => ({ ...(item.boldPart ? { boldPart: item.boldPart } : {}), text: item.text ?? "" })),
       ...(p.extraNote ? { extraNote: p.extraNote } : {}),

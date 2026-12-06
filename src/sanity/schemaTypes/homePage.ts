@@ -61,7 +61,7 @@ export default defineType({
     ls("packagesTitle", "Heading", { group: "packages" }),
     lt("packagesNote", "Note (right side)", { group: "packages" }),
     ls("packagesAudienceLabel", "Card prefix: who it's for", { group: "packages", description: "Ör. Kime:" }),
-    ls("packagesOutcomeLabel", "Card prefix: what you keep", { group: "packages", description: "Ör. Size kalan:" }),
+    ls("packagesOutcomeLabel", "Card label: what you keep", { group: "packages", description: "Kartın altındaki bloğun mono etiketi, ör. SİZE KALAN." }),
     ls("retainerLabel", "Advisory strip: mono label", { group: "packages", description: "Kartların altındaki şerit. Ör. AYRICA · AYLIK RETAINER" }),
     ls("retainerTitle", "Advisory strip: bold name", { group: "packages", description: "Paragrafın başında kalın, sonuna iki nokta eklenir. Ör. Advisory" }),
     lt("retainerText", "Advisory strip: text", { group: "packages", description: "Ad ve iki nokta olmadan kalan metin." }),

@@ -1,9 +1,11 @@
 import { defineArrayMember, defineField, defineType } from "sanity";
 import { ls, lt, str } from "./fields";
 
+type Localized = { en?: string; tr?: string };
+
 // Ana sayfanın 01 · Paketler bölümündeki iki kart (Röntgen, Expansion; v2
 // 2026-12-05). Sabit kimlikler: package-rontgen, package-expansion. Bölüm
-// başlığı, "Kime:" ve "Size kalan:" ön ekleri ve kartların altındaki Advisory
+// başlığı, "Kime:" ön eki, "SİZE KALAN" etiketi ve kartların altındaki Advisory
 // şeridi Home belgesinde (Packages sekmesi).
 
 export default defineType({
@@ -21,7 +23,22 @@ export default defineType({
     str("slug", "Slug", { required: true, description: "rontgen ya da expansion." }),
     ls("label", "Mono label", { description: "Ör. 01 · BAKIŞ" }),
     ls("name", "Name"),
-    ls("promise", "Promise"),
+    ls("promise", "Promise", { description: "Kartın başlığı." }),
+    defineField({
+      name: "promiseHighlight",
+      title: "Promise highlight (optional)",
+      type: "localeString",
+      description: "Vaat metninin içinden birebir alınmış, vurgulanacak kısım.",
+      validation: (r) =>
+        r
+          .custom((value, context) => {
+            const v = value as Localized | undefined;
+            const promise = (context.document as { promise?: Localized } | undefined)?.promise;
+            const missing = (["tr", "en"] as const).filter((l) => v?.[l] && !(promise?.[l] ?? "").includes(v[l] as string));
+            return missing.length ? `Vaat metninde birebir geçmiyor (${missing.join(", ").toUpperCase()}); vurgu uygulanmaz.` : true;
+          })
+          .warning(),
+    }),
     ls("audience", "Who it's for", { description: "\"Kime:\" ön eki olmadan." }),
     defineField({
       name: "items",
@@ -43,7 +60,7 @@ export default defineType({
       ],
     }),
     lt("extraNote", "Extra note (optional)"),
-    lt("outcome", "What you keep", { description: "\"Size kalan:\" ön eki olmadan." }),
+    lt("outcome", "What you keep", { description: "Kartın altındaki bloğun metni, \"Size kalan\" ön eki olmadan (etiket Home'da)." }),
     ls("ctaLabel", "Button", { description: "Randevu penceresini açar." }),
     ls("secondaryCtaLabel", "Second option (optional)", { description: "Butonun altında metin bağlantısı, Ücretsiz Ön Kontrol penceresini açar. Boşsa yok." }),
     defineField({
