@@ -19,6 +19,7 @@ const H2 =
  * translateY'si sticky olmayan bu bölümde sorun değil.
  */
 export default function Packages({ content }: PackagesSectionProps) {
+  const reserveSecondary = content.items.some((pkg) => pkg.secondaryCtaLabel);
   return (
     <section id={PACKAGES_ID} className="scroll-mt-16 bg-paper px-5 pt-16 pb-20 min-[900px]:scroll-mt-[84px] min-[900px]:px-8 min-[900px]:pt-[136px] min-[900px]:pb-[136px] min-[1280px]:px-16">
       <Reveal className="flex flex-col gap-10 min-[900px]:gap-[52px]">
@@ -32,7 +33,7 @@ export default function Packages({ content }: PackagesSectionProps) {
         <div className="flex flex-col gap-7 pr-[10px]">
           <div className="grid grid-cols-1 items-stretch gap-7 min-[768px]:grid-cols-2">
             {content.items.map((pkg) => (
-              <PackageCard key={pkg.slug} pkg={pkg} audienceLabel={content.audienceLabel} outcomeLabel={content.outcomeLabel} />
+              <PackageCard key={pkg.slug} pkg={pkg} audienceLabel={content.audienceLabel} outcomeLabel={content.outcomeLabel} reserveSecondary={reserveSecondary} />
             ))}
           </div>
           <PackageRetainer content={content.retainer} />

@@ -930,6 +930,16 @@ html:not(.js) .video-only { display: none; }
    buton üzerine gelince sol üste kayar ve düz Ink gölge alır. Hareket
    azaltmada ikisi de yok. Advisory şeridinin (PackageRetainer) hareketi yok;
    bağlantısının alt çizgisi üzerine gelince Flare olur. ── */
+/* Paket kartı vaat vurgusu (paketler v3 §2.2): fosforlu kalem, satır kırılınca iki satıra bölünür. */
+.pkg-mark {
+  color: inherit;
+  padding: 0 0.08em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background: linear-gradient(transparent 58%, var(--pkg-mark) 58%, var(--pkg-mark) 92%, transparent 92%);
+}
+.pkg-mark-light { --pkg-mark: var(--flare); }
+.pkg-mark-flare { --pkg-mark: color-mix(in srgb, var(--white) 70%, transparent); }
 .pkg-card { transition: transform 0.2s var(--ease-brand); }
 .pkg-card:hover { transform: translateY(-6px); }
 .pkg-btn { transition: transform 0.15s var(--ease-brand), box-shadow 0.15s var(--ease-brand); }

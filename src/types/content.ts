@@ -4282,12 +4282,15 @@ export interface PackageContent {
   /** Mono etiket, ör. "01 · BAKIŞ". */
   label: string
   name: string
+  /** Vaat: kartın başlığı (h3, v3 2026-12-06). */
   promise: string
+  /** Vaatin içinden birebir alınmış, fosforlu kalemle vurgulanan kısım (yoksa vurgu yok). */
+  promiseHighlight?: string
   /** "Kime" satırının metni (ön ek homePage'de). */
   audience: string
   items: PackageItem[]
   extraNote?: string
-  /** "Size kalan" kutusunun metni (ön ek homePage'de). */
+  /** "Size kalan" bloğunun metni (etiketi homePage'de). */
   outcome: string
   ctaLabel: string
   /** Butonun altındaki ikinci seçenek: Ön Kontrol penceresini açan metin bağlantısı (varsa). */
@@ -4302,7 +4305,7 @@ export interface PackagesSectionContent {
   note: string
   /** "Kime:" */
   audienceLabel: string
-  /** "Size kalan:" */
+  /** "Size kalan" bloğunun mono etiketi ("SİZE KALAN"). */
   outcomeLabel: string
   items: PackageContent[]
   /** Kartların altındaki Advisory şeridi (aylık retainer). */
@@ -4332,6 +4335,8 @@ export interface PackageCardProps {
   pkg: PackageContent
   audienceLabel: string
   outcomeLabel: string
+  /** Başka bir kartta ikinci seçenek varsa bu kart da yerini boş tutar (768px+), "Size kalan" blokları aynı hizada kalır. */
+  reserveSecondary?: boolean
 }
 
 export interface PackageIconProps {

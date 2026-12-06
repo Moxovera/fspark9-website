@@ -47,7 +47,7 @@ export const home: Record<Locale, HomeContent> = {
       title: "Two packages. Pick the one you need.",
       note: "No prices here. We talk first, then send you the path that fits, in writing.",
       audienceLabel: "Who it's for:",
-      outcomeLabel: "What you keep:",
+      outcomeLabel: "WHAT YOU KEEP",
       items: packages.en,
       retainer: {
         label: "ALSO · MONTHLY RETAINER",
@@ -189,7 +189,7 @@ export const home: Record<Locale, HomeContent> = {
       title: "İki paket. Hangisine ihtiyacınız varsa.",
       note: "Fiyat sitede yok. Önce konuşuyoruz, sonra size uyan yolu yazıyla gönderiyoruz.",
       audienceLabel: "Kime:",
-      outcomeLabel: "Size kalan:",
+      outcomeLabel: "SİZE KALAN",
       items: packages.tr,
       retainer: {
         label: "AYRICA · AYLIK RETAINER",
