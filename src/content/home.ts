@@ -169,7 +169,7 @@ export const home: Record<Locale, HomeContent> = {
     opening: {
       eyebrowParts: ["fspark9", "Fintech ve dijital bankacılık danışmanlığı"],
       headlineSentences: ["Hatayı pahalıya patlamadan görün."],
-      highlightWord: "pahalıya patlamadan",
+      highlightWord: "pahalıya",
       intro:
         "Sözleşme imzalanmadan, ürün canlıya çıkmadan, para harcanmadan. Bu hataları biz de yaptık, siz yapmayın diye buradayız.",
       primaryCtaLabel: "Ücretsiz Ön Röntgen",

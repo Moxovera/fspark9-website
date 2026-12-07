@@ -38,9 +38,8 @@ export default function HomeOpening({ content, video, quickCheck = true }: HomeO
   const last = rest[rest.length - 1];
   // Hero v2 (2026-12-06): başlık 1280 ve üstünde en fazla iki, 375'te en
   // fazla üç satır; Flare kesim hiçbir genişlikte kendi içinde kırılmıyor.
-  // Boy kesimin genişliğine bağlı: kısa kesim ("expensive") 1440'ta 73px,
-  // telefonda 38px; uzun kesim ("pahalıya patlamadan", 12 harften uzun) tek
-  // parça olduğu için küçük kalır: 1440'ta 61px, 375'te ~31px.
+  // Kısa kesim ("expensive", "pahalıya") 1440'ta 73px, telefonda 38px. Kesim
+  // 12 harften uzunsa tek parça olduğu için bir kademe küçük (1440'ta 61px).
   const wideCut = content.highlightWord.length > 12;
   const size = wideCut
     ? "text-[min(38px,8.2vw)] min-[600px]:text-[48px] min-[900px]:text-[clamp(40px,4.25vw,61px)]"
