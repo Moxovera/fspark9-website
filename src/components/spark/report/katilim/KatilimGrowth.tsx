@@ -5,20 +5,20 @@ import Psd3Text from "@/components/spark/report/psd3/Psd3Text";
 import { useInView } from "@/hooks/useReveal";
 import type { KatilimGrowthProps } from "@/types/content";
 
-// viewBox 640 × 300. Yatay eksen zaman (2024 sonundan ay olarak), dikey 0 ile 5 trilyon TL.
+// viewBox 640 × 300. Yatay eksen zaman (2024 sonundan ay olarak), dikey 0 ile 6 trilyon TL.
 const L = 24;
 const W = 560;
 const T = 34;
 const H = 220;
-const MONTHS = [0, 12, 15, 18];
-const X = (i: number) => L + (MONTHS[i] / 18) * W;
-const Y = (v: number) => T + H - (v / 5) * H;
+const MONTHS = [0, 12, 15, 21];
+const X = (i: number) => L + (MONTHS[i] / 21) * W;
+const Y = (v: number) => T + H - (v / 6) * H;
 
 type Series = "assets" | "collected" | "lent";
 
 /**
  * 02 Büyüme grafiği: kalın aktif çizgisi, altında ince toplanan ve
- * kullandırılan fon çizgileri (Haziran'da değer yok, ince çizgiler
+ * kullandırılan fon çizgileri (Eylül'de değer yok, ince çizgiler
  * Mart'ta biter). Çizgiler ilk görünüşte soldan sağa bir kez çizilir.
  * Noktaya ya da alttaki dönem düğmesine dokununca o dönemin değerleri ve
  * faal banka sayısı görünür.
@@ -49,11 +49,11 @@ export default function KatilimGrowth({ photo, template }: KatilimGrowthProps) {
         <div ref={ref} data-wait={seen ? undefined : ""} className="border-t-2 border-ink bg-white p-2.5">
           <svg viewBox="0 0 640 300" role="group" aria-label={series.assets} className="block h-auto w-full">
             <g aria-hidden="true">
-              {[0, 1, 2, 3, 4, 5].map((v) => (
+              {[0, 1, 2, 3, 4, 5, 6].map((v) => (
                 <line key={v} x1={L} y1={Y(v)} x2={L + W} y2={Y(v)} strokeWidth={v === 0 ? 2 : 1} className={v === 0 ? "stroke-ink" : "stroke-rule"} />
               ))}
               {points.map((pt, i) => (
-                <text key={pt.period} x={X(i)} y={T + H + 22} textAnchor={i === 0 ? "start" : i >= 2 ? "end" : "middle"} className="fill-stone font-mono text-[11px] max-[559px]:hidden">
+                <text key={pt.period} x={X(i)} y={T + H + 22} textAnchor={i === 0 ? "start" : "end"} className="fill-stone font-mono text-[11px] max-[559px]:hidden">
                   {pt.period}
                 </text>
               ))}
@@ -65,7 +65,7 @@ export default function KatilimGrowth({ photo, template }: KatilimGrowthProps) {
               <g key={pt.period} aria-hidden="true" className="kat-dot" style={{ ["--i" as string]: i }}>
                 {pt.collected !== undefined && <circle cx={X(i)} cy={Y(pt.collected)} r={4} className="fill-white stroke-ink" strokeWidth={1.75} />}
                 {pt.lent !== undefined && <circle cx={X(i)} cy={Y(pt.lent)} r={4} className="fill-white stroke-stone" strokeWidth={1.75} />}
-                {(i === 0 || i === points.length - 1) && <text x={X(i)} y={Y(pt.assets) - 16} textAnchor={i === 0 ? "start" : i === points.length - 1 ? "end" : "middle"} className="fill-ink font-sans text-[13px] font-bold max-[559px]:hidden">
+                {(i === 0 || i === points.length - 1) && <text x={X(i)} y={Y(pt.assets) - (i === 0 ? 22 : 16)} textAnchor={i === 0 ? "start" : i === points.length - 1 ? "end" : "middle"} className="fill-ink font-sans text-[13px] font-bold max-[559px]:hidden">
                   {pt.assetsText}
                 </text>}
               </g>

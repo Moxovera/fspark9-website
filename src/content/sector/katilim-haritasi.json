@@ -24,15 +24,15 @@
       "sub": "Same shelf, different backbone. Profit share accounts, gold accounts, home finance, a mobile app. Every bank has them. This map sorts the banks by what stands behind them, not by what they sell.",
       "figures": [
         {
-          "value": "TRY 4.92tn",
-          "to": 4.92,
+          "value": "TRY 5.46tn",
+          "to": 5.46,
           "decimals": 2,
           "template": "TRY {n}tn",
-          "label": "Total assets of participation banks, 30 June 2026. [1]"
+          "label": "Total assets of participation banks, 30 September 2026. [1]"
         },
         {
-          "value": "9.3%",
-          "to": 9.3,
+          "value": "9.6%",
+          "to": 9.6,
           "decimals": 1,
           "template": "{n}%",
           "label": "Share of Turkish banking. Below the 15 percent target set for 2025. [1] [5]"
@@ -61,7 +61,7 @@
       },
       "items": [
         {
-          "text": "**The sector is growing, but behind target.** Participation banks reached TRY 4.92 trillion in assets in the first half of 2026, a 9.3 percent share of banking. The 15 percent target set for 2025 was missed. [1] [5]"
+          "text": "**The sector is growing, but behind target.** Participation banks reached TRY 5.46 trillion in assets in the first nine months of 2026, a 9.6 percent share of banking. The 15 percent target set for 2025 was missed. [1] [5]"
         },
         {
           "text": "**The table is getting crowded.** There were 9 operating participation banks at the end of 2024. Today 11 are operating, and Fuzul, Dost and Halk Katılım are still being set up. [3] [4] [14]"
@@ -85,12 +85,12 @@
     "map": {
       "intro": "Each circle is a bank. The bigger the circle, the bigger its balance sheet. Further right means bigger, higher up means more profit for its size. Tap a circle.",
       "axisX": "Total assets, TRY billion (log scale)",
-      "axisY": "Six month net profit / assets",
+      "axisY": "Nine month net profit / assets",
       "columns": {
         "bank": "Bank",
         "assets": "Assets (TRY billion)",
         "ratio": "Profit/assets",
-        "profit": "First half net profit (TRY million)",
+        "profit": "Nine month net profit (TRY million)",
         "cluster": "Cluster",
         "owner": "Owner type"
       },
@@ -104,11 +104,11 @@
         {
           "key": "kuveyt",
           "name": "Kuveyt Türk",
-          "assets": 1472,
-          "ratio": 1.62,
-          "assetsText": "1,472",
-          "ratioText": "1.62%",
-          "profitText": "23,775",
+          "assets": 1625,
+          "ratio": 2.11,
+          "assetsText": "1,625",
+          "ratioText": "2.11%",
+          "profitText": "34,275",
           "cluster": "trust",
           "owner": "foreign",
           "line": "61 percent of its deposits sit in current accounts, so it pays no profit share on most of its funding. [18]"
@@ -116,11 +116,11 @@
         {
           "key": "vakif",
           "name": "Vakıf Katılım",
-          "assets": 922.4,
-          "ratio": 0.56,
-          "assetsText": "922.4",
-          "ratioText": "0.56%",
-          "profitText": "5,189",
+          "assets": 1081.1,
+          "ratio": 0.68,
+          "assetsText": "1,081.1",
+          "ratioText": "0.68%",
+          "profitText": "7,391",
           "cluster": "state",
           "owner": "state",
           "line": "One of the three banks in the state merger. [7]"
@@ -128,11 +128,11 @@
         {
           "key": "ziraat",
           "name": "Ziraat Katılım",
-          "assets": 885,
-          "ratio": 0.35,
-          "assetsText": "885",
-          "ratioText": "0.35%",
-          "profitText": "3,120",
+          "assets": 972,
+          "ratio": 0.37,
+          "assetsText": "972",
+          "ratioText": "0.37%",
+          "profitText": "3,616",
           "cluster": "state",
           "owner": "state",
           "line": "Its shares moved to the Türkiye Wealth Fund in November 2026. [9]"
@@ -140,79 +140,79 @@
         {
           "key": "albaraka",
           "name": "Albaraka Türk",
-          "assets": 534,
-          "ratio": 0.58,
-          "assetsText": "534",
-          "ratioText": "0.58%",
-          "profitText": "3,087",
+          "assets": 581,
+          "ratio": 0.73,
+          "assetsText": "581",
+          "ratioText": "0.73%",
+          "profitText": "4,250",
           "cluster": "trust",
           "owner": "foreign",
-          "line": "Growing, but profit is under pressure. About 20 percent of its reported first half profit came from reversing old provisions. [20]"
+          "line": "Growing, but profit is under pressure. About 19 percent of its reported nine month profit came from reversing old provisions. [20]"
         },
         {
           "key": "emlak",
           "name": "Emlak Katılım",
-          "assets": 436,
-          "ratio": 1.92,
-          "assetsText": "436",
-          "ratioText": "1.92%",
-          "profitText": "8,900",
+          "assets": 502,
+          "ratio": 2.59,
+          "assetsText": "502",
+          "ratioText": "2.59%",
+          "profitText": "13,021",
           "cluster": "state",
           "owner": "state",
           "line": "The bank that stands out for its housing and real estate identity. It completed its takeover of Katılımevim, Birevim and İktisat Katılım in November 2026. [15] [69]",
-          "note": "Emlak Katılım's profit is from the bank's own release. The ratio uses the TRY 464 billion of assets the bank reported. [12]"
+          "note": "Emlak Katılım's profit is from the bank's own release. The ratio uses the TRY 502 billion of assets the bank reported. [12]"
         },
         {
           "key": "tfkb",
           "name": "Türkiye Finans",
-          "assets": 436,
-          "ratio": 1.05,
-          "assetsText": "436",
-          "ratioText": "1.05%",
-          "profitText": "4,578",
+          "assets": 457,
+          "ratio": 1.39,
+          "assetsText": "457",
+          "ratioText": "1.39%",
+          "profitText": "6,335",
           "cluster": "trust",
           "owner": "foreign",
-          "line": "Closed 68 branches in 2025 and grew first half 2026 profit by 230 percent. [21] [1]"
+          "line": "Closed 68 branches in 2025 and grew nine month 2026 profit by 124 percent. [21] [1]"
         },
         {
           "key": "dunya",
           "name": "Dünya Katılım",
-          "assets": 119,
-          "ratio": 2.58,
-          "assetsText": "119",
-          "ratioText": "2.58%",
-          "profitText": "3,074",
+          "assets": 144,
+          "ratio": 2.81,
+          "assetsText": "144",
+          "ratioText": "2.81%",
+          "profitText": "4,047",
           "cluster": "group",
           "owner": "local",
-          "line": "A twelfth the size of Kuveyt Türk, yet the most profitable bank for its size. A gold refinery stands behind it. [1] [39]"
+          "line": "An eleventh the size of Kuveyt Türk, yet the most profitable bank for its size. A gold refinery stands behind it. [1] [39]"
         },
         {
           "key": "hayat",
           "name": "Hayat Finans",
           "assets": 40,
-          "ratio": 0.22,
+          "ratio": 0.36,
           "assetsText": "40",
-          "ratioText": "0.22%",
-          "profitText": "90",
+          "ratioText": "0.36%",
+          "profitText": "142",
           "cluster": "app",
           "owner": "local",
-          "line": "Born digital, no branches. Grew its assets by 58 percent in the first half. [43]"
+          "line": "Born digital, no branches. Grew its assets by 58 percent in the first nine months. [43]"
         },
         {
           "key": "tom",
           "name": "TOM Katılım",
-          "assets": 30,
-          "ratio": -2.98,
-          "assetsText": "30",
-          "ratioText": "-2.98%",
-          "profitText": "-895",
+          "assets": 36,
+          "ratio": -3.37,
+          "assetsText": "36",
+          "ratioText": "-3.37%",
+          "profitText": "-1,222",
           "cluster": "group",
           "owner": "local",
-          "line": "Its branch is the supermarket till. It lost TRY 895 million in the first half. [1] [31]"
+          "line": "Its branch is the supermarket till. It lost TRY 1,222 million in the first nine months. [1] [31]"
         }
       ],
       "strips": [
-        "Not in this comparison: Adil Katılım and Halk Katılım (about TRY 46 billion of assets combined [1]), İktisat Katılım.",
+        "Not in this comparison: Adil Katılım and Halk Katılım (about TRY 23 billion of assets combined [1]), İktisat Katılım.",
         "About to take a seat: Fuzul Katılım (TRY 13.2 billion of founding capital [26]), Dost Katılım (TRY 10 billion [34]), Halk Katılım (TRY 11.5 billion [46])."
       ],
       "owner": {
@@ -268,19 +268,19 @@
       "merge": {
         "button": "After the merger",
         "name": "Merged state bank",
-        "assets": 1807.4,
-        "ratio": 0.46,
-        "assetsText": "1,807.4",
-        "ratioText": "0.46%",
-        "text": "On June figures the merged bank would be larger than Kuveyt Türk, with 36.7 percent of the sector. Add Emlak Katılım and the state's share passes 45 percent. Halk Katılım is not included. [1] [10]"
+        "assets": 2053,
+        "ratio": 0.54,
+        "assetsText": "2,053",
+        "ratioText": "0.54%",
+        "text": "On September figures the merged bank would be larger than Kuveyt Türk, with 37.6 percent of the sector. Add Emlak Katılım and the state's share passes 45 percent. Halk Katılım is not included. [1] [10]"
       }
     },
     "photo": {
       "head": {
         "index": "02",
         "label": "The sector in one picture",
-        "title": "Nearly double in two years.",
-        "lede": "Participation banks have almost doubled their assets since the end of 2024. But they still lend out less than they take in."
+        "title": "Double in two years.",
+        "lede": "Participation banks have doubled their assets since the end of 2024. But they still lend out less than they take in."
       },
       "series": {
         "assets": "Assets",
@@ -323,13 +323,13 @@
           "refs": "[3]"
         },
         {
-          "period": "June 2026",
-          "assets": 4.92,
-          "assetsText": "TRY 4.92tn",
+          "period": "September 2026",
+          "assets": 5.46,
+          "assetsText": "TRY 5.46tn",
           "refs": "[1]"
         }
       ],
-      "chartNote": "The June figure is the sum of bank balance sheets, the others come from the participation banks' association. They should not be compared one to one.",
+      "chartNote": "The September figure is from the banking regulator's monthly bulletin, the others come from the participation banks' association. They should not be compared one to one.",
       "figures": [
         {
           "value": "19.9m",
@@ -341,7 +341,7 @@
         },
         {
           "value": "11% · 9%",
-          "label": "Market share in funds collected and funds lent, March 2026. [3]"
+          "label": "Market share in funds collected and funds lent, September 2026. [1]"
         }
       ],
       "reading": "Lending out less than you collect looks like spare liquidity at first. But participation banking is meant to finance production, not consumption. Building a credit machine that pushes spending runs against that principle. The winner will not be whoever lends fastest, but whoever turns funds into good quality financing for real production.",
@@ -517,18 +517,18 @@
           "banks": [
             {
               "name": "Kuveyt Türk",
-              "text": "452 branches, 6,432 staff. 61 percent of deposits in current accounts, 40 percent average return on equity. Owned by Kuwait Finance House (57.81 percent) and the Directorate General of Foundations (24.49 percent).",
+              "text": "452 branches, 6,557 staff. 61 percent of deposits in current accounts, 37 percent average return on equity. Owned by Kuwait Finance House (57.81 percent) and the Directorate General of Foundations (24.49 percent).",
               "refs": "[22] [18] [19]"
             },
             {
               "name": "Türkiye Finans",
-              "text": "224 branches. Closed 68 branches in 2025. In the first half of 2026 it grew profit share accounts by 37 percent and profit by 230 percent.",
+              "text": "224 branches. Closed 68 branches in 2025. In the first nine months of 2026 it grew profit share accounts by 36 percent and profit by 124 percent.",
               "refs": "[23] [21]"
             },
             {
               "name": "Albaraka Türk",
-              "text": "Growing, but profit is melting. In the first half of 2026 consolidated profit fell 59 percent and staff costs rose 48.7 percent.",
-              "refs": "[20]"
+              "text": "Growing, but profit is melting. In the first nine months of 2026 consolidated profit fell 48 percent and staff costs rose 46 percent.",
+              "refs": "[20] [62] [63]"
             }
           ],
           "reading": "Kuveyt Türk's customers genuinely believe in participation banking. They are wary of profit share and keep their money in current accounts. A new bank needs years to reach a funding cost anywhere near that. Türkiye Finans shows that branch count is no longer the only measure of growth."
@@ -540,17 +540,17 @@
           "banks": [
             {
               "name": "Ziraat Katılım",
-              "text": "233 branches. 190 of its 215 domestic branches are retail. Opened the most branches in 2025.",
-              "refs": "[6] [24] [21]"
+              "text": "237 branches. 190 of its 215 domestic branches are retail. Opened the most branches in 2025.",
+              "refs": "[22] [24] [21]"
             },
             {
               "name": "Vakıf Katılım",
-              "text": "220 branches. TRY 661.6 billion of cash and non cash financing for production, investment and jobs.",
-              "refs": "[6] [25]"
+              "text": "220 branches. TRY 729.2 billion of cash and non cash financing for production, investment and jobs.",
+              "refs": "[22] [25]"
             },
             {
               "name": "Emlak Katılım",
-              "text": "Housing and real estate identity. 48.7 percent return on equity in the first half. Owns a savings finance company, and completed its takeover of Katılımevim, Birevim and İktisat Katılım in November 2026.",
+              "text": "Housing and real estate identity. 45.1 percent return on equity in the first nine months. Owns a savings finance company, and completed its takeover of Katılımevim, Birevim and İktisat Katılım in November 2026.",
               "refs": "[12] [13] [15] [69]"
             },
             {
@@ -733,9 +733,9 @@
         },
         {
           "area": "Branches",
-          "state": "1,506 branches at the end of 2025.",
+          "state": "1,514 branches at the end of September 2026.",
           "why": "What a branch is for matters more than how many there are.",
-          "refs": "[2]"
+          "refs": "[22]"
         }
       ],
       "hardTitle": "Where competition gets hard",
@@ -745,7 +745,7 @@
           "refs": "[18] [47]"
         },
         {
-          "text": "**Cost inflation.** Staff costs at Albaraka rose 48.7 percent. A branch heavy model is expensive.",
+          "text": "**Cost inflation.** Staff costs at Albaraka rose 46 percent. A branch heavy model is expensive.",
           "refs": "[20]"
         },
         {
@@ -791,11 +791,11 @@
           "label": "235,496 of the 1,223,991 homes sold in the first ten months of 2026 were mortgaged. [49]"
         },
         {
-          "value": "1.549m",
-          "to": 1.549,
+          "value": "1.764m",
+          "to": 1.764,
           "decimals": 3,
           "template": "{n}m",
-          "label": "Savings finance customers in June 2026. Active customers numbered 140,000 at the end of 2020. [50] [29]"
+          "label": "Savings finance customers in September 2026. Active customers numbered 140,000 at the end of 2020. [50] [29]"
         }
       ],
       "savings": {
@@ -803,26 +803,26 @@
         "rows": [
           {
             "label": "Assets",
-            "value": "TRY 501bn, up 188 percent in a year"
+            "value": "TRY 527bn, up 121 percent in a year"
           },
           {
             "label": "Receivables",
-            "value": "TRY 257bn"
+            "value": "TRY 325bn"
           },
           {
             "label": "Branches",
-            "value": "891"
+            "value": "899"
           },
           {
             "label": "Staff",
-            "value": "12,801"
+            "value": "15,218"
           },
           {
-            "label": "First half volume",
-            "value": "TRY 832bn, up 107 percent in a year"
+            "label": "Nine month volume",
+            "value": "TRY 1.399tn, up 91 percent in a year"
           }
         ],
-        "foot": "June 2026. [50]",
+        "foot": "September 2026. [50]",
         "text": "Under the regulator's August 2026 rules, the cap on home contracts rose from TRY 6.27 million to TRY 12.5 million from 1 October 2026. The pooled money is held in participation bank accounts, Treasury sukuk or certain funds. In other words, savings finance money flows naturally into participation banks. [51]"
       },
       "bridge": {
@@ -1051,8 +1051,8 @@
         },
         {
           "title": "What branches are for",
-          "today": "There are 1,506 branches, some closing and some opening.",
-          "refs": "[2] [21]",
+          "today": "There are 1,514 branches, some closing and some opening.",
+          "refs": "[22] [21]",
           "gap": "A model that runs branches as sales and advice points rather than classic bank cost centres is not widespread.",
           "edge": "Trust and scale"
         }
@@ -1094,8 +1094,12 @@
         {
           "parts": [
             {
-              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kar rakamlarının karşılaştırılması, 30 Haziran 2026.",
-              "href": "https://bankadunyasi.com/katilim-bankalarinin-aktif-buyukluk-ve-kar-rakamlarinin-karsilastirilmasi-30-haziran-2026/"
+              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kâr rakamları, 30 Eylül 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalari-buyukluk-kar-30-eylul-2026/"
+            },
+            {
+              "label": "BDDK, Aylık Bankacılık Sektörü Verileri, Eylül 2026.",
+              "href": "https://www.bddk.org.tr/BultenAylik"
             }
           ]
         },
@@ -1190,8 +1194,8 @@
         {
           "parts": [
             {
-              "label": "Bloomberg HT, Emlak Katılım'dan ilk yarıda 8,9 milyar TL net kâr.",
-              "href": "https://www.bloomberght.com/emlak-katilimdan-yilin-ilk-yarisinda-8-9-milyar-tl-net-kr-3785098"
+              "label": "Ekonomi Gazetesi, Emlak Katılım'dan 9 ayda 13 milyar lira net kâr.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/emlak-katilimdan-9-ayda-13-milyar-lira-net-kar-92211"
             }
           ]
         },
@@ -1242,8 +1246,8 @@
         {
           "parts": [
             {
-              "label": "Patron Rehberi, Kuveyt Türk katılım finansında liderliği pekiştirdi, Ağustos 2026.",
-              "href": "https://www.patronrehberi.com/finans/44451/kuveyt-turk-katilim-finansinda-liderligi-pekistirdi/"
+              "label": "Başak Gazetesi, Kuveyt Türk 2026 yılının ilk dokuz ayında 43 milyar lira net kâr elde etti.",
+              "href": "https://basakgazetesi.com/haber/kuveyt-turk-2026-yilinin-ilk-dokuz-ayinda-43-milyar-lira-net-kar-elde-etti-898032"
             }
           ]
         },
@@ -1258,8 +1262,8 @@
         {
           "parts": [
             {
-              "label": "TC Lira, Albaraka Türk'te verimlilik alarmı.",
-              "href": "https://tclira.com/albaraka-turkte-verimlilik-alarmi-karin-yuzde-20si-karsilik-iptalinden-geldi/"
+              "label": "Banka Dünyası, Albaraka Türk 2026 üçüncü çeyrek sonuçları.",
+              "href": "https://bankadunyasi.com/albaraka-turk-3-ceyrek-2026-net-kar/"
             }
           ]
         },
@@ -1274,16 +1278,20 @@
         {
           "parts": [
             {
-              "label": "Banka Dünyası, Çalışan ve şube sayısı 2025/Haziran 2026.",
-              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2025-30-haziran-2026-calisan-ve-sube-sayisi-karsilastirmasi/"
+              "label": "Banka Dünyası, Katılım bankaları şube sayısı 2025/Eylül 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalari-sube-sayisi-eylul-2026/"
+            },
+            {
+              "label": "Banka Dünyası, Kuveyt Türk 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/kuveyt-turk-net-kar-9-ay-2026-bilanco-rapor/"
             }
           ]
         },
         {
           "parts": [
             {
-              "label": "Patron Rehberi, Türkiye Finans 2026 ilk yarı sonuçları.",
-              "href": "https://www.patronrehberi.com/finans/44577/uretim-icin-fon-kaynagi-muslugu-acildi/"
+              "label": "Banka Dünyası, Türkiye Finans 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/turkiye-finans-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -1298,8 +1306,8 @@
         {
           "parts": [
             {
-              "label": "Para Dergi, Vakıf Katılım ekonomiye 661,6 milyar TL destek sağladı.",
-              "href": "https://www.paradergi.com.tr/finans/2026/08/12/vakif-katilim-ekonomiye-6616-milyar-tl-destek-sagladi/amp"
+              "label": "Banka Dünyası, Vakıf Katılım 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/vakif-katilim-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -1442,8 +1450,8 @@
         {
           "parts": [
             {
-              "label": "Fintechtime, Hayat Finans'ın aktifleri ilk yarıyılda %58 büyüdü.",
-              "href": "https://fintechtime.com/2026/08/hayat-finansin-aktifleri-ilk-yariyilda-x-buyudu/"
+              "label": "Banka Dünyası, Hayat Finans 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/hayat-finans-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -1498,8 +1506,8 @@
         {
           "parts": [
             {
-              "label": "Türkiye Gazetesi, Tasarruf finansmanında müşteri sayısı 1,5 milyonu aştı, Ağustos 2026.",
-              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/tasarruf-finansmaninda-musteri-sayisi-15-milyonu-asti-aktif-buyukluk-501-milyar-liray-1811702"
+              "label": "Banka Dünyası, Banka dışı finans: 2026 dokuz aylık FKB verileri.",
+              "href": "https://bankadunyasi.com/banka-disi-finans-islem-hacmi-9-ay-2026/"
             }
           ]
         },
@@ -1687,15 +1695,15 @@
       "sub": "Raf aynı, arkası farklı. Katılma hesabı, altın hesabı, konut finansmanı, mobil uygulama. Hepsinde var. Bu haritada bankaları ürünle değil, arkalarında duran güçle ayırıyoruz.",
       "figures": [
         {
-          "value": "4,92 trilyon TL",
-          "to": 4.92,
+          "value": "5,46 trilyon TL",
+          "to": 5.46,
           "decimals": 2,
           "template": "{n} trilyon TL",
-          "label": "Katılım bankalarının toplam aktifi, 30 Haziran 2026. [1]"
+          "label": "Katılım bankalarının toplam aktifi, 30 Eylül 2026. [1]"
         },
         {
-          "value": "%9,3",
-          "to": 9.3,
+          "value": "%9,6",
+          "to": 9.6,
           "decimals": 1,
           "template": "%{n}",
           "label": "Türk bankacılığı içindeki payı. 2025 için konan yüzde 15 hedefinin altında. [1] [5]"
@@ -1724,7 +1732,7 @@
       },
       "items": [
         {
-          "text": "**Sektör büyüyor ama hedefin gerisinde.** Katılım bankaları 2026'nın ilk yarısında 4,92 trilyon TL aktife ulaştı, bankacılık içindeki payı yüzde 9,3. 2025 için konan yüzde 15 hedefi tutmadı. [1] [5]"
+          "text": "**Sektör büyüyor ama hedefin gerisinde.** Katılım bankaları 2026'nın ilk dokuz ayında 5,46 trilyon TL aktife ulaştı, bankacılık içindeki payı yüzde 9,6. 2025 için konan yüzde 15 hedefi tutmadı. [1] [5]"
         },
         {
           "text": "**Masa kalabalıklaşıyor.** 2024 sonunda 9 faal katılım bankası vardı. Bugün 11 banka faal, Fuzul, Dost ve Halk Katılım kuruluş aşamasında. [3] [4] [14]"
@@ -1748,12 +1756,12 @@
     "map": {
       "intro": "Her daire bir banka. Daire ne kadar büyükse aktifi o kadar büyük. Sağa gittikçe banka büyüyor, yukarı çıktıkça aktifine göre daha çok kâr ediyor. Bir daireye dokunun.",
       "axisX": "Aktif büyüklüğü, milyar TL (logaritmik)",
-      "axisY": "Altı aylık net kâr / aktif",
+      "axisY": "Dokuz aylık net kâr / aktif",
       "columns": {
         "bank": "Banka",
         "assets": "Aktif (milyar TL)",
         "ratio": "Kâr/aktif",
-        "profit": "İlk yarı net kâr (milyon TL)",
+        "profit": "Dokuz aylık net kâr (milyon TL)",
         "cluster": "Küme",
         "owner": "Sahip tipi"
       },
@@ -1767,11 +1775,11 @@
         {
           "key": "kuveyt",
           "name": "Kuveyt Türk",
-          "assets": 1472,
-          "ratio": 1.62,
-          "assetsText": "1.472",
-          "ratioText": "%1,62",
-          "profitText": "23.775",
+          "assets": 1625,
+          "ratio": 2.11,
+          "assetsText": "1.625",
+          "ratioText": "%2,11",
+          "profitText": "34.275",
           "cluster": "trust",
           "owner": "foreign",
           "line": "Mevduatının yüzde 61'i cari hesapta. Fonunun büyük kısmına kâr payı ödemiyor. [18]"
@@ -1779,11 +1787,11 @@
         {
           "key": "vakif",
           "name": "Vakıf Katılım",
-          "assets": 922.4,
-          "ratio": 0.56,
-          "assetsText": "922,4",
-          "ratioText": "%0,56",
-          "profitText": "5.189",
+          "assets": 1081.1,
+          "ratio": 0.68,
+          "assetsText": "1.081,1",
+          "ratioText": "%0,68",
+          "profitText": "7.391",
           "cluster": "state",
           "owner": "state",
           "line": "Kamu birleşmesinin üç bankasından biri. [7]"
@@ -1791,11 +1799,11 @@
         {
           "key": "ziraat",
           "name": "Ziraat Katılım",
-          "assets": 885,
-          "ratio": 0.35,
-          "assetsText": "885",
-          "ratioText": "%0,35",
-          "profitText": "3.120",
+          "assets": 972,
+          "ratio": 0.37,
+          "assetsText": "972",
+          "ratioText": "%0,37",
+          "profitText": "3.616",
           "cluster": "state",
           "owner": "state",
           "line": "Payları Kasım 2026'da Türkiye Varlık Fonu'na geçti. [9]"
@@ -1803,79 +1811,79 @@
         {
           "key": "albaraka",
           "name": "Albaraka Türk",
-          "assets": 534,
-          "ratio": 0.58,
-          "assetsText": "534",
-          "ratioText": "%0,58",
-          "profitText": "3.087",
+          "assets": 581,
+          "ratio": 0.73,
+          "assetsText": "581",
+          "ratioText": "%0,73",
+          "profitText": "4.250",
           "cluster": "trust",
           "owner": "foreign",
-          "line": "Büyüyor ama kâr baskı altında. Açıklanan ilk yarı kârının yaklaşık yüzde 20'si geçmiş yıl karşılık iptalinden geldi. [20]"
+          "line": "Büyüyor ama kâr baskı altında. Açıklanan dokuz aylık kârının yaklaşık yüzde 19'si geçmiş yıl karşılık iptalinden geldi. [20]"
         },
         {
           "key": "emlak",
           "name": "Emlak Katılım",
-          "assets": 436,
-          "ratio": 1.92,
-          "assetsText": "436",
-          "ratioText": "%1,92",
-          "profitText": "8.900",
+          "assets": 502,
+          "ratio": 2.59,
+          "assetsText": "502",
+          "ratioText": "%2,59",
+          "profitText": "13.021",
           "cluster": "state",
           "owner": "state",
           "line": "Konut ve gayrimenkul kimliğiyle öne çıkan banka. Katılımevim, Birevim ve İktisat Katılım'ın devrini Kasım 2026'da tamamladı. [15] [69]",
-          "note": "Emlak Katılım'ın kârı bankanın kendi açıklamasından. Oran, bankanın açıkladığı 464 milyar TL aktif üzerinden hesaplandı. [12]"
+          "note": "Emlak Katılım'ın kârı bankanın kendi açıklamasından. Oran, bankanın açıkladığı 502 milyar TL aktif üzerinden hesaplandı. [12]"
         },
         {
           "key": "tfkb",
           "name": "Türkiye Finans",
-          "assets": 436,
-          "ratio": 1.05,
-          "assetsText": "436",
-          "ratioText": "%1,05",
-          "profitText": "4.578",
+          "assets": 457,
+          "ratio": 1.39,
+          "assetsText": "457",
+          "ratioText": "%1,39",
+          "profitText": "6.335",
           "cluster": "trust",
           "owner": "foreign",
-          "line": "2025'te 68 şube kapattı, 2026 ilk yarı kârını yüzde 230 artırdı. [21] [1]"
+          "line": "2025'te 68 şube kapattı, 2026 dokuz aylık kârını yüzde 124 artırdı. [21] [1]"
         },
         {
           "key": "dunya",
           "name": "Dünya Katılım",
-          "assets": 119,
-          "ratio": 2.58,
-          "assetsText": "119",
-          "ratioText": "%2,58",
-          "profitText": "3.074",
+          "assets": 144,
+          "ratio": 2.81,
+          "assetsText": "144",
+          "ratioText": "%2,81",
+          "profitText": "4.047",
           "cluster": "group",
           "owner": "local",
-          "line": "Kuveyt Türk'ün on ikide biri büyüklükte, ama aktifine göre en kârlı banka. Arkasında altın rafinerisi var. [1] [39]"
+          "line": "Kuveyt Türk'ün on birde biri büyüklükte, ama aktifine göre en kârlı banka. Arkasında altın rafinerisi var. [1] [39]"
         },
         {
           "key": "hayat",
           "name": "Hayat Finans",
           "assets": 40,
-          "ratio": 0.22,
+          "ratio": 0.36,
           "assetsText": "40",
-          "ratioText": "%0,22",
-          "profitText": "90",
+          "ratioText": "%0,36",
+          "profitText": "142",
           "cluster": "app",
           "owner": "local",
-          "line": "Şubesiz, dijital doğdu. İlk yarıda aktifini yüzde 58 büyüttü. [43]"
+          "line": "Şubesiz, dijital doğdu. İlk dokuz ayda aktifini yüzde 58 büyüttü. [43]"
         },
         {
           "key": "tom",
           "name": "TOM Katılım",
-          "assets": 30,
-          "ratio": -2.98,
-          "assetsText": "30",
-          "ratioText": "%-2,98",
-          "profitText": "-895",
+          "assets": 36,
+          "ratio": -3.37,
+          "assetsText": "36",
+          "ratioText": "%-3,37",
+          "profitText": "-1.222",
           "cluster": "group",
           "owner": "local",
-          "line": "Şubesi market kasası. İlk yarıda 895 milyon TL zarar etti. [1] [31]"
+          "line": "Şubesi market kasası. İlk dokuz ayda 1.222 milyon TL zarar etti. [1] [31]"
         }
       ],
       "strips": [
-        "Verisi bu karşılaştırmada olmayanlar: Adil Katılım ve Halk Katılım (ikisinin toplam aktifi yaklaşık 46 milyar TL [1]), İktisat Katılım.",
+        "Verisi bu karşılaştırmada olmayanlar: Adil Katılım ve Halk Katılım (ikisinin toplam aktifi yaklaşık 23 milyar TL [1]), İktisat Katılım.",
         "Masaya oturmak üzere: Fuzul Katılım (13,2 milyar TL kuruluş sermayesi [26]), Dost Katılım (10 milyar TL [34]), Halk Katılım (11,5 milyar TL [46])."
       ],
       "owner": {
@@ -1931,19 +1939,19 @@
       "merge": {
         "button": "Birleşme sonrası",
         "name": "Kamu birleşik yapı",
-        "assets": 1807.4,
-        "ratio": 0.46,
-        "assetsText": "1.807,4",
-        "ratioText": "%0,46",
-        "text": "Haziran rakamlarıyla birleşik yapı Kuveyt Türk'ten büyük olur ve sektörün yüzde 36,7'sini tutar. Emlak Katılım eklendiğinde kamunun payı yüzde 45'in üzerine çıkar. Halk Katılım bu hesaba dahil değil. [1] [10]"
+        "assets": 2053,
+        "ratio": 0.54,
+        "assetsText": "2.053",
+        "ratioText": "%0,54",
+        "text": "Eylül rakamlarıyla birleşik yapı Kuveyt Türk'ten büyük olur ve sektörün yüzde 37,6'sini tutar. Emlak Katılım eklendiğinde kamunun payı yüzde 45'in üzerine çıkar. Halk Katılım bu hesaba dahil değil. [1] [10]"
       }
     },
     "photo": {
       "head": {
         "index": "02",
         "label": "Sektörün fotoğrafı",
-        "title": "İki yılda neredeyse iki kat.",
-        "lede": "Katılım bankaları 2024 sonundan bu yana aktiflerini neredeyse ikiye katladı. Ama topladıkları kadar fon kullandıramıyorlar."
+        "title": "İki yılda iki kat.",
+        "lede": "Katılım bankaları 2024 sonundan bu yana aktiflerini ikiye katladı. Ama topladıkları kadar fon kullandıramıyorlar."
       },
       "series": {
         "assets": "Aktif",
@@ -1986,13 +1994,13 @@
           "refs": "[3]"
         },
         {
-          "period": "Haziran 2026",
-          "assets": 4.92,
-          "assetsText": "4,92 trilyon TL",
+          "period": "Eylül 2026",
+          "assets": 5.46,
+          "assetsText": "5,46 trilyon TL",
           "refs": "[1]"
         }
       ],
-      "chartNote": "Haziran rakamı banka bilançolarının toplamından, diğerleri TKBB verisinden geliyor. Birebir kıyaslanmamalı.",
+      "chartNote": "Eylül rakamı BDDK aylık bülteninden, diğerleri TKBB verisinden geliyor. Birebir kıyaslanmamalı.",
       "figures": [
         {
           "value": "19,9 milyon",
@@ -2004,7 +2012,7 @@
         },
         {
           "value": "%11 · %9",
-          "label": "Mart 2026'da toplanan fonlarda ve kullandırılan fonlarda pazar payı. [3]"
+          "label": "Eylül 2026'da toplanan fonlarda ve kullandırılan fonlarda pazar payı. [1]"
         }
       ],
       "reading": "Topladığından az kullandırmak ilk bakışta likidite fazlası gibi okunuyor. Ama katılım bankacılığı doğası gereği tüketimi değil üretimi finanse etmeyi savunur. Tüketimi tetikleyen bir kredi makinesi kurmak bu ilkeye ters düşer. Kazanan, fonu en hızlı dağıtan değil, onu üretime dönük kaliteli bir finansmana çevirebilen olacak.",
@@ -2180,18 +2188,18 @@
           "banks": [
             {
               "name": "Kuveyt Türk",
-              "text": "452 şube, 6.432 çalışan. Mevduatın yüzde 61'i cari hesapta, ortalama özkaynak getirisi yüzde 40. Ortakları Kuwait Finance House (yüzde 57,81) ve Vakıflar Genel Müdürlüğü (yüzde 24,49).",
+              "text": "452 şube, 6.557 çalışan. Mevduatın yüzde 61'i cari hesapta, ortalama özkaynak getirisi yüzde 37. Ortakları Kuwait Finance House (yüzde 57,81) ve Vakıflar Genel Müdürlüğü (yüzde 24,49).",
               "refs": "[22] [18] [19]"
             },
             {
               "name": "Türkiye Finans",
-              "text": "224 şube. 2025'te 68 şube kapattı. 2026'nın ilk yarısında katılma hesaplarını yüzde 37 büyüttü, kârını yüzde 230 artırdı.",
+              "text": "224 şube. 2025'te 68 şube kapattı. 2026'nın ilk dokuz ayında katılma hesaplarını yüzde 36 büyüttü, kârını yüzde 124 artırdı.",
               "refs": "[23] [21]"
             },
             {
               "name": "Albaraka Türk",
-              "text": "Büyüyor ama kâr eriyor. 2026'nın ilk yarısında konsolide kâr yüzde 59 düştü, personel gideri yüzde 48,7 arttı.",
-              "refs": "[20]"
+              "text": "Büyüyor ama kâr eriyor. 2026'nın ilk dokuz ayında konsolide kâr yüzde 48 düştü, personel gideri yüzde 46 arttı.",
+              "refs": "[20] [62] [63]"
             }
           ],
           "reading": "Kuveyt Türk'ün müşteri tabanı katılım bankacılığına gerçekten inanan bir kitle. Bu kitle kâr payına mesafeli ve parasını cari hesapta tutuyor. Yeni bir bankanın buna yakın bir fon maliyetine ulaşması yıllar alır. Türkiye Finans ise şube sayısının artık büyümenin tek ölçüsü olmadığını gösteriyor."
@@ -2203,17 +2211,17 @@
           "banks": [
             {
               "name": "Ziraat Katılım",
-              "text": "233 şube. Yurt içi 215 şubesinin 190'ı bireysel. 2025'te en çok şube açan banka.",
-              "refs": "[6] [24] [21]"
+              "text": "237 şube. Yurt içi 215 şubesinin 190'ı bireysel. 2025'te en çok şube açan banka.",
+              "refs": "[22] [24] [21]"
             },
             {
               "name": "Vakıf Katılım",
-              "text": "220 şube. Üretim, yatırım ve istihdama 661,6 milyar TL nakdi ve gayrinakdi finansman.",
-              "refs": "[6] [25]"
+              "text": "220 şube. Üretim, yatırım ve istihdama 729,2 milyar TL nakdi ve gayrinakdi finansman.",
+              "refs": "[22] [25]"
             },
             {
               "name": "Emlak Katılım",
-              "text": "Konut ve gayrimenkul kimliği. İlk yarıda yüzde 48,7 özkaynak getirisi. Tasarruf finansmanı şirketi var, Katılımevim, Birevim ve İktisat Katılım'ın devrini Kasım 2026'da tamamladı.",
+              "text": "Konut ve gayrimenkul kimliği. İlk dokuz ayda yüzde 45,1 özkaynak getirisi. Tasarruf finansmanı şirketi var, Katılımevim, Birevim ve İktisat Katılım'ın devrini Kasım 2026'da tamamladı.",
               "refs": "[12] [13] [15] [69]"
             },
             {
@@ -2396,9 +2404,9 @@
         },
         {
           "area": "Şube",
-          "state": "2025 sonunda 1.506 şube.",
+          "state": "Eylül 2026 sonunda 1.514 şube.",
           "why": "Şube sayısından çok şubenin ne işe yaradığı önemli.",
-          "refs": "[2]"
+          "refs": "[22]"
         }
       ],
       "hardTitle": "Rekabet nerede zorlaşıyor",
@@ -2408,7 +2416,7 @@
           "refs": "[18] [47]"
         },
         {
-          "text": "**Gider enflasyonu.** Albaraka'da personel gideri yüzde 48,7 arttı. Şube ağırlıklı model pahalı.",
+          "text": "**Gider enflasyonu.** Albaraka'da personel gideri yüzde 46 arttı. Şube ağırlıklı model pahalı.",
           "refs": "[20]"
         },
         {
@@ -2454,11 +2462,11 @@
           "label": "2026'nın ilk on ayında satılan 1.223.991 konutun 235.496'sı ipotekli. [49]"
         },
         {
-          "value": "1,549 milyon",
-          "to": 1.549,
+          "value": "1,764 milyon",
+          "to": 1.764,
           "decimals": 3,
           "template": "{n} milyon",
-          "label": "Haziran 2026'da tasarruf finansmanı müşterisi. 2020 sonunda aktif müşteri 140 bindi. [50] [29]"
+          "label": "Eylül 2026'da tasarruf finansmanı müşterisi. 2020 sonunda aktif müşteri 140 bindi. [50] [29]"
         }
       ],
       "savings": {
@@ -2466,26 +2474,26 @@
         "rows": [
           {
             "label": "Aktif",
-            "value": "501 milyar TL, yıllık yüzde 188 artış"
+            "value": "527 milyar TL, yıllık yüzde 121 artış"
           },
           {
             "label": "Alacak",
-            "value": "257 milyar TL"
+            "value": "325 milyar TL"
           },
           {
             "label": "Şube",
-            "value": "891"
+            "value": "899"
           },
           {
             "label": "Çalışan",
-            "value": "12.801"
+            "value": "15.218"
           },
           {
-            "label": "İlk yarı işlem hacmi",
-            "value": "832 milyar TL, yıllık yüzde 107 artış"
+            "label": "Dokuz aylık işlem hacmi",
+            "value": "1,399 trilyon TL, yıllık yüzde 91 artış"
           }
         ],
-        "foot": "Haziran 2026. [50]",
+        "foot": "Eylül 2026. [50]",
         "text": "BDDK'nın Ağustos 2026 düzenlemesiyle 1 Ekim 2026'dan itibaren konut sözleşme sınırı 6,27 milyon TL'den 12,5 milyon TL'ye çıktı. Biriken fonlar katılım bankası hesaplarında, Hazine kira sertifikalarında veya belirli fonlarda değerlendiriliyor. Yani tasarruf finansmanında biriken para doğal olarak katılım bankalarına akıyor. [51]"
       },
       "bridge": {
@@ -2714,8 +2722,8 @@
         },
         {
           "title": "Şubenin işi",
-          "today": "1.506 şube var, bir kısmı kapanıyor, bir kısmı açılıyor.",
-          "refs": "[2] [21]",
+          "today": "1.514 şube var, bir kısmı kapanıyor, bir kısmı açılıyor.",
+          "refs": "[22] [21]",
           "gap": "Şubeyi klasik banka maliyetiyle değil, satış ve danışmanlık noktası mantığıyla kuran bir model yaygın değil.",
           "edge": "Güven ve ölçek"
         }
@@ -2757,8 +2765,12 @@
         {
           "parts": [
             {
-              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kar rakamlarının karşılaştırılması, 30 Haziran 2026.",
-              "href": "https://bankadunyasi.com/katilim-bankalarinin-aktif-buyukluk-ve-kar-rakamlarinin-karsilastirilmasi-30-haziran-2026/"
+              "label": "Banka Dünyası, Katılım bankalarının aktif büyüklük ve kâr rakamları, 30 Eylül 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalari-buyukluk-kar-30-eylul-2026/"
+            },
+            {
+              "label": "BDDK, Aylık Bankacılık Sektörü Verileri, Eylül 2026.",
+              "href": "https://www.bddk.org.tr/BultenAylik"
             }
           ]
         },
@@ -2853,8 +2865,8 @@
         {
           "parts": [
             {
-              "label": "Bloomberg HT, Emlak Katılım'dan ilk yarıda 8,9 milyar TL net kâr.",
-              "href": "https://www.bloomberght.com/emlak-katilimdan-yilin-ilk-yarisinda-8-9-milyar-tl-net-kr-3785098"
+              "label": "Ekonomi Gazetesi, Emlak Katılım'dan 9 ayda 13 milyar lira net kâr.",
+              "href": "https://www.ekonomigazetesi.com/sirket-haberleri/emlak-katilimdan-9-ayda-13-milyar-lira-net-kar-92211"
             }
           ]
         },
@@ -2905,8 +2917,8 @@
         {
           "parts": [
             {
-              "label": "Patron Rehberi, Kuveyt Türk katılım finansında liderliği pekiştirdi, Ağustos 2026.",
-              "href": "https://www.patronrehberi.com/finans/44451/kuveyt-turk-katilim-finansinda-liderligi-pekistirdi/"
+              "label": "Başak Gazetesi, Kuveyt Türk 2026 yılının ilk dokuz ayında 43 milyar lira net kâr elde etti.",
+              "href": "https://basakgazetesi.com/haber/kuveyt-turk-2026-yilinin-ilk-dokuz-ayinda-43-milyar-lira-net-kar-elde-etti-898032"
             }
           ]
         },
@@ -2921,8 +2933,8 @@
         {
           "parts": [
             {
-              "label": "TC Lira, Albaraka Türk'te verimlilik alarmı.",
-              "href": "https://tclira.com/albaraka-turkte-verimlilik-alarmi-karin-yuzde-20si-karsilik-iptalinden-geldi/"
+              "label": "Banka Dünyası, Albaraka Türk 2026 üçüncü çeyrek sonuçları.",
+              "href": "https://bankadunyasi.com/albaraka-turk-3-ceyrek-2026-net-kar/"
             }
           ]
         },
@@ -2937,16 +2949,20 @@
         {
           "parts": [
             {
-              "label": "Banka Dünyası, Çalışan ve şube sayısı 2025/Haziran 2026.",
-              "href": "https://bankadunyasi.com/katilim-bankalarinin-31-aralik-2025-30-haziran-2026-calisan-ve-sube-sayisi-karsilastirmasi/"
+              "label": "Banka Dünyası, Katılım bankaları şube sayısı 2025/Eylül 2026.",
+              "href": "https://bankadunyasi.com/katilim-bankalari-sube-sayisi-eylul-2026/"
+            },
+            {
+              "label": "Banka Dünyası, Kuveyt Türk 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/kuveyt-turk-net-kar-9-ay-2026-bilanco-rapor/"
             }
           ]
         },
         {
           "parts": [
             {
-              "label": "Patron Rehberi, Türkiye Finans 2026 ilk yarı sonuçları.",
-              "href": "https://www.patronrehberi.com/finans/44577/uretim-icin-fon-kaynagi-muslugu-acildi/"
+              "label": "Banka Dünyası, Türkiye Finans 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/turkiye-finans-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -2961,8 +2977,8 @@
         {
           "parts": [
             {
-              "label": "Para Dergi, Vakıf Katılım ekonomiye 661,6 milyar TL destek sağladı.",
-              "href": "https://www.paradergi.com.tr/finans/2026/08/12/vakif-katilim-ekonomiye-6616-milyar-tl-destek-sagladi/amp"
+              "label": "Banka Dünyası, Vakıf Katılım 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/vakif-katilim-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -3105,8 +3121,8 @@
         {
           "parts": [
             {
-              "label": "Fintechtime, Hayat Finans'ın aktifleri ilk yarıyılda %58 büyüdü.",
-              "href": "https://fintechtime.com/2026/08/hayat-finansin-aktifleri-ilk-yariyilda-x-buyudu/"
+              "label": "Banka Dünyası, Hayat Finans 2026 dokuz aylık sonuçları.",
+              "href": "https://bankadunyasi.com/hayat-finans-net-kar-9-ay-2026/"
             }
           ]
         },
@@ -3161,8 +3177,8 @@
         {
           "parts": [
             {
-              "label": "Türkiye Gazetesi, Tasarruf finansmanında müşteri sayısı 1,5 milyonu aştı, Ağustos 2026.",
-              "href": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/tasarruf-finansmaninda-musteri-sayisi-15-milyonu-asti-aktif-buyukluk-501-milyar-liray-1811702"
+              "label": "Banka Dünyası, Banka dışı finans: 2026 dokuz aylık FKB verileri.",
+              "href": "https://bankadunyasi.com/banka-disi-finans-islem-hacmi-9-ay-2026/"
             }
           ]
         },

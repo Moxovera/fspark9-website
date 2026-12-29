@@ -18,7 +18,7 @@ const q = (n: number) => Math.round(n * 100) / 100;
 const X = (v: number) => q(L + ((Math.log10(v) - Math.log10(20)) / 2) * W);
 const Y = (v: number) => q(T + ((3 - v) / 6.5) * H);
 /** Daire alanı aktifle orantılı: yarıçap karekökle; en büyük daire (birleşik yapı) 46. */
-const R = (assets: number) => q(46 * Math.sqrt(assets / 1807.4));
+const R = (assets: number) => q(46 * Math.sqrt(assets / 2053));
 /** Dokunma alanı: 375 pikselde bile en az ~28 piksel çap. */
 const HIT = 30;
 const X_TICKS = [20, 50, 100, 200, 500, 1000, 2000];
@@ -52,13 +52,13 @@ const LABELS: Record<string, { dx: (r: number) => number; dy: (r: number) => num
   kuveyt: { dx: () => 0, dy: (r) => -r - 9, anchor: "middle" },
   emlak: { dx: (r) => -r - 8, dy: () => 4, anchor: "end" },
   tfkb: { dx: (r) => -r - 8, dy: () => 4, anchor: "end" },
-  albaraka: { dx: () => -58, dy: () => 42, anchor: "end", lead: true },
+  albaraka: { dx: () => -58, dy: () => 60, anchor: "end", lead: true },
   vakif: { dx: () => 46, dy: () => 12, anchor: "start", lead: true },
   ziraat: { dx: () => 0, dy: (r) => r + 17, anchor: "middle" },
-  dunya: { dx: (r) => r + 6, dy: () => 4.5, anchor: "start" },
+  dunya: { dx: (r) => -r - 6, dy: () => 4.5, anchor: "end" },
   hayat: { dx: (r) => r + 6, dy: () => 4.5, anchor: "start" },
   tom: { dx: (r) => r + 6, dy: () => 4.5, anchor: "start" },
-  [MERGED]: { dx: () => 0, dy: (r) => r + 17, anchor: "middle" },
+  [MERGED]: { dx: (r) => r, dy: (r) => r + 17, anchor: "end" },
 };
 
 const small = "font-mono text-[11.5px] font-medium tracking-[0.08em] uppercase";
