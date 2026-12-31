@@ -49,6 +49,8 @@ import type {
   SparkKatilimReportBody,
   SparkRetailReport,
   SparkRetailReportBody,
+  SparkPayReport,
+  SparkPayReportBody,
   SparkUkReport,
   SparkUkReportBody,
   SparkEpisodeStory,
@@ -620,6 +622,10 @@ export async function getSparkEpisodes(): Promise<Record<Locale, SparkEpisodeEnt
         const uk = toUk(rest, locale);
         return uk ? [{ ...base, layout: "uksme", story: uk }] : [];
       }
+      if (rest.layout === "pay") {
+        const pay = toPay(rest, locale);
+        return pay ? [{ ...base, layout: "pay", story: pay }] : [];
+      }
       return [{ ...base, layout: "story", story: toStory(rest, locale) }];
     }),
   );
@@ -767,6 +773,14 @@ function toUk(doc: EpisodeDoc, locale: Locale): SparkUkReport | null {
   if (!raw) return null;
   const { number, subject, hook, seo, cardLinkLabel } = localize(doc, locale);
   return { number, subject, hook, seo, cardLinkLabel: cardLinkLabel ?? "", ...(JSON.parse(raw) as SparkUkReportBody) };
+}
+
+/** Sektör raporu Nº 10 Almanya'da online ödeme: Nº 08 gibi dil başına JSON (`reportBody`), şekli SparkPayReport. */
+function toPay(doc: EpisodeDoc, locale: Locale): SparkPayReport | null {
+  const raw = doc.reportBody?.[locale];
+  if (!raw) return null;
+  const { number, subject, hook, seo, cardLinkLabel } = localize(doc, locale);
+  return { number, subject, hook, seo, cardLinkLabel: cardLinkLabel ?? "", ...(JSON.parse(raw) as SparkPayReportBody) };
 }
 
 /** Sektör raporu Nº 02 DORA: Bauspar gibi dil başına JSON (`reportBody`), şekli SparkDoraReport. */

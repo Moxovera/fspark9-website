@@ -8,7 +8,7 @@
  * dahil, package ×2 ve Advisory şeridi), quickCheck, workPage, caseStudy ×2,
  * aboutPage, sparkSection, sparkFormat ×2, legalPage ×4 (metin ve SEO),
  * yayındaki Spark bölümlerinin hikâyesi (Bó, Fidor), karar blokları (Nuri),
- * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json, İngiltere KOBİ: src/content/sector/uk-sme.json).
+ * sektör raporları (Bauspar, DORA, PSD3: src/content/sector/psd3-fida.json, KYC ve KYB: src/content/sector/kyc-kyb.json, Almanya KOBİ: src/content/sector/de-sme.json, Türkiye katılım haritası: src/content/sector/katilim-haritasi.json, Almanya bireysel bankacılık: src/content/sector/almanya-bireysel-bankacilik.json, İngiltere KOBİ: src/content/sector/uk-sme.json, Almanya'da online ödeme: src/content/sector/almanya-online-odeme.json).
  * Ayrıca canlıdaki bölümlerin (LIVE_EPISODE_IDS) Sanity'de hâlâ `published` olduğu.
  *
  * Sadece Sanity'de olanlar karşılaştırılmaz: görseller (vaka ekranları,
@@ -37,6 +37,7 @@ import { sme } from "../content/spark-sme";
 import { katilim } from "../content/spark-katilim";
 import { retail } from "../content/spark-retail";
 import { uk } from "../content/spark-uk";
+import { pay } from "../content/spark-pay";
 import { legalSeo } from "../content/seo";
 import * as impressum from "../content/legal/impressum";
 import * as privacy from "../content/legal/privacy";
@@ -67,6 +68,7 @@ const LIVE_EPISODE_IDS = [
   "sparkEpisode-sector-reports-de-sme",
   "sparkEpisode-sector-reports-katilim-haritasi",
   "sparkEpisode-sector-reports-almanya-bireysel-bankacilik",
+  "sparkEpisode-sector-reports-almanya-online-odeme",
 ];
 const diffs: string[] = [];
 
@@ -180,6 +182,9 @@ async function main() {
     // Sektör raporu Nº 09 İngiltere KOBİ bankacılığı (layout "uksme").
     const ukS = episodesS[l].find((e) => e.layout === "uksme");
     compare(`episode.uk-sme.${l}`, ukS?.story, uk[l]);
+    // Sektör raporu Nº 10 Almanya'da online ödeme (layout "pay").
+    const payS = episodesS[l].find((e) => e.layout === "pay");
+    compare(`episode.almanya-online-odeme.${l}`, payS?.story, pay[l]);
   }
 
   // Yayın durumu: yerelde önizleme bayrağı açık olduğu için taslak bölüm de

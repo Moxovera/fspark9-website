@@ -123,6 +123,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sector report",
+          number: "Nº 10",
+          title: "How to pay online in Germany",
+          line: "€26 of every €100 is paid by invoice. The product comes first, the money later.",
+          date: "31 Dec 2026",
+          linkLabel: "Read the report",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sector-reports", episodeSlug: "almanya-online-odeme" },
+          },
+        },
+        {
+          format: "Sector report",
           number: "Nº 08",
           title: "German retail banking",
           line: "3.5 trillion euros in deposits, two rate hikes, four new foreign banks. A map of Germany's deposit war.",
@@ -143,18 +155,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sector-reports", episodeSlug: "uk-sme" },
-          },
-        },
-        {
-          format: "Sector report",
-          number: "Nº 07",
-          title: "Türkiye participation banking",
-          line: "14 licences, nearly the same shelf. A map of Türkiye's participation banks, read by what stands behind them rather than what they sell.",
-          date: "2 Dec 2026",
-          linkLabel: "Read the report",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sector-reports", episodeSlug: "katilim-haritasi" },
           },
         },
       ],
@@ -267,6 +267,18 @@ export const home: Record<Locale, HomeContent> = {
       cards: [
         {
           format: "Sektör raporu",
+          number: "Nº 10",
+          title: "Almanya'da online nasıl ödenir?",
+          line: "Her 100 euronun 26'sı faturayla ödeniyor. Önce ürün geliyor, sonra para gidiyor.",
+          date: "31 Ara 2026",
+          linkLabel: "Raporu okuyun",
+          href: {
+            pathname: "/spark/[formatSlug]/[episodeSlug]",
+            params: { formatSlug: "sektor-raporlari", episodeSlug: "almanya-online-odeme" },
+          },
+        },
+        {
+          format: "Sektör raporu",
           number: "Nº 08",
           title: "Almanya bireysel bankacılık",
           line: "3,5 trilyon euro mevduat, iki faiz artışı, dört yeni yabancı banka. Almanya'da mevduat savaşının haritası.",
@@ -287,18 +299,6 @@ export const home: Record<Locale, HomeContent> = {
           href: {
             pathname: "/spark/[formatSlug]/[episodeSlug]",
             params: { formatSlug: "sektor-raporlari", episodeSlug: "uk-sme" },
-          },
-        },
-        {
-          format: "Sektör raporu",
-          number: "Nº 07",
-          title: "Türkiye katılım bankacılığı",
-          line: "14 lisans, neredeyse aynı raf. Türkiye'de katılım bankalarını ürünle değil, arkalarındaki güçle okuyan bir harita.",
-          date: "2 Ara 2026",
-          linkLabel: "Raporu okuyun",
-          href: {
-            pathname: "/spark/[formatSlug]/[episodeSlug]",
-            params: { formatSlug: "sektor-raporlari", episodeSlug: "katilim-haritasi" },
           },
         },
       ],

@@ -90,6 +90,12 @@
  *   --only=uk-sme     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
  *   --publish-uk-sme  status published, previewLive kalkar (--only=uk-sme ile birlikte).
  *
+ * Sektör raporları Nº 10 (Almanya'da online ödeme, mini rapor, layout "pay").
+ * Gövde src/content/sector/almanya-online-odeme.json. Belge ilk
+ * oluşturulurken `gated: false`: rapor baştan sona açık, bülten kapısı yok.
+ *   --only=almanya-online-odeme     sadece bu raporun belgesi yazılır; diğerlerine dokunulmaz.
+ *   --publish-almanya-online-odeme  status published, previewLive kalkar (--only=almanya-online-odeme ile birlikte).
+ *
  * Koruma: canlıda `published` olan bir bölümü geri çekecek (durumunu
  * değiştirecek, previewLive koyacak ya da createOrReplace ile ezecek) her
  * çalıştırma, hiçbir şey yazmadan hata verir. Bilerek geri çekmek için
@@ -113,6 +119,7 @@ import { sme } from "../content/spark-sme";
 import { katilim } from "../content/spark-katilim";
 import { retail } from "../content/spark-retail";
 import { uk } from "../content/spark-uk";
+import { pay } from "../content/spark-pay";
 import { fidor } from "../content/spark-fidor";
 import { yolt } from "../content/spark-yolt";
 import { xinja } from "../content/spark-xinja";
@@ -135,6 +142,7 @@ import type {
   SparkKatilimReport,
   SparkRetailReport,
   SparkUkReport,
+  SparkPayReport,
   SparkSourceLink,
   SparkStoryCard,
   SparkEpisodeStory,
@@ -177,6 +185,9 @@ if (publishRetail && !onlyRetail) throw new Error("--publish-almanya-bireysel-ba
 const onlyUk = process.argv.includes("--only=uk-sme");
 const publishUk = process.argv.includes("--publish-uk-sme");
 if (publishUk && !onlyUk) throw new Error("--publish-uk-sme needs --only=uk-sme.");
+const onlyPay = process.argv.includes("--only=almanya-online-odeme");
+const publishPay = process.argv.includes("--publish-almanya-online-odeme");
+if (publishPay && !onlyPay) throw new Error("--publish-almanya-online-odeme needs --only=almanya-online-odeme.");
 /** Sadece ana sayfa açılışının video ve kanıt satırı alanları (YouTube kimliklerine dokunmaz). */
 const onlyHomeHero = process.argv.includes("--only=home-hero");
 /** Spark bülteni metinleri (sparkSection.newsletter) ve footer linki. */
@@ -234,6 +245,8 @@ const KATILIM_PUBLISHED = "2026-12-02";
 const RETAIL_PUBLISHED = "2026-12-03";
 /** İngiltere KOBİ bankacılığı raporunun yayın tarihi (canlıya çıktığı gün; veriler 19 Kasım 2026 itibarıyla). */
 const UK_PUBLISHED = "2026-12-03";
+/** Almanya'da online ödeme mini raporunun yayın tarihi (canlıya çıktığı gün). */
+const PAY_PUBLISHED = "2026-12-31";
 
 // ─── Yardımcılar ──────────────────────────────────────────────────
 
@@ -1025,7 +1038,7 @@ const BAUSPAR_ID = "sparkEpisode-sector-reports-bauspar";
 const BAUSPAR_COMING_ID = "sparkEpisode-sector-reports-01";
 
 /** Raporun gövdesi: sayı, konu, kanca ve SEO belgenin kendi alanlarında, gerisi dil başına JSON. */
-function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport | SparkKatilimReport | SparkRetailReport | SparkUkReport) {
+function reportBodyJson(report: SparkReport | SparkDoraReport | SparkPsd3Report | SparkKycReport | SparkSmeReport | SparkKatilimReport | SparkRetailReport | SparkUkReport | SparkPayReport) {
   const own = ["number", "subject", "hook", "seo", "cardLinkLabel"];
   return JSON.stringify(Object.fromEntries(Object.entries(report).filter(([key]) => !own.includes(key))));
 }
@@ -1265,6 +1278,51 @@ function ukPatch() {
 }
 
 /**
+ * Sektör raporları Nº 10 Almanya'da online ödeme, mini rapor (layout "pay"):
+ * Nº 08 gibi ayrı belge, gövde reportBody'de dil başına JSON. Oluşturulurken
+ * draft + previewLive, `gated: false` (kapı yok); durum sadece
+ * --publish-almanya-online-odeme ile yazılır.
+ */
+const PAY_ID = "sparkEpisode-sector-reports-almanya-online-odeme";
+
+function payStub(): SanityDocumentStub & { _id: string } {
+  return {
+    _id: PAY_ID,
+    _type: "sparkEpisode",
+    format: { _type: "reference", _ref: FORMAT_IDS[1] },
+    number: 10,
+    layout: "pay",
+    status: "draft",
+    previewLive: true,
+    gated: false,
+  };
+}
+
+function payPatch() {
+  const e = pay.en;
+  const t = pay.tr;
+  return {
+    id: PAY_ID,
+    set: {
+      layout: "pay",
+      number: e.number,
+      subject: ls(e.subject, t.subject),
+      hook: lt(e.hook, t.hook),
+      seo: seo(e.seo, t.seo),
+      cardLinkLabel: ls(e.cardLinkLabel, t.cardLinkLabel),
+      reportBody: { en: reportBodyJson(e), tr: reportBodyJson(t) },
+      ...(publishPay ? { status: "published" } : {}),
+      // Tek slug iki dilde (diğer raporlar gibi).
+      slug: { _type: "localeSlug", en: { _type: "slug", current: "almanya-online-odeme" }, tr: { _type: "slug", current: "almanya-online-odeme" } },
+      publishedAt: PAY_PUBLISHED,
+      lastCheckedAt: PAY_PUBLISHED,
+      ...cardLineSet("Nº 10", "Sector report", "Sektör raporu"),
+    },
+    unset: publishPay ? ["previewLive"] : [],
+  };
+}
+
+/**
  * Sektör raporları Nº 07 Türkiye katılım bankacılığı haritası (layout
  * "katilim"): PSD3 gibi ayrı belge, gövde reportBody'de dil başına JSON.
  * Oluşturulurken draft + previewLive + gated; durum sadece
@@ -1466,8 +1524,8 @@ async function guardPublished(
 }
 
 async function main() {
-  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), retailPatch(), ukPatch()];
-  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
+  const sparkPatches = [sparkSectionPatch(), ...formatSets(), boPatch(), nuriPatch(), fidorPatch(), yoltPatch(), xinjaPatch(), bausparPatch(), doraPatch(), psd3Patch(), kycPatch(), smePatch(), katilimPatch(), retailPatch(), ukPatch(), payPatch()];
+  const only = onlyFidor || onlyYolt || onlyXinja || onlyBauspar || onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyPay || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice;
   const creates = only
     ? []
     : onlySpark
@@ -1490,6 +1548,7 @@ async function main() {
         ...(onlyKatilim ? [katilimPatch()] : []),
         ...(onlyRetail ? [retailPatch()] : []),
         ...(onlyUk ? [ukPatch()] : []),
+        ...(onlyPay ? [payPatch()] : []),
       ]
     : onlySpark
     ? sparkPatches
@@ -1502,7 +1561,7 @@ async function main() {
 
   // Formatlar yoksa önce boş olarak oluşturuluyor, sonra patch'le dolduruluyor.
   const existingFormats = await client.fetch<string[]>(`*[_type == "sparkFormat"]._id`);
-  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
+  const formatIdsToCreate = (onlyDora || onlyPsd3 || onlyKyc || onlySme || onlyKatilim || onlyRetail || onlyUk || onlyPay || onlyHomeHero || onlySparkFilm || onlyNewsletter || onlyBrandVoice ? [] : FORMAT_IDS).filter((id) => !existingFormats.includes(id));
 
   await guardPublished(creates, patches);
 
@@ -1541,6 +1600,8 @@ async function main() {
     tx.createIfNotExists(retailStub());
   } else if (onlyUk) {
     tx.createIfNotExists(ukStub());
+  } else if (onlyPay) {
+    tx.createIfNotExists(payStub());
   } else {
     tx.createIfNotExists(fidorStub());
     tx.createIfNotExists(yoltStub());
@@ -1552,6 +1613,7 @@ async function main() {
     tx.createIfNotExists(katilimStub());
     tx.createIfNotExists(retailStub());
     tx.createIfNotExists(ukStub());
+    tx.createIfNotExists(payStub());
   }
   for (const id of formatIdsToCreate) {
     tx.createIfNotExists({ _id: id, _type: "sparkFormat" });

@@ -1,0 +1,906 @@
+{
+  "en": {
+    "number": 10,
+    "subject": "How to pay online in Germany",
+    "hook": "In Germany, 26.1% of online sales are paid by invoice. How it works, who carries the risk and what changed on 20 November 2026. A five minute mini report.",
+    "cardLinkLabel": "Read the report",
+    "seo": {
+      "title": "How to pay online in Germany",
+      "description": "In Germany, 26.1% of online sales are paid by invoice. How it works, who carries the risk and what changed on 20 November 2026. A five minute mini report."
+    },
+    "readingLabel": "Our view",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sector reports",
+        "December 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Nº 10 · Mini report · Germany · December 2026",
+      "titleLead": "How to pay online in",
+      "titleCut": "Germany",
+      "sub": "People in Germany mostly pay online with PayPal or by invoice. With invoice, the product comes first and you pay later. This mini report looks at three questions: how big is this habit, who carries the risk of an unpaid invoice, and what did the new law change?",
+      "figures": [
+        {
+          "value": "26.1%",
+          "label": "Invoice share of online sales in 2025 [1]"
+        },
+        {
+          "value": "~€22.9bn",
+          "label": "What that means in euros, in a market of €87.7bn. Our calculation [1]"
+        },
+        {
+          "value": "81.7%",
+          "label": "Share of the 1,000 most important online shops that offer it [2]"
+        },
+        {
+          "value": "1950",
+          "label": "The year Otto offered invoice with its first catalogue [3]"
+        }
+      ]
+    },
+    "note": {
+      "head": {
+        "index": "",
+        "label": "A note from Mehmet",
+        "title": "\"Your order has been received\", and I hadn't paid anything"
+      },
+      "paragraphs": [
+        "It was my first months in Germany. I was shopping on a website and at the end I saw an option to pay by invoice. I didn't really know how it worked, but I picked it anyway. It said \"Your order has been received.\" Then the product came to my home. I couldn't believe I had bought it.",
+        "For me this is the clearest proof of trust. Where there is trust, trade is fast and smooth."
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "size": {
+      "head": {
+        "index": "",
+        "label": "01 · Size",
+        "title": "€26 of every €100 is paid by invoice",
+        "lede": "PayPal comes first, with invoice right behind it. Together they make up more than half of online sales. Apple Pay was counted separately for the first time in 2025, and its share was 1.3% [1]."
+      },
+      "chartTitle": "Online sales in Germany by payment method, 2025",
+      "bars": [
+        {
+          "label": "PayPal",
+          "value": 28.7,
+          "text": "28.7%"
+        },
+        {
+          "label": "Invoice",
+          "value": 26.1,
+          "text": "26.1%",
+          "highlight": true
+        },
+        {
+          "label": "Direct debit",
+          "value": 14.4,
+          "text": "14.4%"
+        },
+        {
+          "label": "Credit and debit cards",
+          "value": 13.7,
+          "text": "13.7%"
+        },
+        {
+          "label": "Instalments",
+          "value": 4.7,
+          "text": "4.7%"
+        },
+        {
+          "label": "Prepayment",
+          "value": 3.5,
+          "text": "3.5%"
+        },
+        {
+          "label": "Apple Pay",
+          "value": 1.3,
+          "text": "1.3%",
+          "highlight": true
+        },
+        {
+          "label": "Store cards",
+          "value": 1.1,
+          "text": "1.1%"
+        },
+        {
+          "label": "Sofort",
+          "value": 0.9,
+          "text": "0.9%"
+        },
+        {
+          "label": "Amazon Pay",
+          "value": 0.6,
+          "text": "0.6%"
+        },
+        {
+          "label": "Google Pay and others",
+          "value": 0.9,
+          "text": "0.9%"
+        }
+      ],
+      "chartNote": "Adds up to 95.9%. The source does not break down the remaining 4.1% [1].",
+      "figures": [
+        {
+          "value": "23.8 → 26.1",
+          "label": "Invoice share in percent, 2022 and 2025 [1]"
+        },
+        {
+          "value": "20.9 → 14.4",
+          "label": "Direct debit share in percent, same period [1]"
+        },
+        {
+          "value": "12.1 → 13.7",
+          "label": "Card share in percent, same period [1]"
+        }
+      ],
+      "reach": {
+        "title": "The button is there, few people press it",
+        "text": "Almost half of the shops have Apple Pay, yet it carries a very small part of sales. Invoice is offered widely and people actually use it.",
+        "shopsLabel": "Shops that offer it",
+        "salesLabel": "Share of sales",
+        "rows": [
+          {
+            "label": "PayPal",
+            "shops": 96.3,
+            "shopsText": "96.3%",
+            "sales": 28.7,
+            "salesText": "28.7%"
+          },
+          {
+            "label": "Invoice",
+            "shops": 81.7,
+            "shopsText": "81.7%",
+            "sales": 26.1,
+            "salesText": "26.1%"
+          },
+          {
+            "label": "Instalments",
+            "shops": 45.9,
+            "shopsText": "45.9%",
+            "sales": 4.7,
+            "salesText": "4.7%"
+          },
+          {
+            "label": "Apple Pay",
+            "shops": 49,
+            "shopsText": "49.0%",
+            "sales": 1.3,
+            "salesText": "1.3%"
+          }
+        ],
+        "note": "Shop data is from 2026 and covers the 1,000 most important shops [2]. Share of sales is from 2025 [1]. The two studies cover different groups, so don't divide one by the other."
+      }
+    },
+    "how": {
+      "head": {
+        "index": "",
+        "label": "02 · How it works",
+        "title": "Who is doing the trusting?",
+        "lede": "The customer has the same experience either way: the product arrives, then they pay. Behind the scenes there are two models. In one, the shop waits for its own money. In the other, a company like Klarna steps in, pays the shop and collects the money itself."
+      },
+      "switch": [
+        "The shop itself",
+        "A provider like Klarna"
+      ],
+      "steps": [
+        {
+          "title": "Order",
+          "texts": [
+            "The shop decides for itself whether to trust the customer.",
+            "The provider checks the customer at checkout and approves."
+          ]
+        },
+        {
+          "title": "Shipping",
+          "texts": [
+            "The product leaves. No money has come in yet.",
+            "The product leaves. The shop gets the amount minus fees, without waiting for the customer to pay [4]."
+          ]
+        },
+        {
+          "title": "Due date",
+          "texts": [
+            "The customer pays the shop, often within 14 or 30 days [5].",
+            "The customer pays the provider."
+          ]
+        },
+        {
+          "title": "If nobody pays",
+          "texts": [
+            "The loss is the shop's [5].",
+            "The provider takes the default risk and charges a fee for it [5]."
+          ]
+        }
+      ],
+      "reading": "Two things keep invoice alive: a settled expectation that people will pay, and a system that absorbs the risk when they don't. The customer only sees the first. A brand entering this market has to build or buy both.",
+      "origin": {
+        "title": "Where does the habit come from?",
+        "text": "When Otto published its first catalogue in 1950, it sent the goods first and asked for the money later. The usual way back then was cash on delivery [6]. Otto's motto was \"Vertrauen gegen Vertrauen\", trust for trust [3]. Today's online customer continues a catalogue habit that is 75 years old."
+      },
+      "why": {
+        "title": "Why do people choose it?",
+        "bars": [
+          {
+            "label": "It is convenient",
+            "value": 50,
+            "text": "50%"
+          },
+          {
+            "label": "They want to see the goods first",
+            "value": 40,
+            "text": "40%",
+            "highlight": true
+          },
+          {
+            "label": "They find it secure",
+            "value": 33,
+            "text": "33%"
+          },
+          {
+            "label": "They want to pay later",
+            "value": 30,
+            "text": "30%"
+          },
+          {
+            "label": "They don't have the money right now",
+            "value": 16,
+            "text": "16%"
+          }
+        ],
+        "note": "983 people who used invoice or monthly invoice in the past year, more than one answer possible [7]."
+      }
+    },
+    "compare": {
+      "head": {
+        "index": "",
+        "label": "03 · Comparison",
+        "title": "Same basket, three countries, three habits",
+        "lede": "A brand coming to Germany can't simply bring the checkout that works at home."
+      },
+      "columns": [
+        "Country",
+        "What people use most",
+        "When the money leaves"
+      ],
+      "rows": [
+        [
+          "Germany",
+          "PayPal 28.7% and invoice 26.1% [1]",
+          "With invoice, after the product arrives"
+        ],
+        [
+          "Netherlands",
+          "iDEAL 71%, Klarna 4% [8]",
+          "With iDEAL, at the moment of ordering, from the bank account"
+        ],
+        [
+          "Türkiye",
+          "Cards 62.5%, bank transfer 29.2%, cash on delivery 3.5% [9]",
+          "Card and transfer payments are made when ordering"
+        ]
+      ],
+      "note": "The three sources don't measure the same thing: the German data is retail sales, the others use their own national definition of e-commerce. They show the habit but don't support a point by point comparison. All are for 2025."
+    },
+    "cost": {
+      "head": {
+        "index": "",
+        "label": "04 · The cost",
+        "title": "Trust has a cost too",
+        "lede": "Invoice makes selling easier, but it costs something for the shop, the provider and sometimes the customer."
+      },
+      "figures": [
+        {
+          "value": "1.42%",
+          "label": "Average cost of invoice for the shop, as a share of sales. PayPal is 1.94%, direct debit 0.65% [1]"
+        },
+        {
+          "value": "55.65%",
+          "label": "Return rate for fashion bought by invoice. With prepayment it is 30.15%. Old data, published in 2015 [10]"
+        },
+        {
+          "value": "93%",
+          "label": "Online sellers who faced fraud or an attempt. Survey of 76 sellers, all payment methods [11]"
+        }
+      ],
+      "note": "We could not find a current non-payment rate for invoice alone. The source also does not say whether the 1.42% includes unpaid invoices.",
+      "after": {
+        "title": "The product is here, the job isn't done",
+        "text": "With invoice, shopping doesn't end at the checkout. The customer has to find the invoice, remember the date and send the money. If something was returned, they also check that the amount was corrected. With a few orders at once, it gets hard to keep track.",
+        "figures": [
+          {
+            "value": "14%",
+            "label": "Pay later users who have lost track of their open payments at least once [7]"
+          },
+          {
+            "value": "24%",
+            "label": "The same figure among people under 30 [7]"
+          },
+          {
+            "value": "31%",
+            "label": "Those who paid at least one late fee in the past six months [12]"
+          }
+        ],
+        "note": "All three figures include instalments, they don't measure invoice alone.",
+        "reading": "Invoice is easy when you buy and tiring afterwards. We think most people want to pay and be done with it. We found no study that measures this directly, but PayPal being in first place fits the idea. A brand that offers invoice can lighten the load with one tap payment and a reminder before the due date."
+      }
+    },
+    "law": {
+      "head": {
+        "index": "",
+        "label": "05 · The new law",
+        "title": "The rules changed on 20 November 2026",
+        "lede": "In short: if the shop itself gives free time to pay, things stay as they were, up to a certain number of days. If a company like Klarna gives it, it now counts as credit [13]."
+      },
+      "cards": [
+        {
+          "who": "Small or mid sized shop",
+          "value": "50 days",
+          "text": "Can give up to 50 days after delivery for free. The credit rules don't apply [14]."
+        },
+        {
+          "who": "Large online shop",
+          "value": "14 days",
+          "text": "Gets the same treatment, but only for 14 days [14]."
+        },
+        {
+          "who": "Providers like Klarna and PayPal",
+          "value": "Check first",
+          "text": "They must check whether the customer can pay before giving them time [13]."
+        }
+      ],
+      "paragraphs": [
+        "Customers may not like this check. In a survey from before the law, 57% said they would be unlikely to choose invoice again after one. The survey was commissioned by the e-commerce association bevh, which has a stake in the matter [15].",
+        "If your shop sells its invoices to another company, ask a lawyer. Sources disagree on whether the 50 and 14 day rule still applies then [14] [16]."
+      ]
+    },
+    "result": {
+      "head": {
+        "index": "",
+        "label": "06 · What it means",
+        "title": "If you want to sell in Germany"
+      },
+      "reading": "In Germany, invoice is a basic part of the checkout. It matters even more for a new brand, because a customer who doesn't know you may not want to send money before seeing the product. Since 20 November the main decision is who grants the term. If you do it yourself, you carry the risk and there is a day limit. If a provider does it, the risk is theirs but your customer goes through a credit check.",
+      "questionsTitle": "Three questions before you decide",
+      "questions": [
+        "Out of every 100 invoices you send, how many unpaid ones could you cover yourself?",
+        "Is your limit 50 days or 14? As a rough guide, small or mid sized means fewer than 250 employees and at most €50m in sales.",
+        "If the provider rejects your customer, what will your checkout offer them instead?"
+      ]
+    },
+    "close": {
+      "title": "Bringing a product to Germany?",
+      "text": "Payment methods, the right partner and the legal side belong in the same conversation. fspark9 is an independent digital banking and fintech advisory.",
+      "bookLabel": "Book a call",
+      "packagesLabel": "See the packages",
+      "reportLabel": "German retail banking report",
+      "reportSlug": "almanya-bireysel-bankacilik"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Sources",
+        "title": "Sources"
+      },
+      "intro": "This report uses public sources only. The figure marked \"Our calculation\" is derived from source data. The \"Our view\" boxes are fspark9's own.",
+      "sourceTemplate": "Source {n}",
+      "items": [
+        {
+          "label": "IT Finanzmagazin, EHI Online-Payment 2026 (2025 cirosu, 172 satıcı), 8 Mayıs 2026.",
+          "href": "https://www.it-finanzmagazin.de/online-payment-rechnungskauf-und-paypal-weiter-dominierend-laut-ehi-studie-online-payment-2026-244098/"
+        },
+        {
+          "label": "IT Finanzmagazin, EHI E-Commerce-Report Deutschland 2026 (en önemli 1.000 online mağaza), 29 Eylül 2026.",
+          "href": "https://www.it-finanzmagazin.de/onlinehandel-bezahlen-per-wallet-chatten-per-ki-251505/"
+        },
+        {
+          "label": "Dr. Web, Otto'nun tarihi: 1950'deki ilk katalog ve faturayla ödeme.",
+          "href": "https://www.drweb.de/otto/"
+        },
+        {
+          "label": "Stripe, Klarna ödemeleri dokümanı: satıcı tutarı müşterinin geri ödemesini beklemeden alır.",
+          "href": "https://docs.stripe.com/payments/klarna?locale=de-DE"
+        },
+        {
+          "label": "SumUp, Kauf auf Rechnung rehberi: ödenmeme riskini kim taşır.",
+          "href": "https://www.sumup.com/de-de/business-guide/kauf-auf-rechnung/"
+        },
+        {
+          "label": "neuhandeln.de, Otto'nun kuruluş hikayesi: kapıda ödeme yerine fatura.",
+          "href": "https://www.neuhandeln.de/beitraege/db/689303jg.html"
+        },
+        {
+          "label": "BaFin, Buy now, pay later araştırması (saha çalışması Nisan 2025), 2 Şubat 2026.",
+          "href": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_260202_bnpl_buy_now_pay_later.html"
+        },
+        {
+          "label": "Thuiswinkel.org, Hollanda online alışveriş verileri 2025: iDEAL ve Klarna payları.",
+          "href": "https://www.thuiswinkel.org/nieuws/meer-online-productaankopen-minder-uitgaven-aan-reizen-en-evenementen-in-2025/"
+        },
+        {
+          "label": "T.C. Ticaret Bakanlığı ETBİS, Türkiye'de E-Ticaretin Görünümü 2025.",
+          "href": "https://etbis.ticaret.gov.tr/tr/Gonderi/postturkiyede-e-ticaretin-gorunumu-2025-raporu-yayimlandi-3"
+        },
+        {
+          "label": "WirtschaftsWoche, ödeme yöntemine göre iade oranları (Bamberg Üniversitesi), 28 Aralık 2015.",
+          "href": "https://www.wiwo.de/unternehmen/dienstleister/retouren-wie-sich-retouren-vermeiden-lassen/12724420-3.html"
+        },
+        {
+          "label": "CRIF ve bevh, Betrug im E-Commerce 2026 (76 online satıcı), 22 Eylül 2026.",
+          "href": "https://www.presseportal.de/pm/22285/6356430"
+        },
+        {
+          "label": "IT Finanzmagazin, Schufa BNPL araştırması (1.000 kişi, sonbahar 2026), 9 Aralık 2026.",
+          "href": "https://www.it-finanzmagazin.de/bnpl-nutzung-hoechststand-bonitaetspruefung-255521/"
+        },
+        {
+          "label": "Händlerbund, 20 Kasım 2026'dan itibaren yeni ödeme kuralları, 12 Ekim 2026.",
+          "href": "https://www.haendlerbund.de/de/news/presse/pressemitteilungen/neue-zahlungsregeln-itten-weihnachtsgesch%C3%A4ft"
+        },
+        {
+          "label": "IT-Recht Kanzlei, tüketici kredisi ve faturayla ödemede yeni yükümlülükler (BGB 506).",
+          "href": "https://www.it-recht-kanzlei.de/neue-pflichten-verbraucherkredite-rechnungskauf.html"
+        },
+        {
+          "label": "bevh, tüketici kredisi yasasına görüş yazısı ve Civey anketi, 2025.",
+          "href": "https://bevh.org/fileadmin/content/04_politik/datenschutz_und_verbraucherpolitik/bevh_Stellungnahme_Umsetzung_VerbraucherkreditRL_2025.pdf"
+        },
+        {
+          "label": "wortfilter.de, CCD II ve faturayla ödeme.",
+          "href": "https://wortfilter.de/ccd-ii-rechnungskauf/"
+        }
+      ]
+    }
+  },
+  "tr": {
+    "number": 10,
+    "subject": "Almanya'da online nasıl ödenir?",
+    "hook": "Almanya'da online cironun yüzde 26,1'i faturayla ödeniyor. Sistem nasıl çalışıyor, riski kim taşıyor ve 20 Kasım 2026'da ne değişti? Beş dakikalık mini rapor.",
+    "cardLinkLabel": "Raporu okuyun",
+    "seo": {
+      "title": "Almanya'da online nasıl ödenir?",
+      "description": "Almanya'da online cironun yüzde 26,1'i faturayla ödeniyor. Sistem nasıl çalışıyor, riski kim taşıyor ve 20 Kasım 2026'da ne değişti? Beş dakikalık mini rapor."
+    },
+    "readingLabel": "Bizim okumamız",
+    "hero": {
+      "meta": [
+        "Spark",
+        "02 Sektör raporları",
+        "Aralık 2026"
+      ],
+      "bigNo": "02",
+      "kicker": "Nº 10 · Mini rapor · Almanya · Aralık 2026",
+      "titleLead": "Almanya'da online nasıl",
+      "titleCut": "ödenir?",
+      "sub": "Almanya'da online alışverişte en çok PayPal ve fatura kullanılıyor. Faturada ürün önce geliyor, parası sonra ödeniyor. Bu mini rapor üç soruya bakıyor: bu alışkanlık ne kadar büyük, ödenmeyen faturanın riski kimde ve yeni yasa neyi değiştirdi?",
+      "figures": [
+        {
+          "value": "%26,1",
+          "label": "Faturanın 2025 online cirosundaki payı [1]"
+        },
+        {
+          "value": "~22,9 mr €",
+          "label": "Bunun euro karşılığı, 87,7 milyar euroluk pazarda. Bizim hesabımız [1]"
+        },
+        {
+          "value": "%81,7",
+          "label": "En önemli 1.000 online mağazada faturayı sunanların oranı [2]"
+        },
+        {
+          "value": "1950",
+          "label": "Otto'nun ilk kataloğuyla faturayı sunduğu yıl [3]"
+        }
+      ]
+    },
+    "note": {
+      "head": {
+        "index": "",
+        "label": "Mehmet'in notu",
+        "title": "\"Siparişiniz alındı\" dedi, ben daha para ödememiştim"
+      },
+      "paragraphs": [
+        "Almanya'daki ilk aylarımdı. Bir siteden alışveriş yaptım, sonunda karşıma \"fatura ile öde\" seçeneği çıktı. Nasıl çalıştığını tam bilmiyordum, yine de seçtim. \"Siparişiniz alındı\" dedi. Sonra da ürün eve geldi. Satın aldığıma inanamamıştım.",
+        "Bence bu, güvenin en net kanıtı. Güvenin olduğu yerde ticaret hızlı ve akıcı olur."
+      ],
+      "signature": "Mehmet Burak Dikmen · fspark9"
+    },
+    "size": {
+      "head": {
+        "index": "",
+        "label": "01 · Büyüklük",
+        "title": "Her 100 euronun 26'sı faturayla ödeniyor",
+        "lede": "Birinci sırada PayPal var, fatura hemen arkasında. İkisi birlikte online cironun yarısından fazlası ediyor. Apple Pay 2025'te ilk kez ayrı sayıldı ve payı yüzde 1,3 çıktı [1]."
+      },
+      "chartTitle": "Almanya'da online ciro, ödeme yöntemine göre, 2025",
+      "bars": [
+        {
+          "label": "PayPal",
+          "value": 28.7,
+          "text": "%28,7"
+        },
+        {
+          "label": "Fatura",
+          "value": 26.1,
+          "text": "%26,1",
+          "highlight": true
+        },
+        {
+          "label": "Otomatik ödeme (Lastschrift)",
+          "value": 14.4,
+          "text": "%14,4"
+        },
+        {
+          "label": "Kredi ve banka kartı",
+          "value": 13.7,
+          "text": "%13,7"
+        },
+        {
+          "label": "Taksit",
+          "value": 4.7,
+          "text": "%4,7"
+        },
+        {
+          "label": "Peşin havale",
+          "value": 3.5,
+          "text": "%3,5"
+        },
+        {
+          "label": "Apple Pay",
+          "value": 1.3,
+          "text": "%1,3",
+          "highlight": true
+        },
+        {
+          "label": "Mağaza kartı",
+          "value": 1.1,
+          "text": "%1,1"
+        },
+        {
+          "label": "Sofort",
+          "value": 0.9,
+          "text": "%0,9"
+        },
+        {
+          "label": "Amazon Pay",
+          "value": 0.6,
+          "text": "%0,6"
+        },
+        {
+          "label": "Google Pay ve diğer",
+          "value": 0.9,
+          "text": "%0,9"
+        }
+      ],
+      "chartNote": "Toplam yüzde 95,9. Kalan yüzde 4,1 kaynakta ayrıştırılmıyor [1].",
+      "figures": [
+        {
+          "value": "23,8 → 26,1",
+          "label": "Faturanın yüzde payı, 2022 ve 2025 [1]"
+        },
+        {
+          "value": "20,9 → 14,4",
+          "label": "Lastschrift'in yüzde payı, aynı dönemde [1]"
+        },
+        {
+          "value": "12,1 → 13,7",
+          "label": "Kartların yüzde payı, aynı dönemde [1]"
+        }
+      ],
+      "reach": {
+        "title": "Düğme var ama basan az",
+        "text": "Apple Pay mağazaların neredeyse yarısında var, cironun ise çok küçük bir kısmını taşıyor. Fatura hem çok yerde sunuluyor hem de gerçekten kullanılıyor.",
+        "shopsLabel": "Mağazaların kaçında var",
+        "salesLabel": "Ciro payı",
+        "rows": [
+          {
+            "label": "PayPal",
+            "shops": 96.3,
+            "shopsText": "%96,3",
+            "sales": 28.7,
+            "salesText": "%28,7"
+          },
+          {
+            "label": "Fatura",
+            "shops": 81.7,
+            "shopsText": "%81,7",
+            "sales": 26.1,
+            "salesText": "%26,1"
+          },
+          {
+            "label": "Taksit",
+            "shops": 45.9,
+            "shopsText": "%45,9",
+            "sales": 4.7,
+            "salesText": "%4,7"
+          },
+          {
+            "label": "Apple Pay",
+            "shops": 49,
+            "shopsText": "%49,0",
+            "sales": 1.3,
+            "salesText": "%1,3"
+          }
+        ],
+        "note": "Mağaza verisi 2026'dan ve en önemli 1.000 mağazayı kapsıyor [2]. Ciro payı 2025'ten [1]. İki araştırmanın kapsamı farklı, bu yüzden oranları birbirine bölmeyin."
+      }
+    },
+    "how": {
+      "head": {
+        "index": "",
+        "label": "02 · Nasıl çalışıyor",
+        "title": "Güvenen kim, mağaza mı?",
+        "lede": "Müşteri iki durumda da aynı şeyi yaşıyor: ürün geliyor, sonra ödüyor. Arka tarafta ise iki ayrı model var. Birinde mağaza kendi parasını bekliyor. Diğerinde Klarna gibi bir şirket araya giriyor, mağazaya parayı ödüyor ve tahsilatı kendisi yapıyor."
+      },
+      "switch": [
+        "Mağaza kendisi",
+        "Klarna gibi bir aracı"
+      ],
+      "steps": [
+        {
+          "title": "Sipariş",
+          "texts": [
+            "Mağaza müşteriye güvenip güvenmeyeceğine kendisi karar verir.",
+            "Aracı, ödeme sırasında müşteriyi kontrol eder ve onay verir."
+          ]
+        },
+        {
+          "title": "Kargo",
+          "texts": [
+            "Ürün yola çıkar. Kasaya henüz para girmemiştir.",
+            "Ürün yola çıkar. Mağaza, müşterinin ödemesini beklemeden komisyon düşülmüş tutarı alır [4]."
+          ]
+        },
+        {
+          "title": "Vade",
+          "texts": [
+            "Müşteri parayı mağazaya gönderir, çoğu zaman 14 ya da 30 gün içinde [5].",
+            "Müşteri parayı aracıya öder."
+          ]
+        },
+        {
+          "title": "Ödenmezse",
+          "texts": [
+            "Zarar mağazanın [5].",
+            "Ödenmeme riskini aracı üstlenir, karşılığında ücret alır [5]."
+          ]
+        }
+      ],
+      "reading": "Faturayı ayakta tutan iki şey var: insanların ödeyeceğine dair yerleşmiş bir beklenti ve ödemeyenlerin riskini üstlenen bir düzen. Müşteri sadece birincisini görüyor. Bu işe yeni giren bir marka ikisini de kurmak ya da satın almak zorunda.",
+      "origin": {
+        "title": "Bu alışkanlık nereden geliyor?",
+        "text": "Otto 1950'de ilk kataloğunu çıkardığında müşteriye önce malı gönderdi, parayı sonra istedi. O dönemin alışılmış yolu kapıda ödemeydi [6]. Otto'nun sloganı \"Vertrauen gegen Vertrauen\", yani güvene karşı güvendi [3]. Bugünkü online müşteri, 75 yıllık bir katalog alışkanlığının devamı."
+      },
+      "why": {
+        "title": "İnsanlar neden faturayı seçiyor?",
+        "bars": [
+          {
+            "label": "Kolay buluyor",
+            "value": 50,
+            "text": "%50"
+          },
+          {
+            "label": "Önce ürünü görmek istiyor",
+            "value": 40,
+            "text": "%40",
+            "highlight": true
+          },
+          {
+            "label": "Güvenli buluyor",
+            "value": 33,
+            "text": "%33"
+          },
+          {
+            "label": "Ödemeyi ertelemek istiyor",
+            "value": 30,
+            "text": "%30"
+          },
+          {
+            "label": "O an parası yok",
+            "value": 16,
+            "text": "%16"
+          }
+        ],
+        "note": "Son bir yılda fatura ya da aylık fatura kullanan 983 kişi, birden fazla cevap verilebiliyor [7]."
+      }
+    },
+    "compare": {
+      "head": {
+        "index": "",
+        "label": "03 · Karşılaştırma",
+        "title": "Aynı sepet, üç ülkede üç ayrı alışkanlık",
+        "lede": "Almanya'ya gelen bir marka, kendi ülkesinde işleyen ödeme sayfasını olduğu gibi taşıyamıyor."
+      },
+      "columns": [
+        "Ülke",
+        "En çok ne kullanılıyor",
+        "Para ne zaman çıkıyor"
+      ],
+      "rows": [
+        [
+          "Almanya",
+          "PayPal %28,7 ve fatura %26,1 [1]",
+          "Faturada, ürün geldikten sonra"
+        ],
+        [
+          "Hollanda",
+          "iDEAL %71, Klarna %4 [8]",
+          "iDEAL'de sipariş anında, banka hesabından"
+        ],
+        [
+          "Türkiye",
+          "Kart %62,5, havale ve EFT %29,2, kapıda ödeme %3,5 [9]",
+          "Kart ve havalede ödeme sipariş sırasında yapılıyor"
+        ]
+      ],
+      "note": "Üç kaynak aynı şeyi ölçmüyor: Almanya verisi perakende cirosu, diğerleri kendi ülkelerinin e-ticaret tanımı. Alışkanlığı gösterirler, puan puan kıyaslamaya uygun değiller. Hepsi 2025 yılı."
+    },
+    "cost": {
+      "head": {
+        "index": "",
+        "label": "04 · Bedeli",
+        "title": "Güvenin de bir maliyeti var",
+        "lede": "Fatura satışı kolaylaştırıyor, ama mağazaya, aracıya ve bazen müşteriye bir bedeli oluyor."
+      },
+      "figures": [
+        {
+          "value": "%1,42",
+          "label": "Mağazanın fatura için ödediği ortalama maliyet, ciroya oranla. PayPal'da %1,94, Lastschrift'te %0,65 [1]"
+        },
+        {
+          "value": "%55,65",
+          "label": "Faturayla alınan moda ürünlerinde iade oranı. Peşin ödemede %30,15. Eski bir veri, 2015'te yayımlandı [10]"
+        },
+        {
+          "value": "%93",
+          "label": "Dolandırıcılık ya da girişimiyle karşılaşan online satıcılar. 76 satıcılık anket, bütün ödeme yöntemleri [11]"
+        }
+      ],
+      "note": "Faturaya özel güncel bir ödenmeme oranı bulamadık. Yüzde 1,42'nin ödenmeyen faturaları içerip içermediği de kaynakta yazmıyor.",
+      "after": {
+        "title": "Ürün geldi, iş bitmedi",
+        "text": "Faturada alışveriş ödeme sayfasında bitmiyor. Müşteri faturayı bulacak, tarihi aklında tutacak, parayı gönderecek. Ürün iade edildiyse tutarın düzeldiğine de bakacak. Birkaç sipariş üst üste gelince takip etmek zorlaşıyor.",
+        "figures": [
+          {
+            "value": "%14",
+            "label": "Sonra öde kullananlardan açık ödemelerinin takibini en az bir kez kaybedenler [7]"
+          },
+          {
+            "value": "%24",
+            "label": "Aynı oran 30 yaş altında [7]"
+          },
+          {
+            "value": "%31",
+            "label": "Son altı ayda en az bir gecikme ücreti ödeyenler [12]"
+          }
+        ],
+        "note": "Üç rakam da taksiti kapsıyor, sadece faturayı ölçmüyor.",
+        "reading": "Fatura satın alırken rahat, sonrasında yorucu. Çoğu insanın ödeyip konuyu kapatmak istediğini düşünüyoruz. Bunu doğrudan ölçen bir araştırma bulamadık, ama PayPal'ın ilk sırada olması bu fikre uyuyor. Faturayı sunan marka, tek dokunuşla ödeme ve vadeden önce bir hatırlatmayla bu yükü azaltabilir."
+      }
+    },
+    "law": {
+      "head": {
+        "index": "",
+        "label": "05 · Yeni yasa",
+        "title": "20 Kasım 2026'dan beri kural farklı",
+        "lede": "Kısaca: vadeyi mağaza kendisi ve ücretsiz veriyorsa, belli bir güne kadar eskisi gibi devam ediyor. Vadeyi Klarna gibi bir şirket veriyorsa bu artık kredi sayılıyor [13]."
+      },
+      "cards": [
+        {
+          "who": "Küçük ve orta boy mağaza",
+          "value": "50 gün",
+          "text": "Teslimattan sonra 50 güne kadar ücretsiz vade verebilir. Kredi kuralları devreye girmez [14]."
+        },
+        {
+          "who": "Büyük online mağaza",
+          "value": "14 gün",
+          "text": "Aynı kolaylık onun için de var ama sadece 14 gün [14]."
+        },
+        {
+          "who": "Klarna, PayPal gibi aracılar",
+          "value": "Önce kontrol",
+          "text": "Vade vermeden önce müşterinin ödeyip ödeyemeyeceğine bakmak zorundalar [13]."
+        }
+      ],
+      "paragraphs": [
+        "Müşteri bu kontrolden hoşlanmayabilir. Yasadan önceki bir ankette yüzde 57, böyle bir kontrolden sonra faturayı yeniden seçmesinin pek olası olmadığını söyledi. Anketi yaptıran e-ticaret birliği bevh, yani konunun tarafı [15].",
+        "Mağazanız faturalarını başka bir şirkete satıyorsa bir avukata danışın. 50 ve 14 gün kuralının o durumda geçerli olup olmadığını kaynaklar farklı anlatıyor [14] [16]."
+      ]
+    },
+    "result": {
+      "head": {
+        "index": "",
+        "label": "06 · Sonuç",
+        "title": "Almanya'da satış yapacaksanız"
+      },
+      "reading": "Fatura, Almanya'da ödeme sayfasının temel parçası. Yeni gelen bir marka için daha da önemli, çünkü sizi tanımayan müşteri ürünü görmeden para göndermek istemeyebilir. 20 Kasım'dan sonra asıl karar vadeyi kimin vereceği: kendiniz verirseniz risk sizde ve gün sınırı var, aracıya verirseniz risk onda ama müşteriniz kredi kontrolünden geçiyor.",
+      "questionsTitle": "Karardan önce üç soru",
+      "questions": [
+        "Kestiğiniz 100 faturadan kaçı ödenmezse bunu kendi kasanızdan karşılayabilirsiniz?",
+        "Sizin için sınır 50 gün mü, 14 gün mü? 250'den az çalışan ve en fazla 50 milyon euro ciro, küçük ve orta boy sayılmanın kabaca ölçüsü.",
+        "Aracı müşterinizi reddederse ödeme sayfasında ona ne sunacaksınız?"
+      ]
+    },
+    "close": {
+      "title": "Almanya'ya ürün mü getiriyorsunuz?",
+      "text": "Ödeme yöntemi, doğru ortak ve yasal çerçeve aynı masada konuşulmalı. fspark9, dijital bankacılık ve fintech alanında bağımsız danışmanlık yapıyor.",
+      "bookLabel": "Görüşme ayarlayın",
+      "packagesLabel": "Paketlere bakın",
+      "reportLabel": "Almanya bireysel bankacılık raporu",
+      "reportSlug": "almanya-bireysel-bankacilik"
+    },
+    "sources": {
+      "head": {
+        "index": "",
+        "label": "Kaynaklar",
+        "title": "Kaynaklar"
+      },
+      "intro": "Bu rapor yalnızca herkese açık kaynaklarla hazırlandı. \"Bizim hesabımız\" yazan rakamı kaynaktaki verilerden türettik. \"Bizim okumamız\" kutuları fspark9'a ait.",
+      "sourceTemplate": "Kaynak {n}",
+      "items": [
+        {
+          "label": "IT Finanzmagazin, EHI Online-Payment 2026 (2025 cirosu, 172 satıcı), 8 Mayıs 2026.",
+          "href": "https://www.it-finanzmagazin.de/online-payment-rechnungskauf-und-paypal-weiter-dominierend-laut-ehi-studie-online-payment-2026-244098/"
+        },
+        {
+          "label": "IT Finanzmagazin, EHI E-Commerce-Report Deutschland 2026 (en önemli 1.000 online mağaza), 29 Eylül 2026.",
+          "href": "https://www.it-finanzmagazin.de/onlinehandel-bezahlen-per-wallet-chatten-per-ki-251505/"
+        },
+        {
+          "label": "Dr. Web, Otto'nun tarihi: 1950'deki ilk katalog ve faturayla ödeme.",
+          "href": "https://www.drweb.de/otto/"
+        },
+        {
+          "label": "Stripe, Klarna ödemeleri dokümanı: satıcı tutarı müşterinin geri ödemesini beklemeden alır.",
+          "href": "https://docs.stripe.com/payments/klarna?locale=de-DE"
+        },
+        {
+          "label": "SumUp, Kauf auf Rechnung rehberi: ödenmeme riskini kim taşır.",
+          "href": "https://www.sumup.com/de-de/business-guide/kauf-auf-rechnung/"
+        },
+        {
+          "label": "neuhandeln.de, Otto'nun kuruluş hikayesi: kapıda ödeme yerine fatura.",
+          "href": "https://www.neuhandeln.de/beitraege/db/689303jg.html"
+        },
+        {
+          "label": "BaFin, Buy now, pay later araştırması (saha çalışması Nisan 2025), 2 Şubat 2026.",
+          "href": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_260202_bnpl_buy_now_pay_later.html"
+        },
+        {
+          "label": "Thuiswinkel.org, Hollanda online alışveriş verileri 2025: iDEAL ve Klarna payları.",
+          "href": "https://www.thuiswinkel.org/nieuws/meer-online-productaankopen-minder-uitgaven-aan-reizen-en-evenementen-in-2025/"
+        },
+        {
+          "label": "T.C. Ticaret Bakanlığı ETBİS, Türkiye'de E-Ticaretin Görünümü 2025.",
+          "href": "https://etbis.ticaret.gov.tr/tr/Gonderi/postturkiyede-e-ticaretin-gorunumu-2025-raporu-yayimlandi-3"
+        },
+        {
+          "label": "WirtschaftsWoche, ödeme yöntemine göre iade oranları (Bamberg Üniversitesi), 28 Aralık 2015.",
+          "href": "https://www.wiwo.de/unternehmen/dienstleister/retouren-wie-sich-retouren-vermeiden-lassen/12724420-3.html"
+        },
+        {
+          "label": "CRIF ve bevh, Betrug im E-Commerce 2026 (76 online satıcı), 22 Eylül 2026.",
+          "href": "https://www.presseportal.de/pm/22285/6356430"
+        },
+        {
+          "label": "IT Finanzmagazin, Schufa BNPL araştırması (1.000 kişi, sonbahar 2026), 9 Aralık 2026.",
+          "href": "https://www.it-finanzmagazin.de/bnpl-nutzung-hoechststand-bonitaetspruefung-255521/"
+        },
+        {
+          "label": "Händlerbund, 20 Kasım 2026'dan itibaren yeni ödeme kuralları, 12 Ekim 2026.",
+          "href": "https://www.haendlerbund.de/de/news/presse/pressemitteilungen/neue-zahlungsregeln-itten-weihnachtsgesch%C3%A4ft"
+        },
+        {
+          "label": "IT-Recht Kanzlei, tüketici kredisi ve faturayla ödemede yeni yükümlülükler (BGB 506).",
+          "href": "https://www.it-recht-kanzlei.de/neue-pflichten-verbraucherkredite-rechnungskauf.html"
+        },
+        {
+          "label": "bevh, tüketici kredisi yasasına görüş yazısı ve Civey anketi, 2025.",
+          "href": "https://bevh.org/fileadmin/content/04_politik/datenschutz_und_verbraucherpolitik/bevh_Stellungnahme_Umsetzung_VerbraucherkreditRL_2025.pdf"
+        },
+        {
+          "label": "wortfilter.de, CCD II ve faturayla ödeme.",
+          "href": "https://wortfilter.de/ccd-ii-rechnungskauf/"
+        }
+      ]
+    }
+  }
+}

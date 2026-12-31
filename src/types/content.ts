@@ -1646,6 +1646,73 @@ export interface SparkRetailReport {
 
 export type SparkRetailReportBody = Omit<SparkRetailReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
 
+// Sektör raporları Nº 10 Almanya'da online ödeme, mini rapor (layout "pay").
+// Metin src/content/sector/almanya-online-odeme.json'da (Spark/Sector-almanya-online-odeme/).
+export interface PayFigure {
+  value: string
+  label: string
+}
+
+export interface PayHead extends ReportHead {
+  lede?: string
+}
+
+/** Yatay çubuk satırı: `value` genişliği, `text` ekrandaki sayıyı verir. */
+export interface PayBar {
+  label: string
+  value: number
+  text: string
+  highlight?: boolean
+}
+
+export interface SparkPayReport {
+  number: number
+  subject: string
+  hook: string
+  cardLinkLabel: string
+  seo: PageSeo
+  readingLabel: string
+  hero: { meta: string[]; bigNo: string; kicker: string; titleLead: string; titleCut: string; sub: string; figures: PayFigure[] }
+  note: { head: PayHead; paragraphs: string[]; signature: string }
+  size: {
+    head: PayHead
+    chartTitle: string
+    bars: PayBar[]
+    chartNote: string
+    figures: PayFigure[]
+    reach: {
+      title: string
+      text: string
+      shopsLabel: string
+      salesLabel: string
+      rows: { label: string; shops: number; shopsText: string; sales: number; salesText: string }[]
+      note: string
+    }
+  }
+  how: {
+    head: PayHead
+    /** Anahtarın iki konumu; adımların `texts` dizisi aynı sırada. */
+    switch: string[]
+    steps: { title: string; texts: string[] }[]
+    reading: string
+    origin: { title: string; text: string }
+    why: { title: string; bars: PayBar[]; note: string }
+  }
+  compare: { head: PayHead; columns: string[]; rows: string[][]; note: string }
+  cost: {
+    head: PayHead
+    figures: PayFigure[]
+    note: string
+    after: { title: string; text: string; figures: PayFigure[]; note: string; reading: string }
+  }
+  law: { head: PayHead; cards: { who: string; value: string; text: string }[]; paragraphs: string[] }
+  result: { head: PayHead; reading: string; questionsTitle: string; questions: string[] }
+  close: { title: string; text: string; bookLabel: string; packagesLabel: string; reportLabel: string; reportSlug: string }
+  sources: { head: ReportHead; intro: string; sourceTemplate: string; items: { label: string; href: string }[] }
+}
+
+export type SparkPayReportBody = Omit<SparkPayReport, 'number' | 'subject' | 'hook' | 'seo' | 'cardLinkLabel'>
+
 // Sektör raporları Nº 09 İngiltere KOBİ bankacılığı (layout "uksme"). Metin
 // src/content/sector/uk-sme.json'da (Spark/sector reports/spark-uk-sme.html
 // DATA'sından betikle çıkarıldı, her cümle spark-uk-sme-icerik-tr-en.md'ye
@@ -2644,6 +2711,7 @@ export type SparkEpisodeEntry = SparkEpisodeEntryBase &
     | { layout: 'katilim'; story: SparkKatilimReport }
     | { layout: 'retail'; story: SparkRetailReport }
     | { layout: 'uksme'; story: SparkUkReport }
+    | { layout: 'pay'; story: SparkPayReport }
   )
 
 interface SparkEpisodeEntryBase {
@@ -4149,6 +4217,45 @@ export interface KatilimPhoneProps {
 
 export interface KatilimOpenProps {
   open: SparkKatilimReport['open']
+  template: string
+}
+
+// Sektör raporu Nº 10 Almanya'da online ödeme bileşenleri (components/spark/report/pay)
+export interface PayEpisodeProps {
+  report: SparkPayReport
+  locale: Locale
+  /** Bu dildeki format slug'ı: kapanıştaki rapor linki aynı formata gider. */
+  formatSlug: string
+  gate?: ReportGateInfo
+  portraitSrc?: string
+  portraitAlt: string
+}
+
+export interface PayFiguresProps {
+  figures: PayFigure[]
+  template: string
+  variant: 'hero' | 'band'
+}
+
+export interface PayBarsProps {
+  bars: PayBar[]
+  /** Tam genişliğe karşılık gelen değer. */
+  max: number
+}
+
+export interface PayReachProps {
+  reach: SparkPayReport['size']['reach']
+}
+
+export interface PayTableProps {
+  compare: SparkPayReport['compare']
+  template: string
+}
+
+export interface PaySwitchProps {
+  labels: string[]
+  steps: SparkPayReport['how']['steps']
+  groupLabel: string
   template: string
 }
 
