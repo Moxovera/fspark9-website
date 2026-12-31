@@ -385,67 +385,67 @@
       "sourceTemplate": "Source {n}",
       "items": [
         {
-          "label": "IT Finanzmagazin, EHI Online-Payment 2026 (2025 cirosu, 172 satıcı), 8 Mayıs 2026.",
+          "label": "IT Finanzmagazin, EHI Online-Payment 2026 (2025 sales, 172 retailers), 8 May 2026.",
           "href": "https://www.it-finanzmagazin.de/online-payment-rechnungskauf-und-paypal-weiter-dominierend-laut-ehi-studie-online-payment-2026-244098/"
         },
         {
-          "label": "IT Finanzmagazin, EHI E-Commerce-Report Deutschland 2026 (en önemli 1.000 online mağaza), 29 Eylül 2026.",
+          "label": "IT Finanzmagazin, EHI E-Commerce-Report Deutschland 2026 (the 1,000 most important online shops), 29 September 2026.",
           "href": "https://www.it-finanzmagazin.de/onlinehandel-bezahlen-per-wallet-chatten-per-ki-251505/"
         },
         {
-          "label": "Dr. Web, Otto'nun tarihi: 1950'deki ilk katalog ve faturayla ödeme.",
+          "label": "Dr. Web, the history of Otto: the first catalogue in 1950 and paying by invoice.",
           "href": "https://www.drweb.de/otto/"
         },
         {
-          "label": "Stripe, Klarna ödemeleri dokümanı: satıcı tutarı müşterinin geri ödemesini beklemeden alır.",
+          "label": "Stripe, Klarna payments documentation: the seller gets the money without waiting for the customer to repay.",
           "href": "https://docs.stripe.com/payments/klarna?locale=de-DE"
         },
         {
-          "label": "SumUp, Kauf auf Rechnung rehberi: ödenmeme riskini kim taşır.",
+          "label": "SumUp, guide to Kauf auf Rechnung: who carries the default risk.",
           "href": "https://www.sumup.com/de-de/business-guide/kauf-auf-rechnung/"
         },
         {
-          "label": "neuhandeln.de, Otto'nun kuruluş hikayesi: kapıda ödeme yerine fatura.",
+          "label": "neuhandeln.de, the founding story of Otto: invoice instead of cash on delivery.",
           "href": "https://www.neuhandeln.de/beitraege/db/689303jg.html"
         },
         {
-          "label": "BaFin, Buy now, pay later araştırması (saha çalışması Nisan 2025), 2 Şubat 2026.",
+          "label": "BaFin, Buy now, pay later study (fieldwork April 2025), 2 February 2026.",
           "href": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Fachartikel/2026/fa_bj_260202_bnpl_buy_now_pay_later.html"
         },
         {
-          "label": "Thuiswinkel.org, Hollanda online alışveriş verileri 2025: iDEAL ve Klarna payları.",
+          "label": "Thuiswinkel.org, Dutch online shopping data 2025: iDEAL and Klarna shares.",
           "href": "https://www.thuiswinkel.org/nieuws/meer-online-productaankopen-minder-uitgaven-aan-reizen-en-evenementen-in-2025/"
         },
         {
-          "label": "T.C. Ticaret Bakanlığı ETBİS, Türkiye'de E-Ticaretin Görünümü 2025.",
+          "label": "Republic of Türkiye Ministry of Trade, ETBİS, Outlook of E-Commerce in Türkiye 2025 (in Turkish).",
           "href": "https://etbis.ticaret.gov.tr/tr/Gonderi/postturkiyede-e-ticaretin-gorunumu-2025-raporu-yayimlandi-3"
         },
         {
-          "label": "WirtschaftsWoche, ödeme yöntemine göre iade oranları (Bamberg Üniversitesi), 28 Aralık 2015.",
+          "label": "WirtschaftsWoche, return rates by payment method (University of Bamberg), 28 December 2015.",
           "href": "https://www.wiwo.de/unternehmen/dienstleister/retouren-wie-sich-retouren-vermeiden-lassen/12724420-3.html"
         },
         {
-          "label": "CRIF ve bevh, Betrug im E-Commerce 2026 (76 online satıcı), 22 Eylül 2026.",
+          "label": "CRIF and bevh, Betrug im E-Commerce 2026 (76 online sellers), 22 September 2026.",
           "href": "https://www.presseportal.de/pm/22285/6356430"
         },
         {
-          "label": "IT Finanzmagazin, Schufa BNPL araştırması (1.000 kişi, sonbahar 2026), 9 Aralık 2026.",
+          "label": "IT Finanzmagazin, Schufa BNPL study (1,000 people, autumn 2026), 9 December 2026.",
           "href": "https://www.it-finanzmagazin.de/bnpl-nutzung-hoechststand-bonitaetspruefung-255521/"
         },
         {
-          "label": "Händlerbund, 20 Kasım 2026'dan itibaren yeni ödeme kuralları, 12 Ekim 2026.",
+          "label": "Händlerbund, new payment rules from 20 November 2026, 12 October 2026.",
           "href": "https://www.haendlerbund.de/de/news/presse/pressemitteilungen/neue-zahlungsregeln-itten-weihnachtsgesch%C3%A4ft"
         },
         {
-          "label": "IT-Recht Kanzlei, tüketici kredisi ve faturayla ödemede yeni yükümlülükler (BGB 506).",
+          "label": "IT-Recht Kanzlei, new obligations for consumer credit and paying by invoice (BGB 506).",
           "href": "https://www.it-recht-kanzlei.de/neue-pflichten-verbraucherkredite-rechnungskauf.html"
         },
         {
-          "label": "bevh, tüketici kredisi yasasına görüş yazısı ve Civey anketi, 2025.",
+          "label": "bevh, position paper on the consumer credit law and Civey survey, 2025.",
           "href": "https://bevh.org/fileadmin/content/04_politik/datenschutz_und_verbraucherpolitik/bevh_Stellungnahme_Umsetzung_VerbraucherkreditRL_2025.pdf"
         },
         {
-          "label": "wortfilter.de, CCD II ve faturayla ödeme.",
+          "label": "wortfilter.de, CCD II and paying by invoice.",
           "href": "https://wortfilter.de/ccd-ii-rechnungskauf/"
         }
       ]
